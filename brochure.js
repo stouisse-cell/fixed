@@ -17,6 +17,7 @@
   var ROOT = me ? me.src.replace(/brochure\.js(\?.*)?$/, '') : '/';
   var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
   if (lang !== 'fr' && lang !== 'ar') lang = 'en';
+  function isFrenchHomepage() { return lang === 'fr' && /\/fr\/(?:index\.html)?$/.test(location.pathname); }
 
   var T = {
     fr: {
@@ -31,7 +32,7 @@
       intro: 'Indiquez-nous en quelques mots où en est votre projet, et nous vous envoyons par e-mail la brochure qui correspond à votre situation.',
       inside: 'Dans la brochure',
       items: ['Nos formules et ce que chacune inclut', 'Nos honoraires et nos offres en cours', 'Des exemples des documents que vous recevez', 'Notre accompagnement pour l’achat sur plan et le suivi de chantier'],
-      after: 'Avec la brochure, vous recevez le lien vers notre questionnaire de préconsultation, à remplir lorsque vous serez prêt à avancer.',
+      after: 'Avec la brochure, vous recevez le lien vers notre questionnaire de préconsultation ainsi que les instructions pour réserver votre consultation gratuite, sans engagement.',
       first: 'Prénom', email: 'E-mail', you: 'Vous êtes',
       profiles: { mre: 'Marocain résidant à l’étranger', resident: 'Résident au Maroc', international: 'Investisseur international', seller: 'Vendeur ou promoteur' },
       when_buy: 'Quand souhaitez-vous acheter ?', when_sell: 'Quand souhaitez-vous vendre ?',
@@ -40,7 +41,7 @@
       types: 'Type de bien',
       type_labels: ['Appartement', 'Programme neuf (sur plan)', 'Villa', 'Terrain', 'Local commercial'],
       optional: 'facultatif', site: 'Site web',
-      submit: 'Recevoir la brochure',
+      submit: /\/fr\/(?:index\.html)?$/.test(location.pathname) ? 'Recevoir ma brochure d’accompagnement' : 'Recevoir la brochure',
       legal: 'Vos informations servent à vous envoyer la brochure et à vous recontacter au sujet de votre projet.',
       privacy: 'Politique de confidentialité',
       err_fields: 'Merci d’indiquer votre prénom et une adresse e-mail valide.',
@@ -49,7 +50,7 @@
       thanks: 'Merci, {name}.',
       sent: 'Votre brochure vient de vous être envoyée par e-mail. Si vous ne la trouvez pas, pensez à vérifier vos courriers indésirables.',
       pending: 'Votre demande est bien enregistrée. Votre brochure vous sera envoyée par e-mail dans les prochaines heures.',
-      next_buy: 'Notre e-mail contient aussi le lien vers le questionnaire de préconsultation, à remplir lorsque vous serez prêt. Vous préférez faire le point par téléphone ?',
+      next_buy: 'Notre e-mail contient aussi le lien vers le questionnaire de préconsultation et les instructions pour réserver votre consultation gratuite, sans engagement. Vous préférez faire le point par téléphone ?',
       next_sell: 'Souhaitez-vous que nous vous appelions pour parler de votre bien ?',
       call_open_buy: 'Faire ma préconsultation par téléphone', call_open_sell: 'Être rappelé',
       phone: 'Numéro à appeler', channel: 'Nous vous appelons', by_phone: 'Par téléphone', by_wa: 'Sur WhatsApp',
@@ -220,20 +221,23 @@
     }).join('');
   }
 
-  function formHtml(profile) {
+  function formHtml(profile, minimal) {
     var times = ['lt3m', '3to12m', 'gt12m', 'info'];
-    return '<form class="bro-form" novalidate>' +
+    var minimalProfiles = ['mre', 'resident', 'international'];
+    var minimalTypes = ['Appartement', 'Maison / villa', 'Terrain', 'Autre'];
+    return '<form class="bro-form' + (minimal ? ' bro-form-minimal' : '') + '" novalidate>' +
       '<div class="bro-row">' +
-        '<label class="bro-field"><span>' + T.first + '</span><input name="first_name" type="text" autocomplete="given-name" required maxlength="60"></label>' +
+        '<label class="bro-field"><span>' + (minimal ? 'Nom' : T.first) + '</span><input name="first_name" type="text" autocomplete="name" required maxlength="60"></label>' +
         '<label class="bro-field"><span>' + T.email + '</span><input name="email" type="email" autocomplete="email" required maxlength="160" dir="ltr"></label>' +
       '</div>' +
-      '<fieldset class="bro-chips"><legend>' + T.you + '</legend>' + chips('radio', 'profile', PROFILES, PROFILES.map(function (p) { return T.profiles[p]; }), profile) + '</fieldset>' +
-      '<label class="bro-field"><span class="bro-when">' + (profile === 'seller' ? T.when_sell : T.when_buy) + '</span><select name="timeframe">' +
-        times.map(function (v) { return '<option value="' + v + '"' + (v === '3to12m' ? ' selected' : '') + '>' + T.times[v] + '</option>'; }).join('') +
-      '</select></label>' +
+      '<fieldset class="bro-chips"><legend>' + (minimal ? 'Votre profil' : T.you) + '</legend>' + chips('radio', 'profile', minimal ? minimalProfiles : PROFILES, (minimal ? minimalProfiles : PROFILES).map(function (p) { return minimal ? { mre: 'MRE', resident: 'Résident au Maroc', international: 'Étranger' }[p] : T.profiles[p]; }), profile) + '</fieldset>' +
+      (minimal ? '' :
+        '<label class="bro-field"><span class="bro-when">' + (profile === 'seller' ? T.when_sell : T.when_buy) + '</span><select name="timeframe">' +
+          times.map(function (v) { return '<option value="' + v + '"' + (v === '3to12m' ? ' selected' : '') + '>' + T.times[v] + '</option>'; }).join('') +
+        '</select></label>') +
       '<fieldset class="bro-chips"><legend>' + T.cities + '</legend>' + chips('checkbox', 'cities', CITY_VALUES, CITY_LABELS) + '</fieldset>' +
-      '<fieldset class="bro-chips"><legend>' + T.types + '</legend>' + chips('checkbox', 'property_types', TYPE_VALUES, T.type_labels) + '</fieldset>' +
-      '<label class="bro-field"><span>WhatsApp <em>(' + T.optional + ')</em></span><input name="whatsapp" type="tel" autocomplete="tel" maxlength="30" placeholder="+33 6 12 34 56 78" dir="ltr"></label>' +
+      '<fieldset class="bro-chips"><legend>Type de bien</legend>' + chips('checkbox', 'property_types', minimal ? minimalTypes : TYPE_VALUES, minimal ? minimalTypes : T.type_labels) + '</fieldset>' +
+      (minimal ? '' : '<label class="bro-field"><span>WhatsApp <em>(' + T.optional + ')</em></span><input name="whatsapp" type="tel" autocomplete="tel" maxlength="30" placeholder="+33 6 12 34 56 78" dir="ltr"></label>') +
       '<label class="bro-hp" aria-hidden="true">' + T.site + '<input name="website" type="text" tabindex="-1" autocomplete="off"></label>' +
       '<button type="submit" class="btn-gold">' + T.submit + '</button>' +
       '<p class="bro-msg" role="status" aria-live="polite"></p>' +
@@ -270,9 +274,10 @@
 
   function bind(form) {
     var msg = form.querySelector('.bro-msg'), btn = form.querySelector('button[type=submit]'), when = form.querySelector('.bro-when');
+    var minimal = form.classList.contains('bro-form-minimal');
     function values(name) { return [].map.call(form.querySelectorAll('[name="' + name + '"]:checked'), function (i) { return i.value; }); }
     form.addEventListener('change', function (e) {
-      if (e.target.name === 'profile') when.textContent = e.target.value === 'seller' ? T.when_sell : T.when_buy;
+      if (when && e.target.name === 'profile') when.textContent = e.target.value === 'seller' ? T.when_sell : T.when_buy;
     });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -284,15 +289,20 @@
       }
       if (!profile) { msg.className = 'bro-msg is-error'; msg.textContent = T.err_profile; form.querySelector('[name=profile]').focus(); return; }
       btn.disabled = true;
+      var selectedTypes = values('property_types');
       post({
         lang: lang, page: location.pathname, first_name: first, email: email,
-        profile: profile, timeframe: form.timeframe.value,
-        cities: values('cities'), property_types: values('property_types'),
-        whatsapp: form.whatsapp.value.trim(), website: form.website.value
+        profile: profile, timeframe: minimal ? null : form.timeframe.value,
+        cities: values('cities'), property_types: selectedTypes,
+        whatsapp: minimal ? '' : form.whatsapp.value.trim(), website: form.website.value
       })
         .then(function (d) {
-          var seller = profile === 'seller', phone = esc(form.whatsapp.value.trim());
           if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'brochure', profile: profile });
+          if (minimal) {
+            form.innerHTML = '<div class="bro-done"><h3>' + T.thanks.replace('{name}', esc(first)) + '</h3><p>' + (d.delivered ? T.sent : T.pending) + '</p></div>';
+            return;
+          }
+          var seller = profile === 'seller', phone = esc(form.whatsapp.value.trim());
           form.innerHTML = '<div class="bro-done"><h3>' + T.thanks.replace('{name}', esc(first)) + '</h3>' +
             '<p>' + (d.delivered ? T.sent : T.pending) + '</p>' +
             '<p class="bro-next-q">' + (seller ? T.next_sell : T.next_buy) + '</p>' +
@@ -313,8 +323,8 @@
     return form;
   }
 
-  function mountForm(container, profile) {
-    container.insertAdjacentHTML('beforeend', formHtml(profile));
+  function mountForm(container, profile, minimal) {
+    container.insertAdjacentHTML('beforeend', formHtml(profile, minimal));
     return bind(container.lastElementChild);
   }
 
@@ -338,14 +348,15 @@
   function openDialog() {
     if (!dialog) {
       var profile = pageProfile();
+      var minimal = isFrenchHomepage();
       dialog = document.createElement('dialog');
       dialog.className = 'bro-dialog';
       dialog.setAttribute('aria-labelledby', 'bro-dialog-title');
       dialog.innerHTML = '<div class="bro-dialog-inner"><div class="bro-dialog-head"><h2 id="bro-dialog-title">' + T.title + '</h2>' +
-        '<p>' + T.lead[profile || 'any'] + ' ' + T.intro + (profile === 'seller' ? '' : ' ' + T.after) + '</p></div>' +
+        '<p>' + (minimal ? 'Indiquez vos coordonnées et votre projet. Nous vous envoyons la brochure par e-mail.' : T.lead[profile || 'any'] + ' ' + T.intro + (profile === 'seller' ? '' : ' ' + T.after)) + '</p></div>' +
         '<button type="button" class="bro-close" aria-label="' + T.close + '">×</button><div class="bro-slot"></div></div>';
       document.body.appendChild(dialog);
-      mountForm(dialog.querySelector('.bro-slot'), profile);
+      mountForm(dialog.querySelector('.bro-slot'), profile, minimal);
       dialog.querySelector('.bro-close').addEventListener('click', function () { dialog.close(); });
       dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
       dialog.addEventListener('close', function () { document.documentElement.classList.remove('bro-lock'); });
