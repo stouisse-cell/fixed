@@ -863,6 +863,156 @@
   .rh-receive strong { display: block; font-size: .68rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin-bottom: .5rem; }
   [dir="rtl"] .rh-receive strong { letter-spacing: 0; font-size: .85rem; }
   @media (max-width: 760px) { .rh-receive { grid-template-columns: minmax(0, 1fr); } }
+
+  /* Homepage layout shared with the French page */
+  .rh-pro { background: var(--navy); padding: clamp(3rem, 6vw, 5rem) 5%; }
+  .rh-pro .rh-wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2.5rem; }
+  .rh-pro h2 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(2rem, 3.5vw, 3rem); color: #fff; margin: 0 0 .8rem; }
+  [dir="rtl"] .rh-pro h2 { font-family: 'Amiri', serif; }
+  .rh-pro p { margin: 0; color: rgba(255,255,255,.76); line-height: 1.7; max-width: 640px; }
+  .rh-pro a { color: var(--copper-dark, #87452c); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; white-space: nowrap; }
+  [dir="rtl"] .rh-pro a { letter-spacing: 0; font-size: .95rem; }
+  .rh-pro p + p { margin-top: .6rem; }
+  .rh-pro .rh-label { margin-bottom: .5rem; }
+  .rh-contact-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+  .rh-contact-grid .contact-form { margin: 0; }
+  .rh-contact-grid .form-submit { width: auto; min-width: 190px; }
+  .homepage-prefill { display: grid; gap: .7rem; margin-bottom: .2rem; }
+  .homepage-prefill-label { color: rgba(255,255,255,.6); font-size: .68rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; }
+  .homepage-prefill-options { display: flex; flex-wrap: wrap; gap: .55rem; }
+  .homepage-prefill-options button { border: 1px solid rgba(210,180,134,.35); background: transparent; color: rgba(255,255,255,.8); padding: .65rem .8rem; font: inherit; font-size: .78rem; cursor: pointer; }
+  .homepage-prefill-options button:hover, .homepage-prefill-options button:focus-visible { border-color: var(--gold); color: #fff; }
+  @media (max-width: 800px) { .rh-contact-grid { grid-template-columns: 1fr; gap: 2rem; } }
+  .rh-cta-note { margin: .7rem 0 0; font-size: .82rem; color: rgba(255,255,255,.62); }
+  .rh-trust { margin: 1.4rem 0 0; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.7); }
+  [dir="rtl"] .rh-trust { letter-spacing: 0; font-size: .9rem; }
+  .rh-label { margin: 0 0 .4rem; font-size: .68rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--copper-dark, #87452c); }
+  [dir="rtl"] .rh-label { letter-spacing: 0; font-size: .85rem; }
+  .rh-sec .section-title em { font-style: italic; color: var(--gold); }
+  .rh-light .section-title em, .rh-cream2 .section-title em { color: var(--copper-dark, #87452c); }
+  .rh-intro-text { max-width: 760px; margin: -1rem 0 2.6rem; font-size: 1.05rem; line-height: 1.85; }
+  .rh-light .rh-intro-text { color: #3d4a5c; }
+  .rh-dark .rh-intro-text { color: rgba(255,255,255,.75); }
+  .rh-next { margin-top: 2.6rem; padding: 1.4rem 1.6rem; border: 1px solid rgba(201,169,110,.35); max-width: 760px; }
+  .rh-next h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.5rem; color: #fff; margin: 0 0 .4rem; }
+  [dir="rtl"] .rh-next h3 { font-family: 'Amiri', serif; }
+  .rh-next p { margin: 0; color: rgba(255,255,255,.75); line-height: 1.75; }
+  .rh-steps-cta { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.4rem; }
+  .rh-steps-cta p { margin: 0; color: rgba(255,255,255,.65); font-size: .92rem; }
+  .rh-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+  .rh-card { display: flex; flex-direction: column; background: #fff; border: 1px solid #e3dccd; text-decoration: none; color: var(--navy); transition: box-shadow .25s, transform .25s; }
+  .rh-card:hover, .rh-card:focus-visible { box-shadow: 0 14px 34px rgba(7,17,31,.1); transform: translateY(-3px); }
+  .rh-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+  .rh-card > div { display: flex; flex-direction: column; flex: 1; padding: 1.4rem 1.4rem 1.6rem; }
+  .rh-card h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.6rem; line-height: 1.15; margin: 0 0 .6rem; color: var(--navy); }
+  [dir="rtl"] .rh-card h3 { font-family: 'Amiri', serif; }
+  .rh-card p { margin: 0 0 1.2rem; line-height: 1.75; color: #3d4a5c; }
+  .rh-card span { margin-top: auto; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--copper-dark, #87452c); }
+  [dir="rtl"] .rh-card span { letter-spacing: 0; font-size: .9rem; }
+  .rh-cream2 { background: #fff; color: var(--navy); }
+  .rh-ali .section-title { margin-bottom: 1.4rem; }
+  .rh-ali .rh-role { margin: -.7rem 0 1.2rem; font-size: .75rem; letter-spacing: .16em; text-transform: uppercase; color: var(--copper-dark, #87452c); }
+  [dir="rtl"] .rh-ali .rh-role { letter-spacing: 0; font-size: .9rem; }
+  .rh-ali p + a { display: inline-block; }
+  .rh-faq-wrap { max-width: 860px; }
+  .rh-faq details { border-top: 1px solid rgba(201,169,110,.5); }
+  .rh-faq details:last-child { border-bottom: 1px solid rgba(201,169,110,.5); }
+  .rh-faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 1rem; padding: 1.2rem 0; font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; line-height: 1.3; color: var(--navy); }
+  [dir="rtl"] .rh-faq summary { font-family: 'Amiri', serif; }
+  .rh-faq summary::-webkit-details-marker { display: none; }
+  .rh-faq summary::after { content: '+'; flex: none; color: var(--copper-dark, #87452c); font-size: 1.6rem; line-height: 1; }
+  .rh-faq details[open] summary::after { content: '−'; }
+  .rh-faq details p { margin: 0 0 1.3rem; line-height: 1.8; color: #3d4a5c; max-width: 720px; }
+  .rh-end-text { max-width: 640px; margin: -.6rem auto 2rem; color: rgba(255,255,255,.75); line-height: 1.8; font-size: 1.05rem; }
+  .rh-end-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; }
+  .rh-end-note { margin: 1.2rem 0 0; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.6); }
+  [dir="rtl"] .rh-end-note { letter-spacing: 0; font-size: .9rem; }
+  .rh-tile { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; text-decoration: none; color: #fff; background: var(--navy); }
+  .rh-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
+  .rh-tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,17,31,0) 30%, rgba(6,17,31,.92) 100%); }
+  .rh-tile:hover img, .rh-tile:focus-visible img { transform: scale(1.05); }
+  .rh-tile > div { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: 1.4rem; }
+  .rh-tile h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.65rem; line-height: 1.1; margin: 0 0 .35rem; color: #fff; }
+  [dir="rtl"] .rh-tile h3 { font-family: 'Amiri', serif; }
+  .rh-tile p { margin: 0; font-size: .92rem; line-height: 1.5; color: rgba(255,255,255,.82); }
+  .rh-tile span { display: inline-block; margin-top: .9rem; font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+  [dir="rtl"] .rh-tile span { letter-spacing: 0; font-size: .85rem; }
+  .rh-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 2rem; counter-reset: rh; }
+  .rh-steps li { counter-increment: rh; border-top: 1px solid rgba(201,169,110,.35); padding-top: 1.4rem; }
+  .rh-steps li::before { content: counter(rh); display: block; font-family: 'Cormorant Garamond', serif; font-size: 4rem; line-height: 1; color: var(--gold); margin-bottom: .8rem; }
+  .rh-steps h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.6rem; color: #fff; margin: 0 0 .4rem; }
+  [dir="rtl"] .rh-steps h3 { font-family: 'Amiri', serif; }
+  .rh-steps p { margin: 0; color: rgba(255,255,255,.7); line-height: 1.7; }
+  /* Start for free: connected timeline, timing and free tags */
+  .rh-steps { gap: 0; }
+  .rh-steps li { position: relative; border-top: 1px solid rgba(201,169,110,.7); padding: 1.6rem 2.2rem 0 0; }
+  [dir="rtl"] .rh-steps li { padding: 1.6rem 0 0 2.2rem; }
+  .rh-steps li::after { content: ''; position: absolute; top: -5px; inset-inline-start: 0; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
+  .rh-step-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .7rem; margin-top: 1rem; font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+  [dir="rtl"] .rh-step-meta { letter-spacing: 0; font-size: .85rem; }
+  .rh-tag { border: 1px solid rgba(201,169,110,.7); padding: .18rem .55rem; line-height: 1.3; }
+  .rh-tag-muted { border-color: rgba(255,255,255,.3); color: rgba(255,255,255,.65); }
+  .rh-next { position: relative; border: 1px dashed rgba(201,169,110,.45); margin-top: 2.8rem; }
+  .rh-next h3 { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem; }
+  .rh-next-num { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; line-height: 1; color: rgba(201,169,110,.6); }
+  @media (max-width: 900px) {
+    .rh-steps { grid-template-columns: minmax(0, 1fr); }
+    .rh-steps li { border-top: 0; border-inline-start: 1px solid rgba(201,169,110,.7); padding: 0 0 2.2rem 1.6rem; }
+    [dir="rtl"] .rh-steps li { padding: 0 1.6rem 2.2rem 0; }
+    .rh-steps li:last-child { padding-bottom: .4rem; }
+    .rh-steps li::after { top: .5rem; inset-inline-start: -5px; }
+  }
+  .rh-ali { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; max-width: 960px; margin: 0 auto; }
+  .rh-ali img { width: 100%; max-width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; border: 1px solid rgba(201,169,110,.5); display: block; }
+  .rh-ali h3 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2rem, 3.5vw, 2.8rem); color: var(--navy); margin: 0 0 1rem; }
+  [dir="rtl"] .rh-ali h3 { font-family: 'Amiri', serif; }
+  .rh-ali p { font-size: 1.05rem; line-height: 1.85; color: #3d4a5c; margin: 0 0 1.4rem; }
+  .rh-ali a { color: var(--copper-dark, #87452c); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+  [dir="rtl"] .rh-ali a { letter-spacing: 0; font-size: .95rem; }
+  .rh-end { text-align: center; }
+  .rh-end .section-title { margin-bottom: 1.6rem; }
+  .rh-contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 2rem; margin-top: 1.8rem; font-size: .95rem; }
+  .rh-contacts a { color: rgba(255,255,255,.75); text-decoration: none; direction: ltr; unicode-bidi: embed; }
+  .rh-contacts a:hover { color: var(--gold); }
+  @media (max-width: 1000px) { .rh-cards { grid-template-columns: minmax(0, 1fr); max-width: 560px; } }
+  @media (max-width: 860px) { .rh-intro { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 640px) { .rh-end-actions .btn-primary, .rh-end-actions .btn-outline, .rh-steps-cta .btn-primary { flex: 1 1 100%; text-align: center; } }
+  @media (max-width: 640px) {
+    .rh-tiles { grid-template-columns: minmax(0, 1fr); }
+    .rh-tile { aspect-ratio: 16 / 10; }
+    .rh-steps, .rh-ali { grid-template-columns: minmax(0, 1fr); }
+    .rh-ali img { max-width: 300px; }
+    .rh-gate-choices { flex-direction: column; }
+    .rh-actions .btn-primary, .rh-actions .btn-outline { flex: 1 1 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) { .rh-line, .rh-copy > *, .site-nav, .rh-tile img { transition: none !important; } }
+
+  .rh-receive { list-style: none; margin: 0 auto 2.2rem; padding: 0; max-width: 900px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; text-align: start; }
+  .rh-receive li { border: 1px solid rgba(201,169,110,.35); padding: 1.2rem 1.3rem; color: rgba(255,255,255,.8); line-height: 1.6; font-size: .95rem; }
+  .rh-receive strong { display: block; font-size: .68rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin-bottom: .5rem; }
+  [dir="rtl"] .rh-receive strong { letter-spacing: 0; font-size: .85rem; }
+  @media (max-width: 760px) { .rh-receive { grid-template-columns: minmax(0, 1fr); } }
+  .rh-service-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.5rem); margin-top: 2.5rem; }
+  .rh-service { display: block; overflow: hidden; background: #fff; border: 0; color: var(--navy); text-decoration: none; box-shadow: 0 16px 40px rgba(0,0,0,.16); }
+  .rh-service img { display: block; width: 100%; height: 260px; object-fit: cover; }
+  .rh-service > div { padding: 1.35rem 1.5rem 1.55rem; }
+  .rh-service h3 { margin: 0 0 .55rem; font-family: 'Cormorant Garamond', serif; font-size: clamp(1.55rem, 2.2vw, 2rem); font-weight: 400; line-height: 1.1; }
+  .rh-service p { margin: 0; color: #536071; font-size: .92rem; line-height: 1.65; }
+  .rh-service-category { margin-bottom: .7rem !important; color: var(--copper-dark,#87452c) !important; font-size: .68rem !important; letter-spacing: .14em; text-transform: uppercase; }
+  .rh-service span { display: inline-block; margin-top: 1.1rem; color: var(--copper-dark,#87452c); font-size: .78rem; letter-spacing: .08em; }
+  .rh-dark .section-eyebrow { color: var(--gold); }
+  .rh-dark .section-title em { color: var(--gold); }
+  .rh-service:hover { transform: translateY(-4px); box-shadow: 0 22px 46px rgba(0,0,0,.24); transition: transform .2s ease, box-shadow .2s ease; }
+  @media (max-width: 850px) { .rh-service-list { grid-template-columns: 1fr; max-width: 620px; } .rh-service { display: grid; grid-template-columns: 180px 1fr; } .rh-service img { height: 100%; min-height: 150px; } }
+  @media (max-width: 520px) { .rh-service { display: block; } .rh-service img { height: 210px; } }
+  .rh-break-band { position: relative; min-height: 220px; display: grid; place-items: center; overflow: hidden; background: var(--navy); }
+  .rh-break-band img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .48; }
+  .rh-break-band::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,26,51,.88), rgba(8,26,51,.42), rgba(8,26,51,.82)); }
+  .rh-break-band p { position: relative; z-index: 1; margin: 0; color: #fff; font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 3vw, 2.5rem); letter-spacing: .04em; text-align: center; }
+  .rh-editorial { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 5rem; align-items: center; }
+  .rh-editorial .rh-lead { max-width: 680px; }
+  .rh-cabinet img { display: block; width: 100%; max-height: 430px; object-fit: cover; }
+  @media (max-width: 850px) { .rh-editorial { grid-template-columns: 1fr; gap: 2rem; } }
 </style>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Real Estate in Kénitra, Rabat &amp; Salé | Rahim International">
@@ -877,7 +1027,6 @@
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://rahiminternational.com/","name":"Rahim International","inLanguage":"en","publisher":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ali Rahim","jobTitle":"Founder","worksFor":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com"},"url":"https://rahiminternational.com/about.html","image":"https://rahiminternational.com/alirahim.png"}</script>
-<style id="ri-home-style">.ri-home-hero{position:relative;min-height:78vh;display:grid;align-items:end;overflow:hidden;color:#fff}.ri-home-media,.ri-home-media img,.ri-home-media video,.ri-home-shade{position:absolute;inset:0;width:100%;height:100%}.ri-home-media img,.ri-home-media video{object-fit:cover}.ri-home-shade{background:linear-gradient(90deg,rgba(7,17,31,.94),rgba(8,26,51,.28))}.ri-home-wrap{width:min(1120px,90%);margin:0 auto}.ri-home-hero-copy{position:relative;z-index:1;padding:9rem 0 6rem}.ri-home-hero h1,.ri-home-section h2,.ri-home-contact h2{font-family:'Cormorant Garamond',serif;font-weight:400}.ri-home-hero h1{font-size:clamp(3rem,7vw,6rem);line-height:.95;margin:.8rem 0 1.4rem}.ri-home-hero h1 em,.ri-home-section h2 em,.ri-home-contact h2 em{color:#dfc79f}.ri-home-hero-copy>p:not(.hero-eyebrow){max-width:620px;line-height:1.8;color:rgba(255,255,255,.84)}.ri-home-actions{display:flex;align-items:center;gap:1.2rem;margin-top:2rem}.ri-home-actions span{font-size:.75rem;color:#dfc79f}.ri-home-section,.ri-home-contact{padding:clamp(4rem,8vw,8rem) 0}.ri-home-light{background:#faf9f6;color:#07111f}.ri-home-cream{background:#fff;color:#07111f}.ri-home-dark,.ri-home-contact{background:#071b31;color:#fff}.ri-home-two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,7vw,7rem);align-items:center}.ri-home-section h2,.ri-home-contact h2{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.02;margin:.6rem 0 1.6rem}.ri-home-section p,.ri-home-contact p{line-height:1.8;color:#536071}.ri-home-dark p{color:rgba(255,255,255,.76)}.ri-home-services{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2.5rem}.ri-home-services.three{grid-template-columns:repeat(3,minmax(0,1fr))}.ri-home-services a{display:flex;flex-direction:column;background:#fff;color:#07111f;text-decoration:none}.ri-home-services img{display:block;width:100%;height:300px;object-fit:cover}.ri-home-services a>div{display:flex;flex:1;flex-direction:column;padding:1.35rem 1.5rem 1.55rem}.ri-home-services h3{font:400 2rem/1.1 'Cormorant Garamond',serif;margin:0 0 .6rem;color:#07111f}.ri-home-services p{padding:0;color:#3d4a5c!important}.ri-home-services .service-category{margin:0 0 .7rem;color:#87452c!important;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase}.ri-home-services span{display:inline-block;margin-top:auto;padding-top:1.1rem;color:#87452c;font-size:.78rem}.ri-home-cabinet img{width:100%;height:430px;object-fit:cover}.ri-home-text-link{display:inline-block;margin-top:1.1rem;color:#87452c;font-size:.8rem;letter-spacing:.08em;text-decoration:none}.ri-home-text-link:hover{text-decoration:underline}.ri-home-contact #contact-form{margin:0;display:grid;gap:1rem}.ri-home-contact #contact-form label{display:grid;gap:.35rem;color:rgba(255,255,255,.82);font-size:.85rem}.ri-home-contact #contact-form input,.ri-home-contact #contact-form select,.ri-home-contact #contact-form textarea{width:100%;padding:.8rem;background:#102943;color:#fff;border:1px solid rgba(255,255,255,.28)}.ri-home-contact #contact-form textarea{min-height:120px}@media(max-width:900px){.ri-home-services.three{grid-template-columns:1fr}.ri-home-services.three a{display:grid;grid-template-columns:180px 1fr}.ri-home-services.three img{height:100%;min-height:200px}}@media(max-width:760px){.ri-home-two,.ri-home-services{grid-template-columns:1fr}.ri-home-services.three a{display:flex}.ri-home-cabinet img{height:280px}.ri-home-hero-copy{padding:7rem 0 4rem}}</style>
 </head>
 <body>
 <div id="progress-bar" aria-hidden="true"></div>
@@ -926,8 +1075,96 @@
 </nav>
 
 <main>
-<section class="ri-home-hero"><div class="ri-home-media"><img src="hero-poster.jpg" alt=""><video autoplay="" muted="" loop="" playsinline="" poster="hero-poster.jpg"><source src="hero.mp4" type="video/mp4"></video></div><div class="ri-home-shade"></div><div class="ri-home-wrap ri-home-hero-copy"><p class="hero-eyebrow">Real estate advisory &amp; brokerage · Kénitra · Rabat · Salé</p><h1>We bridge the distance.<br><em>And get you to the other side.</em></h1><p>Your real estate partner in Morocco. Deep market knowledge, a research- and analysis-led approach, and a presence on the ground to help bring your property projects to life, wherever you are.</p><div class="ri-home-actions"><a href="#contact" class="btn-primary">Receive the brochure</a><span>Free · No obligation</span></div></div></section><section class="ri-home-section ri-home-light"><div class="ri-home-wrap ri-home-two"><div><p class="section-eyebrow">Why we exist</p><h2>A market rich in opportunity.<br><em>Still difficult to navigate.</em></h2></div><div><p>Morocco’s property market offers significant potential. Yet fragmented information, limited visibility on opportunities and complex procedures often make the property journey difficult to structure.</p><p>Rahim International was created to bridge these gaps: making the market easier to access and helping buyers, investors and property professionals make informed decisions.</p></div></div></section><section class="ri-home-section ri-home-dark"><div class="ri-home-wrap"><p class="section-eyebrow">Our services</p><h2>Our expertise.<br><em>In service of your project.</em></h2><div class="ri-home-services three"><a href="property-buying-morocco.html"><img src="keys-to-your-new-home.png" alt=""><div><p class="service-category">Buyers &amp; investors</p><h3>End-to-End Property Acquisition</h3><p>A personalised service covering the search and acquisition of your primary residence, second home or rental investment in Morocco.</p><span>Discover the service →</span></div></a><a href="services-developers.html"><img src="modern-courtyard-reflecting-pool.png" alt=""><div><p class="service-category">Developers &amp; owners</p><h3>Property marketing</h3><p>We connect your properties with local and international buyers through strategy, marketing and business development.</p><span>Discover our solutions →</span></div></a><a href="real-estate-strategy-advisory.html"><img src="real-estate-strategy-cube-stack.png" alt=""><div><p class="service-category">Individuals · Investors · Businesses</p><h3>Real Estate Strategy &amp; Advisory</h3><p>Market studies, opportunity analysis and tailored real estate strategies to inform decisions and guide projects.</p><span>Discover our advisory services →</span></div></a></div></div></section><section class="ri-home-section ri-home-cream"><div class="ri-home-wrap ri-home-two ri-home-cabinet"><img src="architectural-planning-meeting.png" alt=""><div><p class="section-eyebrow">The firm</p><h2>Local expertise.<br><em>An international perspective.</em></h2><p>Rahim International is a real estate advisory and brokerage firm based in Kénitra, with a national and international outlook.</p><p>Market knowledge is at the heart of our work. We combine field research, data analysis, advice and digital tools to bring greater structure and transparency to the property market.</p><a class="ri-home-text-link" href="about.html">Discover the firm →</a></div></div></section><section class="ri-home-contact" id="contact"><div class="ri-home-wrap ri-home-two"><div><p class="section-eyebrow">Let’s discuss your project</p><h2>Every project starts<br><em>with a first conversation.</em></h2><p>Considering a property purchase, investment or property marketing project in Morocco? Discover how Rahim International can support you.</p></div><div id="ri-existing-contact-form"><form id="contact-form" action="https://formspree.io/f/xojypvlq" method="POST"><input type="hidden" name="subject" value="Homepage contact"><label>Name<input name="name" type="text" required=""></label><label>Email<input name="email" type="email" required=""></label><label>Project type<select name="project_type" required=""><option value="">Choose</option><option>Property acquisition</option><option>Property investment</option><option>Property marketing</option><option>Other</option></select></label><label>Message<textarea name="message" required=""></textarea></label><button class="btn-gold" type="submit">Send</button></form></div></div></section>
+
+  <!-- HERO (cinematic intro) -->
+  <section class="rh-stage" id="top" aria-label="Rahim International">
+    <img class="rh-poster" src="hero-poster.jpg" alt="">
+    <video autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg"><source src="hero.mp4" type="video/mp4"></video>
+    <div class="rh-shade" aria-hidden="true"></div>
+    <div class="rh-copy">
+      <p class="hero-eyebrow">Real estate advisory &amp; brokerage · Kénitra · Rabat · Salé</p>
+      <h1>We bridge the distance.<br><em>And get you to the other side.</em></h1>
+      <p class="rh-sub">Your real estate partner in Morocco. We combine market knowledge, research, analysis and a presence on the ground so you can move your property projects forward with clarity and confidence.</p>
+      <div class="rh-actions"><a href="#services" class="btn-primary">Discover our services</a><a href="#brochure" data-brochure class="btn-outline">Receive our brochure</a></div>
+      <p class="rh-trust">Research · Analysis · Advisory · Brokerage</p>
+    </div>
+  </section>
+
+  <!-- NOTRE RAISON D'ÊTRE -->
+  <section class="rh-sec rh-light" id="about">
+    <div class="rh-wrap rh-editorial">
+      <div>
+        <p class="section-eyebrow">Why we exist</p>
+        <h2 class="section-title">A market rich in opportunity.<br><em>Still difficult to navigate.</em></h2>
+      </div>
+      <div>
+        <p class="rh-lead">Morocco’s property market offers considerable potential. Yet fragmented information, limited visibility of opportunities and complex procedures often make the property journey long and difficult to structure.</p>
+        <p class="rh-lead">Rahim International was founded to close these gaps. Our role is to make the market easier to access, to structure the search and to give buyers, investors and real estate professionals the means to make informed decisions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOS SERVICES -->
+  <section class="rh-sec rh-dark" id="services">
+    <div class="rh-wrap">
+      <p class="section-eyebrow">Our services</p>
+      <h2 class="section-title">Our expertise.<br><em>In service of your project.</em></h2>
+      <div class="rh-service-list">
+        <a class="rh-service" href="property-buying-morocco.html"><img src="keys-to-your-new-home.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Buyers &amp; investors</p><h3>End-to-End Property Acquisition</h3><p>From defining your project to completing your purchase, we help you navigate the Moroccan property market with method, whether you are in Morocco or abroad.</p><span>Discover the service →</span></div></a>
+        <a class="rh-service" href="services-developers.html"><img src="modern-courtyard-reflecting-pool.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Developers &amp; owners</p><h3>Property marketing</h3><p>We connect your properties with local and international buyers through an approach that combines strategy, marketing and business development.</p><span>Discover our solutions →</span></div></a>
+        <a class="rh-service" href="real-estate-strategy-advisory.html"><img src="real-estate-strategy-cube-stack.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Individuals · Investors · Businesses</p><h3>Real Estate Strategy &amp; Advisory</h3><p>Market studies, opportunity analysis and tailored real estate strategies to inform your decisions and guide your projects.</p><span>Discover our advisory services →</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LE CABINET -->
+  <section class="rh-sec rh-cream2" id="cabinet">
+    <div class="rh-wrap rh-editorial rh-cabinet">
+      <div><img src="architectural-planning-meeting.png" alt="Working meeting about a property project" loading="lazy" decoding="async"></div>
+      <div>
+        <p class="section-eyebrow">The firm</p>
+        <h2 class="section-title">Local expertise.<br><em>An international perspective.</em></h2>
+        <p class="rh-lead">Rahim International is a real estate advisory and brokerage firm based in Kénitra, working nationally and internationally.</p>
+        <p class="rh-lead">Market knowledge is at the heart of what we do. We combine field research, data analysis, advisory work and digital tools to bring more structure and transparency to the property market.</p>
+        <a href="about.html">Discover the firm →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARLONS DE VOTRE PROJET -->
+  <section class="rh-pro" id="contact" aria-labelledby="contact-title">
+    <div class="rh-wrap rh-contact-grid">
+      <div>
+        <p class="rh-label">Let’s discuss your project</p>
+        <h2 id="contact-title">Every project starts<br><em>with a first conversation.</em></h2>
+        <p>Considering a property purchase, an investment or the marketing of a property in Morocco? Find out how Rahim International can support you.</p>
+        <div class="rh-actions"><a href="#brochure" data-brochure class="btn-outline">Receive our brochure</a></div>
+      </div>
+      <form id="contact-form" class="contact-form" action="https://formspree.io/f/xojypvlq" method="POST" data-sending="Sending…" data-success="Message sent. We will get back to you shortly." data-error="Something went wrong. Please email us directly at contact@rahiminternational.com.">
+        <input type="hidden" name="subject" value="Demande de contact (EN), Rahim International">
+        <div data-lead-capture="true" hidden></div>
+        <div class="form-group"><label class="form-label" for="contact-name">Name</label><input id="contact-name" name="name" type="text" class="form-input" required></div>
+        <div class="form-group"><label class="form-label" for="contact-email">Email</label><input id="contact-email" name="email" type="email" class="form-input" dir="ltr" required></div>
+        <div class="form-group"><label class="form-label" for="contact-subject">Your project</label><select id="contact-subject" name="project_type" class="form-select" required><option value="">Choose</option><option>Property acquisition</option><option>Property investment</option><option>Property marketing</option><option>Other</option></select></div>
+        <div class="form-group"><label class="form-label" for="contact-message">Message</label><div class="homepage-prefill"><span class="homepage-prefill-label">Start with</span><div class="homepage-prefill-options"><button type="button" data-prefill="Hello, I would like to buy a property in Morocco and discuss my project.">Buy a property</button><button type="button" data-prefill="Hello, I would like to discuss a property investment in Morocco.">Invest in Morocco</button><button type="button" data-prefill="Hello, I represent a developer or an owner and would like to discuss marketing a property.">Market a property</button></div></div><textarea id="contact-message" name="message" class="form-textarea" placeholder="Tell us about your project…" required></textarea></div>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+        <button type="submit" class="form-submit">Send</button>
+      </form>
+    </div>
+  </section>
+
 </main>
+
+<script>
+  document.querySelectorAll('[data-prefill]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var message = document.querySelector('#contact-message');
+      if (!message) return;
+      message.value = button.getAttribute('data-prefill');
+      message.focus();
+    });
+  });
+</script>
 
 <!-- FOOTER -->
 <footer>
