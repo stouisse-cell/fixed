@@ -1407,7 +1407,7 @@ body.buyer-design .ai-audiences a:hover img, body.buyer-design .ai-audiences a:f
 
 /* Keep the expanded desktop row anchored after the brand when labels are long. */
 @media (min-width: 1280px) {
-  .nav-links { justify-content: flex-start; gap: .75rem; }
+  .nav-links { justify-content: flex-start; gap: .95rem; }
   .nav-links a,
   .nav-dropdown-toggle,
   .nav-cta { font-size: .62rem; letter-spacing: .05em; }
@@ -1416,17 +1416,17 @@ body.buyer-design .ai-audiences a:hover img, body.buyer-design .ai-audiences a:f
 }
 
 @media (min-width: 1280px) and (max-width: 1499px) {
-  .site-nav { padding-left: 3%; padding-right: 3%; gap: .45rem; }
+  .site-nav { padding-left: 3%; padding-right: 3%; gap: .6rem; }
   .brand { gap: .4rem; }
   .brand-logo { width: 48px; height: 44px; }
   .brand-name { font-size: 1.05rem; }
   .brand-subtitle { font-size: .42rem; letter-spacing: .08em; }
-  .nav-links { gap: .42rem; }
+  .nav-links { gap: .58rem; }
   .nav-links a,
   .nav-dropdown-toggle,
   .nav-cta { font-size: .54rem; letter-spacing: .015em; }
-  .nav-cta { padding: .4rem .55rem; }
-  .language-switcher { gap: .12rem; }
+  .nav-cta { padding: .4rem .65rem; }
+  .language-switcher { gap: .18rem; }
   .language-switcher a { padding-left: .25rem; padding-right: .25rem; }
 }
 
