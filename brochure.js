@@ -255,7 +255,7 @@
           times.map(function (v) { return '<option value="' + v + '"' + (v === '3to12m' ? ' selected' : '') + '>' + T.times[v] + '</option>'; }).join('') +
         '</select></label>') +
       '<fieldset class="bro-chips"><legend>' + T.cities + '</legend>' + chips('checkbox', 'cities', CITY_VALUES, CITY_LABELS) + '</fieldset>' +
-      '<fieldset class="bro-chips"><legend>Type de bien</legend>' + chips('checkbox', 'property_types', minimal ? minimalTypes : TYPE_VALUES, minimal ? minimalTypes : T.type_labels) + '</fieldset>' +
+      '<fieldset class="bro-chips"><legend>' + T.types + '</legend>' + chips('checkbox', 'property_types', minimal ? minimalTypes : TYPE_VALUES, minimal ? minimalTypes : T.type_labels) + '</fieldset>' +
       (minimal ? '' : '<label class="bro-field"><span>WhatsApp <em>(' + T.optional + ')</em></span><input name="whatsapp" type="tel" autocomplete="tel" maxlength="30" placeholder="+33 6 12 34 56 78" dir="ltr"></label>') +
       '<label class="bro-hp" aria-hidden="true">' + T.site + '<input name="website" type="text" tabindex="-1" autocomplete="off"></label>' +
       '<button type="submit" class="btn-gold">' + T.submit + '</button>' +

@@ -125,11 +125,6 @@
 
   normalizeFooterNavigation();
 
-  if (['en', 'fr', 'ar'].includes(document.documentElement.lang) && /(^|\/)index\.html$/i.test(window.location.pathname)) {
-    const homepageScript = document.createElement('script');
-    homepageScript.src = `${document.documentElement.lang === 'en' ? '' : '../'}homepage-translations.js?v=20261205-3`;
-    document.head.appendChild(homepageScript);
-  }
 
   // ---- Progress Bar ----
   const progressBar = document.getElementById('progress-bar');
