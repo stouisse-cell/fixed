@@ -116,7 +116,7 @@
     const prefix = '../'.repeat(directoryDepth);
     const advisoryPage = language === 'fr' ? 'conseil-strategie-immobiliere.html' : 'real-estate-strategy-advisory.html';
     const label = language === 'fr'
-      ? 'Conseil et dÃ©veloppement stratÃ©gique'
+      ? 'Conseil et développement stratégique'
       : language === 'ar'
         ? 'الاستشارة والتطوير الاستراتيجي'
         : 'Strategic Consulting & Development';
