@@ -17,7 +17,6 @@
   var ROOT = me ? me.src.replace(/brochure\.js(\?.*)?$/, '') : '/';
   var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
   if (lang !== 'fr' && lang !== 'ar') lang = 'en';
-  function isFrenchHomepage() { return lang === 'fr' && /\/fr\/(?:index\.html)?$/.test(location.pathname); }
 
   var T = {
     fr: {
@@ -41,7 +40,7 @@
       types: 'Type de bien',
       type_labels: ['Appartement', 'Programme neuf (sur plan)', 'Villa', 'Terrain', 'Local commercial'],
       optional: 'facultatif', site: 'Site web',
-      submit: /\/fr\/(?:index\.html)?$/.test(location.pathname) ? 'Recevoir ma brochure d’accompagnement' : 'Recevoir la brochure',
+      submit: 'Recevoir la brochure',
       legal: 'Vos informations servent à vous envoyer la brochure et à vous recontacter au sujet de votre projet.',
       privacy: 'Politique de confidentialité',
       err_fields: 'Merci d’indiquer votre prénom et une adresse e-mail valide.',
@@ -164,25 +163,6 @@
   var CSS = [
     '.bro-sec{background:var(--navy,#081a33);color:#fff;padding:clamp(4rem,7vw,7rem) 5%}',
     '.bro-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:3rem;align-items:start}',
-    '.bro-sec-simple .bro-grid{display:block;max-width:780px}',
-    '.bro-sec-simple{background:#f4f0e9;color:var(--navy,#081a33);padding-block:clamp(3.5rem,6vw,5.5rem)}',
-    '.bro-sec-simple .bro-copy{max-width:650px;margin:0 auto 2.2rem;text-align:center}',
-    '.bro-sec-simple .bro-copy .section-title{margin-bottom:.8rem}',
-    '.bro-sec-simple .bro-copy .section-title{color:var(--navy,#081a33)}',
-    '.bro-sec-simple .bro-copy p{margin:0 auto;max-width:58ch;color:#536071}',
-    '.bro-sec-simple .bro-form{border:1px solid #e3dccd;border-top:2px solid var(--copper,#C9A96E);box-shadow:0 12px 30px rgba(8,26,51,.08)}',
-    '.bro-sec-simple{background:var(--navy,#081a33);color:#fff}',
-    '.bro-sec-simple .bro-grid{display:grid;grid-template-columns:minmax(220px,.65fr) minmax(0,1fr);max-width:1100px;gap:5rem;align-items:start}',
-    '.bro-sec-simple .bro-copy{max-width:none;margin:0;text-align:start;padding-top:.4rem}',
-    '.bro-sec-simple .bro-copy .section-title{color:#fff}',
-    '.bro-sec-simple .bro-copy p{color:rgba(255,255,255,.62);margin:0;max-width:42ch}',
-    '.bro-sec-simple .bro-form{background:transparent;border:0;border-top:0;box-shadow:none;padding:0;color:#fff}',
-    '.bro-sec-simple .bro-field{color:rgba(255,255,255,.62)}',
-    '.bro-sec-simple .bro-field input,.bro-sec-simple .bro-field select{background:rgba(255,255,255,.05);border-color:rgba(210,180,134,.35);color:#fff}',
-    '.bro-sec-simple .bro-chips legend{color:rgba(255,255,255,.62)}',
-    '.bro-sec-simple .bro-chips span{border-color:rgba(210,180,134,.35);color:rgba(255,255,255,.82);background:rgba(255,255,255,.03)}',
-    '.bro-sec-simple .bro-chips input:checked+span{background:var(--copper,#b76a3f);border-color:var(--copper,#b76a3f);color:#fff}',
-    '.bro-sec-simple .bro-legal{color:rgba(255,255,255,.48)}',
     '.bro-copy .section-title{color:#fff}',
     '.bro-copy p{line-height:1.8;color:rgba(255,255,255,.78)}',
     '.bro-label{margin:1.8rem 0 .9rem;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--copper,#C9A96E)}',
@@ -229,7 +209,7 @@
     '.bro-close{position:absolute;top:.8rem;inset-inline-end:.8rem;width:40px;height:40px;border:0;background:transparent;color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}',
     '.bro-close:focus-visible{outline:2px solid var(--copper,#C9A96E)}',
     'html.bro-lock{overflow:hidden}',
-    '@media (max-width:900px){.bro-grid,.bro-sec-simple .bro-grid{grid-template-columns:minmax(0,1fr);gap:2rem}.bro-sec-simple .bro-copy{padding-top:0}}',
+    '@media (max-width:900px){.bro-grid{grid-template-columns:minmax(0,1fr);gap:2rem}}',
     '@media (max-width:560px){.bro-row{grid-template-columns:minmax(0,1fr)}.bro-form{padding:1.3rem}.bro-dialog-head{padding:1.3rem;padding-inline-end:3.4rem}}'
   ].join('\n');
 
@@ -240,23 +220,20 @@
     }).join('');
   }
 
-  function formHtml(profile, minimal) {
+  function formHtml(profile) {
     var times = ['lt3m', '3to12m', 'gt12m', 'info'];
-    var minimalProfiles = ['mre', 'resident', 'international'];
-    var minimalTypes = ['Appartement', 'Maison / villa', 'Terrain', 'Autre'];
-    return '<form class="bro-form' + (minimal ? ' bro-form-minimal' : '') + '" novalidate>' +
+    return '<form class="bro-form" novalidate>' +
       '<div class="bro-row">' +
-        '<label class="bro-field"><span>' + (minimal ? 'Nom' : T.first) + '</span><input name="first_name" type="text" autocomplete="name" required maxlength="60"></label>' +
+        '<label class="bro-field"><span>' + T.first + '</span><input name="first_name" type="text" autocomplete="given-name" required maxlength="60"></label>' +
         '<label class="bro-field"><span>' + T.email + '</span><input name="email" type="email" autocomplete="email" required maxlength="160" dir="ltr"></label>' +
       '</div>' +
-      '<fieldset class="bro-chips"><legend>' + (minimal ? 'Votre profil' : T.you) + '</legend>' + chips('radio', 'profile', minimal ? minimalProfiles : PROFILES, (minimal ? minimalProfiles : PROFILES).map(function (p) { return minimal ? { mre: 'MRE', resident: 'Résident au Maroc', international: 'Étranger' }[p] : T.profiles[p]; }), profile) + '</fieldset>' +
-      (minimal ? '' :
-        '<label class="bro-field"><span class="bro-when">' + (profile === 'seller' ? T.when_sell : T.when_buy) + '</span><select name="timeframe">' +
-          times.map(function (v) { return '<option value="' + v + '"' + (v === '3to12m' ? ' selected' : '') + '>' + T.times[v] + '</option>'; }).join('') +
-        '</select></label>') +
+      '<fieldset class="bro-chips"><legend>' + T.you + '</legend>' + chips('radio', 'profile', PROFILES, PROFILES.map(function (p) { return T.profiles[p]; }), profile) + '</fieldset>' +
+      '<label class="bro-field"><span class="bro-when">' + (profile === 'seller' ? T.when_sell : T.when_buy) + '</span><select name="timeframe">' +
+        times.map(function (v) { return '<option value="' + v + '"' + (v === '3to12m' ? ' selected' : '') + '>' + T.times[v] + '</option>'; }).join('') +
+      '</select></label>' +
       '<fieldset class="bro-chips"><legend>' + T.cities + '</legend>' + chips('checkbox', 'cities', CITY_VALUES, CITY_LABELS) + '</fieldset>' +
-      '<fieldset class="bro-chips"><legend>' + T.types + '</legend>' + chips('checkbox', 'property_types', minimal ? minimalTypes : TYPE_VALUES, minimal ? minimalTypes : T.type_labels) + '</fieldset>' +
-      (minimal ? '' : '<label class="bro-field"><span>WhatsApp <em>(' + T.optional + ')</em></span><input name="whatsapp" type="tel" autocomplete="tel" maxlength="30" placeholder="+33 6 12 34 56 78" dir="ltr"></label>') +
+      '<fieldset class="bro-chips"><legend>' + T.types + '</legend>' + chips('checkbox', 'property_types', TYPE_VALUES, T.type_labels) + '</fieldset>' +
+      '<label class="bro-field"><span>WhatsApp <em>(' + T.optional + ')</em></span><input name="whatsapp" type="tel" autocomplete="tel" maxlength="30" placeholder="+33 6 12 34 56 78" dir="ltr"></label>' +
       '<label class="bro-hp" aria-hidden="true">' + T.site + '<input name="website" type="text" tabindex="-1" autocomplete="off"></label>' +
       '<button type="submit" class="btn-gold">' + T.submit + '</button>' +
       '<p class="bro-msg" role="status" aria-live="polite"></p>' +
@@ -293,10 +270,9 @@
 
   function bind(form) {
     var msg = form.querySelector('.bro-msg'), btn = form.querySelector('button[type=submit]'), when = form.querySelector('.bro-when');
-    var minimal = form.classList.contains('bro-form-minimal');
     function values(name) { return [].map.call(form.querySelectorAll('[name="' + name + '"]:checked'), function (i) { return i.value; }); }
     form.addEventListener('change', function (e) {
-      if (when && e.target.name === 'profile') when.textContent = e.target.value === 'seller' ? T.when_sell : T.when_buy;
+      if (e.target.name === 'profile') when.textContent = e.target.value === 'seller' ? T.when_sell : T.when_buy;
     });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -308,20 +284,15 @@
       }
       if (!profile) { msg.className = 'bro-msg is-error'; msg.textContent = T.err_profile; form.querySelector('[name=profile]').focus(); return; }
       btn.disabled = true;
-      var selectedTypes = values('property_types');
       post({
         lang: lang, page: location.pathname, first_name: first, email: email,
-        profile: profile, timeframe: minimal ? null : form.timeframe.value,
-        cities: values('cities'), property_types: selectedTypes,
-        whatsapp: minimal ? '' : form.whatsapp.value.trim(), website: form.website.value
+        profile: profile, timeframe: form.timeframe.value,
+        cities: values('cities'), property_types: values('property_types'),
+        whatsapp: form.whatsapp.value.trim(), website: form.website.value
       })
         .then(function (d) {
-          if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'brochure', profile: profile });
-          if (minimal) {
-            form.innerHTML = '<div class="bro-done"><h3>' + T.thanks.replace('{name}', esc(first)) + '</h3><p>' + (d.delivered ? T.sent : T.pending) + '</p></div>';
-            return;
-          }
           var seller = profile === 'seller', phone = esc(form.whatsapp.value.trim());
+          if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'brochure', profile: profile });
           form.innerHTML = '<div class="bro-done"><h3>' + T.thanks.replace('{name}', esc(first)) + '</h3>' +
             '<p>' + (d.delivered ? T.sent : T.pending) + '</p>' +
             '<p class="bro-next-q">' + (seller ? T.next_sell : T.next_buy) + '</p>' +
@@ -342,8 +313,8 @@
     return form;
   }
 
-  function mountForm(container, profile, minimal) {
-    container.insertAdjacentHTML('beforeend', formHtml(profile, minimal));
+  function mountForm(container, profile) {
+    container.insertAdjacentHTML('beforeend', formHtml(profile));
     return bind(container.lastElementChild);
   }
 
@@ -351,20 +322,15 @@
   function renderSection(sec) {
     var profile = sec.getAttribute('data-profile') || '';
     if (PROFILES.indexOf(profile) < 0) profile = '';
-    var simple = sec.hasAttribute('data-simple-form');
-    var intro = simple
-      ? 'Recevez par e-mail notre brochure d’accompagnement immobilier. Elle vous présente Rahim International et les prochaines étapes pour préparer un premier échange avec notre équipe.'
-      : T.lead[profile || 'any'] + ' ' + T.intro;
     sec.classList.add('bro-sec');
-    if (simple) sec.classList.add('bro-sec-simple');
     sec.innerHTML = '<div class="bro-grid"><div class="bro-copy">' +
       '<h2 class="section-title">' + T.title + '</h2>' +
-      '<p>' + intro + '</p>' +
-      (simple || profile === 'seller' ? '' :
+      '<p>' + T.lead[profile || 'any'] + ' ' + T.intro + '</p>' +
+      (profile === 'seller' ? '' :
         '<p class="bro-label">' + T.inside + '</p><ul class="bro-list">' + T.items.map(function (i) { return '<li>' + i + '</li>'; }).join('') + '</ul>' +
         '<p class="bro-after">' + T.after + '</p>') +
       '</div><div class="bro-slot"></div></div>';
-    mountForm(sec.querySelector('.bro-slot'), profile, simple);
+    mountForm(sec.querySelector('.bro-slot'), profile);
   }
 
   // fenêtre, pour les pages sans section
@@ -372,15 +338,14 @@
   function openDialog() {
     if (!dialog) {
       var profile = pageProfile();
-      var minimal = isFrenchHomepage();
       dialog = document.createElement('dialog');
       dialog.className = 'bro-dialog';
       dialog.setAttribute('aria-labelledby', 'bro-dialog-title');
       dialog.innerHTML = '<div class="bro-dialog-inner"><div class="bro-dialog-head"><h2 id="bro-dialog-title">' + T.title + '</h2>' +
-        '<p>' + (minimal ? 'Indiquez vos coordonnées et votre projet. Nous vous envoyons la brochure par e-mail.' : T.lead[profile || 'any'] + ' ' + T.intro + (profile === 'seller' ? '' : ' ' + T.after)) + '</p></div>' +
+        '<p>' + T.lead[profile || 'any'] + ' ' + T.intro + (profile === 'seller' ? '' : ' ' + T.after) + '</p></div>' +
         '<button type="button" class="bro-close" aria-label="' + T.close + '">×</button><div class="bro-slot"></div></div>';
       document.body.appendChild(dialog);
-      mountForm(dialog.querySelector('.bro-slot'), profile, minimal);
+      mountForm(dialog.querySelector('.bro-slot'), profile);
       dialog.querySelector('.bro-close').addEventListener('click', function () { dialog.close(); });
       dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
       dialog.addEventListener('close', function () { document.documentElement.classList.remove('bro-lock'); });
@@ -416,8 +381,6 @@
     });
     if (location.hash === '#brochure' && !document.querySelector('[data-brochure-section]')) openDialog();
   }
-
-  window.RI_BROCHURE_INIT = init;
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
