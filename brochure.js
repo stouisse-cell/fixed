@@ -164,6 +164,25 @@
   var CSS = [
     '.bro-sec{background:var(--navy,#081a33);color:#fff;padding:clamp(4rem,7vw,7rem) 5%}',
     '.bro-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:3rem;align-items:start}',
+    '.bro-sec-simple .bro-grid{display:block;max-width:780px}',
+    '.bro-sec-simple{background:#f4f0e9;color:var(--navy,#081a33);padding-block:clamp(3.5rem,6vw,5.5rem)}',
+    '.bro-sec-simple .bro-copy{max-width:650px;margin:0 auto 2.2rem;text-align:center}',
+    '.bro-sec-simple .bro-copy .section-title{margin-bottom:.8rem}',
+    '.bro-sec-simple .bro-copy .section-title{color:var(--navy,#081a33)}',
+    '.bro-sec-simple .bro-copy p{margin:0 auto;max-width:58ch;color:#536071}',
+    '.bro-sec-simple .bro-form{border:1px solid #e3dccd;border-top:2px solid var(--copper,#C9A96E);box-shadow:0 12px 30px rgba(8,26,51,.08)}',
+    '.bro-sec-simple{background:var(--navy,#081a33);color:#fff}',
+    '.bro-sec-simple .bro-grid{display:grid;grid-template-columns:minmax(220px,.65fr) minmax(0,1fr);max-width:1100px;gap:5rem;align-items:start}',
+    '.bro-sec-simple .bro-copy{max-width:none;margin:0;text-align:start;padding-top:.4rem}',
+    '.bro-sec-simple .bro-copy .section-title{color:#fff}',
+    '.bro-sec-simple .bro-copy p{color:rgba(255,255,255,.62);margin:0;max-width:42ch}',
+    '.bro-sec-simple .bro-form{background:transparent;border:0;border-top:0;box-shadow:none;padding:0;color:#fff}',
+    '.bro-sec-simple .bro-field{color:rgba(255,255,255,.62)}',
+    '.bro-sec-simple .bro-field input,.bro-sec-simple .bro-field select{background:rgba(255,255,255,.05);border-color:rgba(210,180,134,.35);color:#fff}',
+    '.bro-sec-simple .bro-chips legend{color:rgba(255,255,255,.62)}',
+    '.bro-sec-simple .bro-chips span{border-color:rgba(210,180,134,.35);color:rgba(255,255,255,.82);background:rgba(255,255,255,.03)}',
+    '.bro-sec-simple .bro-chips input:checked+span{background:var(--copper,#b76a3f);border-color:var(--copper,#b76a3f);color:#fff}',
+    '.bro-sec-simple .bro-legal{color:rgba(255,255,255,.48)}',
     '.bro-copy .section-title{color:#fff}',
     '.bro-copy p{line-height:1.8;color:rgba(255,255,255,.78)}',
     '.bro-label{margin:1.8rem 0 .9rem;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--copper,#C9A96E)}',
@@ -210,7 +229,7 @@
     '.bro-close{position:absolute;top:.8rem;inset-inline-end:.8rem;width:40px;height:40px;border:0;background:transparent;color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}',
     '.bro-close:focus-visible{outline:2px solid var(--copper,#C9A96E)}',
     'html.bro-lock{overflow:hidden}',
-    '@media (max-width:900px){.bro-grid{grid-template-columns:minmax(0,1fr);gap:2rem}}',
+    '@media (max-width:900px){.bro-grid,.bro-sec-simple .bro-grid{grid-template-columns:minmax(0,1fr);gap:2rem}.bro-sec-simple .bro-copy{padding-top:0}}',
     '@media (max-width:560px){.bro-row{grid-template-columns:minmax(0,1fr)}.bro-form{padding:1.3rem}.bro-dialog-head{padding:1.3rem;padding-inline-end:3.4rem}}'
   ].join('\n');
 
@@ -332,15 +351,20 @@
   function renderSection(sec) {
     var profile = sec.getAttribute('data-profile') || '';
     if (PROFILES.indexOf(profile) < 0) profile = '';
+    var simple = sec.hasAttribute('data-simple-form');
+    var intro = simple
+      ? 'Recevez par e-mail notre brochure d’accompagnement immobilier. Elle vous présente Rahim International et les prochaines étapes pour préparer un premier échange avec notre équipe.'
+      : T.lead[profile || 'any'] + ' ' + T.intro;
     sec.classList.add('bro-sec');
+    if (simple) sec.classList.add('bro-sec-simple');
     sec.innerHTML = '<div class="bro-grid"><div class="bro-copy">' +
       '<h2 class="section-title">' + T.title + '</h2>' +
-      '<p>' + T.lead[profile || 'any'] + ' ' + T.intro + '</p>' +
-      (profile === 'seller' ? '' :
+      '<p>' + intro + '</p>' +
+      (simple || profile === 'seller' ? '' :
         '<p class="bro-label">' + T.inside + '</p><ul class="bro-list">' + T.items.map(function (i) { return '<li>' + i + '</li>'; }).join('') + '</ul>' +
         '<p class="bro-after">' + T.after + '</p>') +
       '</div><div class="bro-slot"></div></div>';
-    mountForm(sec.querySelector('.bro-slot'), profile);
+    mountForm(sec.querySelector('.bro-slot'), profile, simple);
   }
 
   // fenêtre, pour les pages sans section
@@ -392,6 +416,8 @@
     });
     if (location.hash === '#brochure' && !document.querySelector('[data-brochure-section]')) openDialog();
   }
+
+  window.RI_BROCHURE_INIT = init;
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();

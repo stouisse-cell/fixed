@@ -654,15 +654,24 @@
   .rh-steps-note { margin: 2.2rem 0 0; font-size: 1.05rem; line-height: 1.7; color: rgba(255,255,255,.85); }
   .rh-steps-cta { margin-top: 1.6rem; }
   .rh-steps a { color: var(--gold); }
-  .rh-pro { background: #ece5d8; padding: clamp(2.2rem, 5vw, 3rem) 5%; }
+  .rh-pro { background: var(--navy); padding: clamp(3rem, 6vw, 5rem) 5%; }
   .rh-pro .rh-wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2.5rem; }
-  .rh-pro h2 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.6rem; color: var(--navy); margin: 0 0 .3rem; }
+  .rh-pro h2 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(2rem, 3.5vw, 3rem); color: #fff; margin: 0 0 .8rem; }
   [dir="rtl"] .rh-pro h2 { font-family: 'Amiri', serif; }
-  .rh-pro p { margin: 0; color: #3d4a5c; line-height: 1.7; max-width: 640px; }
+  .rh-pro p { margin: 0; color: rgba(255,255,255,.76); line-height: 1.7; max-width: 640px; }
   .rh-pro a { color: var(--copper-dark, #87452c); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; white-space: nowrap; }
   [dir="rtl"] .rh-pro a { letter-spacing: 0; font-size: .95rem; }
   .rh-pro p + p { margin-top: .6rem; }
   .rh-pro .rh-label { margin-bottom: .5rem; }
+  .rh-contact-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+  .rh-contact-grid .contact-form { margin: 0; }
+  .rh-contact-grid .form-submit { width: auto; min-width: 190px; }
+  .homepage-prefill { display: grid; gap: .7rem; margin-bottom: .2rem; }
+  .homepage-prefill-label { color: rgba(255,255,255,.6); font-size: .68rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; }
+  .homepage-prefill-options { display: flex; flex-wrap: wrap; gap: .55rem; }
+  .homepage-prefill-options button { border: 1px solid rgba(210,180,134,.35); background: transparent; color: rgba(255,255,255,.8); padding: .65rem .8rem; font: inherit; font-size: .78rem; cursor: pointer; }
+  .homepage-prefill-options button:hover, .homepage-prefill-options button:focus-visible { border-color: var(--gold); color: #fff; }
+  @media (max-width: 800px) { .rh-contact-grid { grid-template-columns: 1fr; gap: 2rem; } }
   .rh-cta-note { margin: .7rem 0 0; font-size: .82rem; color: rgba(255,255,255,.62); }
   .rh-trust { margin: 1.4rem 0 0; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.7); }
   [dir="rtl"] .rh-trust { letter-spacing: 0; font-size: .9rem; }
@@ -689,13 +698,6 @@
   .rh-card p { margin: 0 0 1.2rem; line-height: 1.75; color: #3d4a5c; }
   .rh-card span { margin-top: auto; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--copper-dark, #87452c); }
   [dir="rtl"] .rh-card span { letter-spacing: 0; font-size: .9rem; }
-  .rh-service-list { display: grid; gap: 1.1rem; max-width: 980px; margin: 0 auto; }
-  .rh-service { display: grid; grid-template-columns: minmax(180px, .7fr) minmax(0, 1.3fr); align-items: stretch; background: #fff; border: 1px solid #e3dccd; color: var(--navy); text-decoration: none; transition: box-shadow .25s, transform .25s; }
-  .rh-service:hover, .rh-service:focus-visible { box-shadow: 0 14px 34px rgba(7,17,31,.1); transform: translateY(-2px); }
-  .rh-service img { width: 100%; height: 100%; min-height: 150px; object-fit: cover; display: block; }
-  .rh-service > div { display: flex; flex-direction: column; justify-content: center; padding: 1.6rem 2rem; }
-  .rh-service h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.8rem; line-height: 1.15; margin: 0 0 .55rem; color: var(--navy); }
-  .rh-service p { margin: 0; line-height: 1.7; color: #3d4a5c; }
   .rh-cream2 { background: #fff; color: var(--navy); }
   .rh-ali .section-title { margin-bottom: 1.4rem; }
   .rh-ali .rh-role { margin: -.7rem 0 1.2rem; font-size: .75rem; letter-spacing: .16em; text-transform: uppercase; color: var(--copper-dark, #87452c); }
@@ -763,7 +765,6 @@
   .rh-contacts a:hover { color: var(--gold); }
   @media (max-width: 1000px) { .rh-cards { grid-template-columns: minmax(0, 1fr); max-width: 560px; } }
   @media (max-width: 860px) { .rh-intro { grid-template-columns: minmax(0, 1fr); } }
-  @media (max-width: 640px) { .rh-service { grid-template-columns: minmax(0, 1fr); } .rh-service img { min-height: 170px; } .rh-service > div { padding: 1.3rem 1.4rem 1.5rem; } }
   @media (max-width: 640px) { .rh-end-actions .btn-primary, .rh-end-actions .btn-outline, .rh-steps-cta .btn-primary { flex: 1 1 100%; text-align: center; } }
   @media (max-width: 640px) {
     .rh-tiles { grid-template-columns: minmax(0, 1fr); }
@@ -780,6 +781,27 @@
   .rh-receive strong { display: block; font-size: .68rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin-bottom: .5rem; }
   [dir="rtl"] .rh-receive strong { letter-spacing: 0; font-size: .85rem; }
   @media (max-width: 760px) { .rh-receive { grid-template-columns: minmax(0, 1fr); } }
+  .rh-service-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.5rem); margin-top: 2.5rem; }
+  .rh-service { display: block; overflow: hidden; background: #fff; border: 0; color: var(--navy); text-decoration: none; box-shadow: 0 16px 40px rgba(0,0,0,.16); }
+  .rh-service img { display: block; width: 100%; height: 260px; object-fit: cover; }
+  .rh-service > div { padding: 1.35rem 1.5rem 1.55rem; }
+  .rh-service h3 { margin: 0 0 .55rem; font-family: 'Cormorant Garamond', serif; font-size: clamp(1.55rem, 2.2vw, 2rem); font-weight: 400; line-height: 1.1; }
+  .rh-service p { margin: 0; color: #536071; font-size: .92rem; line-height: 1.65; }
+  .rh-service-category { margin-bottom: .7rem !important; color: var(--copper-dark,#87452c) !important; font-size: .68rem !important; letter-spacing: .14em; text-transform: uppercase; }
+  .rh-service span { display: inline-block; margin-top: 1.1rem; color: var(--copper-dark,#87452c); font-size: .78rem; letter-spacing: .08em; }
+  .rh-dark .section-eyebrow { color: var(--gold); }
+  .rh-dark .section-title em { color: var(--gold); }
+  .rh-service:hover { transform: translateY(-4px); box-shadow: 0 22px 46px rgba(0,0,0,.24); transition: transform .2s ease, box-shadow .2s ease; }
+  @media (max-width: 850px) { .rh-service-list { grid-template-columns: 1fr; max-width: 620px; } .rh-service { display: grid; grid-template-columns: 180px 1fr; } .rh-service img { height: 100%; min-height: 150px; } }
+  @media (max-width: 520px) { .rh-service { display: block; } .rh-service img { height: 210px; } }
+  .rh-break-band { position: relative; min-height: 220px; display: grid; place-items: center; overflow: hidden; background: var(--navy); }
+  .rh-break-band img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .48; }
+  .rh-break-band::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,26,51,.88), rgba(8,26,51,.42), rgba(8,26,51,.82)); }
+  .rh-break-band p { position: relative; z-index: 1; margin: 0; color: #fff; font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 3vw, 2.5rem); letter-spacing: .04em; text-align: center; }
+  .rh-editorial { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 5rem; align-items: center; }
+  .rh-editorial .rh-lead { max-width: 680px; }
+  .rh-cabinet img { display: block; width: 100%; max-height: 430px; object-fit: cover; }
+  @media (max-width: 850px) { .rh-editorial { grid-template-columns: 1fr; gap: 2rem; } }
 </style>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Immobilier à Kénitra, Rabat et Salé | Rahim International">
@@ -809,21 +831,13 @@
   </a>
   <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="nav-links" aria-expanded="false"><span></span></button>
   <ul class="nav-links" id="nav-links">
-    <li class="nav-dropdown">
-      <button class="nav-dropdown-toggle" type="button" aria-haspopup="true">Acheteurs</button>
-      <div class="nav-dropdown-menu">
-        <a href="investors-mre.html">Diaspora marocaine / MRE</a>
-        <a href="investors-international.html">Acheteurs internationaux</a>
-        <a href="investors-local.html">Résidents au Maroc</a>
-      </div>
-    </li>
+    <li><a href="accompagnement-immobilier.html">Accompagnement immobilier</a></li>
     <li><a href="services-developers.html">Promoteurs &amp; propriétaires</a></li>
     <li class="nav-dropdown">
       <button class="nav-dropdown-toggle" type="button" aria-haspopup="true">Ressources</button>
       <div class="nav-dropdown-menu">
         <a href="guides/index.html">Tous nos guides</a>
         <a href="guides/buying-property-morocco.html">Acheter au Maroc</a>
-        <a href="guides/mre-buying-guide.html">Guide d&#x27;achat MRE</a>
         <a href="guides/guide-financement-immobilier.html">Financement et Daam Sakane</a>
         <a href="guides/preconstruction-guide.html">Achat sur plan (VEFA)</a>
         <a href="guides/kenitra-guide-quartiers.html">Quartiers de Kénitra</a>
@@ -833,9 +847,9 @@
     <li><a href="about.html">À propos</a></li>
     <li><a href="index.html#contact">Contact</a></li>
     <li class="language-switcher"><a href="../index.html">EN</a><a href="index.html" class="active">FR</a><a href="../ar/index.html">AR</a></li>
-    <li class="nav-cta-item"><a href="#brochure" data-brochure class="nav-cta">Recevoir la brochure d’accompagnement</a></li>
+    <li class="nav-cta-item"><a href="#brochure" data-brochure class="nav-cta">Recevoir la brochure d&#x27;accompagnement</a></li>
   </ul>
-  <a href="#brochure" data-brochure class="nav-cta">Recevoir la brochure d’accompagnement</a>
+  <a href="#brochure" data-brochure class="nav-cta">Recevoir la brochure d&#x27;accompagnement</a>
 </nav>
 
 <main>
@@ -848,51 +862,86 @@
     <div class="rh-copy">
       <p class="hero-eyebrow">Conseil et courtage immobilier · Kénitra · Rabat · Salé</p>
       <h1>Nous comblons la distance.<br><em>Et vous menons jusqu'à l'autre rive.</em></h1>
-      <p class="rh-sub">Votre partenaire immobilier au Maroc. Une connaissance approfondie du marché, une approche fondée sur la recherche et l'analyse, et une présence sur le terrain pour concrétiser vos projets, où que vous soyez.</p>
-      <div class="rh-actions"><a href="#brochure" data-brochure class="btn-primary">Recevoir la brochure d'accompagnement</a></div>
-      <p class="rh-cta-note">Gratuit · Sans engagement</p>
+      <p class="rh-sub">Votre partenaire immobilier au Maroc. Nous associons connaissance du marché, recherche, analyse et présence sur le terrain pour vous permettre d'avancer dans vos projets immobiliers avec clarté et confiance.</p>
+      <div class="rh-actions"><a href="#services" class="btn-primary">Découvrir nos services</a><a href="#brochure" data-brochure class="btn-outline">Recevoir notre brochure</a></div>
       <p class="rh-trust">Recherche · Analyse · Conseil · Courtage</p>
     </div>
   </section>
 
-  <!-- QUI SOMMES-NOUS -->
+  <!-- NOTRE RAISON D'ÊTRE -->
   <section class="rh-sec rh-light" id="about">
-    <div class="rh-wrap rh-intro">
+    <div class="rh-wrap rh-editorial">
       <div>
-        <p class="section-eyebrow">Qui sommes-nous</p>
-        <h2 class="section-title">Une expertise locale.<br><em>Une perspective internationale.</em></h2>
-        <p class="rh-lead">Rahim International est un cabinet de conseil et de courtage immobilier établi à Kénitra, à vocation nationale et internationale.</p>
-        <p class="rh-lead">La connaissance du marché est au cœur de notre métier. Nous associons recherche de terrain, analyse des données, expertise immobilière et outils numériques pour éclairer les décisions de nos clients et apporter structure, rigueur et transparence à leurs projets.</p>
-        <p class="rh-lead">Notre mission est de rapprocher les opportunités du marché immobilier marocain des acquéreurs et investisseurs, au Maroc comme à l'étranger.</p>
+        <p class="section-eyebrow">Notre raison d'être</p>
+        <h2 class="section-title">Un marché riche en opportunités.<br><em>Mais encore complexe à naviguer.</em></h2>
       </div>
       <div>
-        <p class="rh-label">Notre métier</p>
-        <p class="rh-lead"><strong>Recherche · Analyse · Conseil · Courtage</strong></p>
+        <p class="rh-lead">Le marché immobilier marocain présente un potentiel considérable. Pourtant, la fragmentation de l'information, le manque de visibilité sur les opportunités et la complexité des démarches rendent le parcours immobilier souvent long et difficile à structurer.</p>
+        <p class="rh-lead">Rahim International est né de la volonté de combler ces écarts. Notre rôle est de faciliter l'accès au marché, de structurer la recherche et d'apporter aux acquéreurs, investisseurs et professionnels de l'immobilier les moyens de prendre des décisions éclairées.</p>
       </div>
     </div>
   </section>
 
   <!-- NOS SERVICES -->
-  <section class="rh-sec rh-light" id="services">
+  <section class="rh-sec rh-dark" id="services">
     <div class="rh-wrap">
       <p class="section-eyebrow">Nos services</p>
-      <h2 class="section-title">Notre expertise <em>à votre service.</em></h2>
+      <h2 class="section-title">Notre expertise.<br><em>Au service de vos projets.</em></h2>
       <div class="rh-service-list">
-        <a class="rh-service" href="services-buyers.html"><img src="../architectural-planning-meeting.png" alt="" loading="lazy" decoding="async"><div><h3>Conseil et courtage immobilier</h3><p>Conseil, orientation et mise en relation avec les opportunités du marché immobilier.</p></div></a>
-        <a class="rh-service" href="investors-local.html"><img src="../virtual-tour-modern-living-room.png" alt="" loading="lazy" decoding="async"><div><h3>Accompagnement immobilier à distance sur mesure</h3><p>Un service personnalisé pour les acquéreurs souhaitant nous confier leur projet immobilier au Maroc.</p></div></a>
-        <a class="rh-service" href="services-developers.html"><img src="../modern-courtyard-reflecting-pool.png" alt="" loading="lazy" decoding="async"><div><h3>Commercialisation immobilière</h3><p>Des solutions de commercialisation destinées aux promoteurs et propriétaires pour atteindre les acquéreurs au Maroc et à l'international.</p></div></a>
+        <a class="rh-service" href="accompagnement-immobilier.html"><img src="../keys-to-your-new-home.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Acquéreurs &amp; investisseurs</p><h3>Accompagnement immobilier</h3><p>De la définition de votre projet à sa concrétisation, nous vous aidons à naviguer le marché immobilier marocain avec méthode, que vous soyez au Maroc ou à l'étranger.</p><span>Découvrir notre accompagnement →</span></div></a>
+        <a class="rh-service" href="services-developers.html"><img src="../modern-courtyard-reflecting-pool.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Promoteurs &amp; propriétaires</p><h3>Commercialisation immobilière</h3><p>Nous rapprochons vos biens des acquéreurs locaux et internationaux grâce à une approche associant stratégie, marketing et développement commercial.</p><span>Découvrir nos solutions →</span></div></a>
       </div>
     </div>
   </section>
 
-  <section class="rh-sec rh-dark" aria-label="Demander la brochure">
-    <div class="rh-wrap" style="text-align:center;">
-      <p class="rh-intro-text" style="margin:0 0 1.4rem;">Un projet immobilier au Maroc&nbsp;?</p>
-      <a href="#brochure" data-brochure class="btn-primary">Recevoir la brochure d'accompagnement</a>
+  <!-- LE CABINET -->
+  <section class="rh-sec rh-cream2" id="cabinet">
+    <div class="rh-wrap rh-editorial rh-cabinet">
+      <div><img src="../architectural-planning-meeting.png" alt="Réunion de travail autour d'un projet immobilier" loading="lazy" decoding="async"></div>
+      <div>
+        <p class="section-eyebrow">Le cabinet</p>
+        <h2 class="section-title">Une expertise locale.<br><em>Une perspective internationale.</em></h2>
+        <p class="rh-lead">Rahim International est un cabinet de conseil et de courtage immobilier établi à Kénitra, à vocation nationale et internationale.</p>
+        <p class="rh-lead">La connaissance du marché est au cœur de notre métier. Nous associons recherche de terrain, analyse des données, conseil et outils numériques pour apporter davantage de structure et de transparence au marché immobilier.</p>
+        <a href="about.html">Découvrir le cabinet →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARLONS DE VOTRE PROJET -->
+  <section class="rh-pro" id="contact" aria-labelledby="contact-title">
+    <div class="rh-wrap rh-contact-grid">
+      <div>
+        <p class="rh-label">Parlons de votre projet</p>
+        <h2 id="contact-title">Tout projet commence<br><em>par un premier échange.</em></h2>
+        <p>Vous envisagez une acquisition, un investissement ou la commercialisation d'un bien immobilier au Maroc ? Découvrez comment Rahim International peut vous accompagner.</p>
+        <div class="rh-actions"><a href="#brochure" data-brochure class="btn-outline">Recevoir notre brochure</a></div>
+      </div>
+      <form id="contact-form" class="contact-form" action="https://formspree.io/f/xojypvlq" method="POST" data-sending="Envoi en cours…" data-success="Message envoyé. Nous vous répondrons très prochainement." data-error="Une erreur s’est produite. Veuillez nous écrire directement à contact@rahiminternational.com.">
+        <input type="hidden" name="subject" value="Demande de contact (FR), Rahim International">
+        <div data-lead-capture="true" hidden></div>
+        <div class="form-group"><label class="form-label" for="contact-name">Nom</label><input id="contact-name" name="name" type="text" class="form-input" required></div>
+        <div class="form-group"><label class="form-label" for="contact-email">E-mail</label><input id="contact-email" name="email" type="email" class="form-input" dir="ltr" required></div>
+        <div class="form-group"><label class="form-label" for="contact-subject">Votre projet</label><select id="contact-subject" name="project_type" class="form-select" required><option value="">Choisir</option><option>Acquisition immobilière</option><option>Investissement immobilier</option><option>Commercialisation immobilière</option><option>Autre</option></select></div>
+        <div class="form-group"><label class="form-label" for="contact-message">Message</label><div class="homepage-prefill"><span class="homepage-prefill-label">Commencer avec</span><div class="homepage-prefill-options"><button type="button" data-prefill="Bonjour, je souhaite acheter un bien immobilier au Maroc et échanger sur mon projet.">Acheter un bien</button><button type="button" data-prefill="Bonjour, je souhaite échanger au sujet d’un investissement immobilier au Maroc.">Investir au Maroc</button><button type="button" data-prefill="Bonjour, je représente un promoteur ou un propriétaire et je souhaite discuter de la commercialisation d’un bien.">Commercialiser un bien</button></div></div><textarea id="contact-message" name="message" class="form-textarea" placeholder="Parlez-nous de votre projet…" required></textarea></div>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+        <button type="submit" class="form-submit">Envoyer</button>
+      </form>
     </div>
   </section>
 
 </main>
+
+<script>
+  document.querySelectorAll('[data-prefill]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var message = document.querySelector('#contact-message');
+      if (!message) return;
+      message.value = button.getAttribute('data-prefill');
+      message.focus();
+    });
+  });
+</script>
 
 <!-- FOOTER -->
 <footer>
@@ -903,10 +952,10 @@
       <p class="footer-tagline">Conseil et courtage immobilier pour les Marocains du monde, les résidents au Maroc et les investisseurs internationaux. Kénitra · Rabat · Salé.</p>
     </div>
     <div>
-      <div class="footer-col-label">Navigation</div><div class="footer-links"><a href="index.html">Accueil</a><a href="investors-mre.html">Diaspora marocaine / MRE</a><a href="investors-international.html">Acheteurs internationaux</a><a href="investors-local.html">Résidents au Maroc</a><a href="services-developers.html">Promoteurs immobiliers et propriétaires</a><a href="about.html">À propos</a></div>
+      <div class="footer-col-label">Navigation</div><div class="footer-links"><a href="index.html">Accueil</a><a href="accompagnement-immobilier-mre.html">Diaspora marocaine / MRE</a><a href="accompagnement-immobilier-international.html">Acheteurs internationaux</a><a href="accompagnement-immobilier-residents.html">Résidents au Maroc</a><a href="services-developers.html">Promoteurs immobiliers et propriétaires</a><a href="conseil-strategie-immobiliere.html">Conseil et stratégie immobilière</a><a href="about.html">À propos</a></div>
     </div>
     <div>
-      <div class="footer-col-label">Ressources</div><div class="footer-links"><a href="guides/index.html">Guides</a><a href="#brochure" data-brochure>Recevoir la brochure d’accompagnement</a><a href="../privacy-policy.html">Politique de confidentialité</a></div>
+      <div class="footer-col-label">Ressources</div><div class="footer-links"><a href="guides/index.html">Guides</a><a href="#brochure" data-brochure>Recevoir la brochure</a><a href="../privacy-policy.html">Politique de confidentialité</a></div>
     </div>
     <div><div class="footer-col-label">Analyses de marché</div><div class="footer-links"><a href="analyses-marche/index.html">Toutes les analyses</a><a href="analyses-marche/ecarts-marche-immobilier-maroc.html">Les trois écarts du marché</a><a href="analyses-marche/choisir-le-quartier-avant-lappartement.html">Choisir le quartier avant l’appartement</a><a href="analyses-marche/analyse-marche-kenitra.html">Analyse du marché de Kénitra</a><a href="analyses-marche/kenitra-quartiers.html">La géographie de la valeur à Kénitra</a><a href="analyses-marche/tendances-marche-kenitra.html">Tendances du marché aujourd’hui</a></div></div>
     <div>
@@ -996,6 +1045,6 @@
   }
 })();
 </script>
-<script src="../shared.js"></script>
+<script src="../shared.js?v=20261205-9"></script>
 </body>
 </html>

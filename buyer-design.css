@@ -35,6 +35,13 @@
 .buyer-design .mre-presence-copy a { color: #f2e4ce; font-size: .85rem; text-decoration: none; border-bottom: 1px solid #a18b67; padding-bottom: .35rem; }
 .buyer-design #formules { background: #091b30; }
 .buyer-design #formules .mre-eyebrow { color: #dfc79f; }
+.buyer-design #formules .mre-formula-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 4rem; align-items: center; }
+.buyer-design #formules .mre-formula-intro { color: rgba(255,255,255,.78); font-size: 1.05rem; line-height: 1.85; }
+.buyer-design #formules .mre-included { border-top: 1px solid rgba(255,255,255,.3); }
+.buyer-design #formules .mre-included-title { padding: 0 0 .9rem; color: #dfc79f; font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; }
+.buyer-design #formules .mre-included ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; }
+.buyer-design #formules .mre-included li { position: relative; padding: .85rem 0 .85rem 1.2rem; border-bottom: 1px solid rgba(255,255,255,.14); color: rgba(255,255,255,.82); font-size: .92rem; line-height: 1.5; }
+.buyer-design #formules .mre-included li::before { content: '✓'; position: absolute; left: 0; color: #dfc79f; }
 .buyer-design #formules h2 { margin-bottom: 3rem; }
 .buyer-design .bp-plans { gap: 1.5rem; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-top: 1rem; }
 .buyer-design .bp-plan { padding: 2.4rem 1.8rem 1.7rem; background: #faf9f6; border: 1px solid #dce0e2; border-radius: 3px; }
@@ -63,6 +70,25 @@
 .buyer-design .bp-steps li:last-child::before { background: var(--navy); border-color: var(--navy); color: #eddbbd; }
 .buyer-design .bp-steps strong { font-size: 1.4rem; margin-bottom: .8rem; }
 .buyer-design .bp-steps span { letter-spacing: .06em; font-size: .62rem; }
+.buyer-design .mre-start .bp-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+.buyer-design .mre-start .bp-steps li { border: 0; padding: 4.2rem 2rem 0 0; background: transparent; min-height: 0; }
+.buyer-design .mre-start .bp-steps li::before { content: '0' counter(start-step); display: block; width: auto; height: auto; border: 0; border-radius: 0; background: #f5f1e9; padding: 0 .8rem 0 0; margin: 0; color: var(--copper-dark); font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; line-height: 1; }
+.buyer-design .mre-start .bp-steps li:not(:last-child)::after { content: none; }
+.buyer-design .mre-start { background: #faf9f6; color: var(--navy); }
+.buyer-design .mre-start .mre-eyebrow { color: var(--copper-dark); }
+.buyer-design .mre-start h2 { color: var(--navy); }
+.buyer-design .mre-start .bp-steps { position: relative; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 3rem; counter-reset: start-step; }
+.buyer-design .mre-start .bp-steps::before { content: ''; position: absolute; top: 1.25rem; left: 0; right: 0; border-top: 1px solid rgba(135,69,44,.45); }
+.buyer-design .mre-start .bp-steps li, .buyer-design .mre-start .bp-steps li:last-child { padding: 4rem 2rem 0 0; color: #3d4a5c; }
+.buyer-design .mre-start .bp-steps li::before { content: counter(start-step); counter-increment: start-step; position: absolute; top: 0; left: 0; display: block; width: auto; height: auto; border: 0; border-radius: 0; background: #faf9f6; padding: 0 .8rem 0 0; color: var(--copper-dark); font-family: 'Cormorant Garamond', serif; font-size: 3rem; line-height: 1; }
+.buyer-design .mre-start .bp-steps strong { color: var(--navy); font-size: 1.55rem; }
+.buyer-design .mre-start .bp-steps span { color: var(--copper-dark); }
+@media (max-width: 850px) {
+  .buyer-design .mre-start .bp-steps { grid-template-columns: 1fr; gap: 1.8rem; }
+  .buyer-design .mre-start .bp-steps::before { top: 0; bottom: 0; left: 1rem; right: auto; border-top: 0; border-left: 1px solid rgba(135,69,44,.45); }
+  .buyer-design .mre-start .bp-steps li, .buyer-design .mre-start .bp-steps li:last-child { padding: 0 0 0 4rem; }
+  .buyer-design .mre-start .bp-steps li::before { top: 0; left: 0; padding: 0 .8rem 0 0; }
+}
 .buyer-design .bp-choice { margin-top: 3rem; border: 1px solid #d9c7a7; border-left: 3px solid #b59a6a; padding: 1.6rem 1.8rem; background: #f2eee5; line-height: 1.8; }
 .buyer-design .bp-choice strong { display: block; font-size: 1.6rem; margin-bottom: .5rem; }
 .buyer-design .bp-faq { max-width: none; }

@@ -1308,6 +1308,36 @@ footer {
 .form-submit:hover { opacity: 0.88; }
 .form-status { min-height: 1.2rem; font-size: 0.82rem; font-weight: 300; line-height: 1.6; color: rgba(255,255,255,0.7); }
 .form-status.is-success { color: #9ee6b3; }
+
+/* Buyer-page onboarding timeline */
+.mre-start { background: #f5f1e9; }
+.mre-start .bp-steps { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; counter-reset: start-step; }
+.mre-start .bp-steps::before { content: ''; position: absolute; top: 1.65rem; inset-inline: 0; border-top: 1px solid rgba(135,69,44,.45); }
+.mre-start .bp-steps li { position: relative; min-width: 0; padding: 4.2rem 2rem 0 0; color: #3d4a5c; line-height: 1.7; }
+[dir="rtl"] .mre-start .bp-steps li { padding: 4.2rem 0 0 2rem; }
+.mre-start .bp-steps li::before { counter-increment: start-step; content: '0' counter(start-step); position: absolute; top: 0; inset-inline-start: 0; color: var(--copper-dark); background: #f5f1e9; padding-inline-end: .8rem; font-family: 'Cormorant Garamond', serif; font-size: 3rem; line-height: 1; }
+.mre-start .bp-steps { margin-top: 3rem; }
+.mre-start .bp-steps li { padding-top: 4rem; }
+.mre-start .bp-steps strong { display: block; margin-bottom: .55rem; color: var(--navy); font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 400; line-height: 1.15; }
+.mre-start .bp-steps span { display: block; margin-top: 1.1rem; color: var(--copper-dark); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; }
+.mre-presence-cta { display: inline-block; margin-top: 1.2rem; }
+.mre-formula-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.4rem; }
+body.buyer-design .ai-audiences li { overflow: hidden; background: var(--navy); border: 0; color: #fff; }
+body.buyer-design .ai-audiences a { position: relative; display: block; min-height: 390px; color: inherit; }
+body.buyer-design .ai-audiences a::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(7,17,31,.02) 28%, rgba(7,17,31,.92) 100%); }
+body.buyer-design .ai-audiences a::after { content: none !important; }
+body.buyer-design .ai-audiences img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
+body.buyer-design .ai-audiences .ai-copy { position: absolute; z-index: 2; right: 0; bottom: 0; left: 0; padding: 1.5rem; color: rgba(255,255,255,.86); }
+body.buyer-design .ai-audiences .ai-copy strong { color: #fff; font-size: 1.7rem; }
+body.buyer-design .ai-audiences a:hover img, body.buyer-design .ai-audiences a:focus-visible img { transform: scale(1.04); }
+@media (max-width: 850px) {
+  .mre-start .bp-steps { grid-template-columns: 1fr; gap: 1.6rem; }
+  .mre-start .bp-steps::before { top: 0; bottom: 0; inset-inline: auto; inset-inline-start: .35rem; border-top: 0; border-inline-start: 1px solid rgba(135,69,44,.45); }
+  [dir="rtl"] .mre-start .bp-steps::before { inset-inline-start: auto; inset-inline-end: .35rem; }
+  .mre-start .bp-steps li, [dir="rtl"] .mre-start .bp-steps li { padding: 0 0 0 3.2rem; }
+  [dir="rtl"] .mre-start .bp-steps li { padding: 0 3.2rem 0 0; }
+  .mre-start .bp-steps li::before { top: 0; padding-inline-end: .8rem; }
+}
 .form-status.is-error { color: #f3a6a6; }
 
 /* ============================================================
