@@ -1407,7 +1407,7 @@ body.buyer-design .ai-audiences a:hover img, body.buyer-design .ai-audiences a:f
 
 /* Collapse the desktop nav earlier — this menu is too wide to remain on a
    single row once the viewport gets near laptop/tablet widths. */
-@media (max-width: 1279px) {
+@media (max-width: 1499px) {
   .nav-links .nav-cta-item { display: block; width: 100%; }
   .nav-links .nav-cta-item .nav-cta { display: flex; justify-content: center; color: var(--navy); font-weight: 700; text-align: center; }
   .site-nav {
