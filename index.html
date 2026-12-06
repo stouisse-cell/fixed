@@ -1034,6 +1034,15 @@
     linear-gradient(90deg, rgba(7,17,31,.5) 0%, rgba(7,17,31,0) 60%) !important; }
   @media (max-width: 760px) { .rh-stage video, .rh-stage .rh-poster { object-position: 38% center; } }
 </style>
+<style id="service-card-links">
+  /* Card with two links: the title link covers the card, the extra links sit above it */
+  .rh-service-multi { position: relative; }
+  .rh-service-multi h3 a { color: inherit; text-decoration: none; }
+  .rh-service-multi h3 a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+  .rh-service-ctas { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: 1.1rem; }
+  .rh-service-ctas a { position: relative; z-index: 2; color: var(--copper-dark,#8C6D3B); font-size: .78rem; letter-spacing: .08em; text-decoration: none; }
+  .rh-service-ctas a:hover, .rh-service-ctas a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+</style>
 </head>
 <body>
 <div id="progress-bar" aria-hidden="true"></div>
@@ -1117,9 +1126,9 @@
       <p class="section-eyebrow">Our services</p>
       <h2 class="section-title">Our expertise.<br><em>In service of your project.</em></h2>
       <div class="rh-service-list">
-        <a class="rh-service" href="property-buying-morocco.html"><img src="keys-to-your-new-home.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Buyers &amp; investors</p><h3>End-to-End Property Acquisition</h3><p>From defining your project to completing your purchase, we help you navigate the Moroccan property market with method, whether you are in Morocco or abroad.</p><span>Discover the service →</span></div></a>
-        <a class="rh-service" href="services-developers.html"><img src="modern-courtyard-reflecting-pool.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Developers &amp; owners</p><h3>Property marketing</h3><p>We connect your properties with local and international buyers through an approach that combines strategy, marketing and business development.</p><span>Discover our solutions →</span></div></a>
-        <a class="rh-service" href="real-estate-strategy-advisory.html"><img src="real-estate-strategy-cube-stack.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Individuals · Investors · Businesses</p><h3>Real Estate Strategy &amp; Advisory</h3><p>Market studies, opportunity analysis and tailored real estate strategies to inform your decisions and guide your projects.</p><span>Discover our advisory services →</span></div></a>
+        <div class="rh-service rh-service-multi"><img src="keys-to-your-new-home.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Buyers · Sellers · Investors</p><h3><a href="property-buying-morocco.html">Real Estate Brokerage &amp; Advisory</a></h3><p>We help you buy or sell property in Morocco, from the first search or listing to the signing. For buyers abroad, our End-to-End Property Acquisition Service is designed for remote purchases, with every step handled on your behalf.</p><div class="rh-service-ctas"><a href="property-buying-morocco.html">Discover the service →</a><a href="#contact" data-prefill="Hello, I would like to sell my property in Morocco and discuss listing it with you.">List your property →</a></div></div></div>
+        <a class="rh-service" href="services-developers.html"><img src="modern-courtyard-reflecting-pool.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Property developers</p><h3>Property Developer Marketing &amp; Sales</h3><p>We connect your properties with local and international buyers through an approach that combines strategy, marketing and business development.</p><span>Discover our solutions →</span></div></a>
+        <a class="rh-service" href="real-estate-strategy-advisory.html"><img src="real-estate-strategy-cube-stack.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Companies · International investors · Institutions</p><h3>Business Consulting &amp; Market Entry</h3><p>Market studies, market intelligence and strategic advice for companies and investors in Kénitra and the region, including support for foreign investors setting up and launching their business locally.</p><span>Discover our consulting services →</span></div></a>
       </div>
     </div>
   </section>

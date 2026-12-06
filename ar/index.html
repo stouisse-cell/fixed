@@ -934,6 +934,15 @@
     linear-gradient(270deg, rgba(7,17,31,.5) 0%, rgba(7,17,31,0) 60%) !important; }
   @media (max-width: 760px) { .rh-stage video, .rh-stage .rh-poster { object-position: 38% center; } }
 </style>
+<style id="service-card-links">
+  /* Card with two links: the title link covers the card, the extra links sit above it */
+  .rh-service-multi { position: relative; }
+  .rh-service-multi h3 a { color: inherit; text-decoration: none; }
+  .rh-service-multi h3 a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+  .rh-service-ctas { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: 1.1rem; }
+  .rh-service-ctas a { position: relative; z-index: 2; color: var(--copper-dark,#8C6D3B); font-size: .78rem; letter-spacing: .08em; text-decoration: none; }
+  .rh-service-ctas a:hover, .rh-service-ctas a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+</style>
 </head>
 <body>
 <div id="progress-bar" aria-hidden="true"></div>
@@ -1018,9 +1027,9 @@
       <p class="section-eyebrow">خدماتنا</p>
       <h2 class="section-title">خبرتنا.<br><em>في خدمة مشاريعكم.</em></h2>
       <div class="rh-service-list">
-        <a class="rh-service" href="property-buying-morocco.html"><img src="../keys-to-your-new-home.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">المشترون والمستثمرون</p><h3>المرافقة العقارية</h3><p>من تحديد مشروعكم إلى إتمامه، نساعدكم على التعامل مع السوق العقاري المغربي بمنهجية، سواء كنتم في المغرب أو خارجه.</p><span>اكتشفوا مرافقتنا ←</span></div></a>
-        <a class="rh-service" href="services-developers.html"><img src="../modern-courtyard-reflecting-pool.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">المنعشون والملاك</p><h3>التسويق العقاري</h3><p>نقرّب عقاراتكم من المشترين المحليين والدوليين من خلال مقاربة تجمع بين الاستراتيجية والتسويق والتطوير التجاري.</p><span>اكتشفوا حلولنا ←</span></div></a>
-        <a class="rh-service" href="real-estate-strategy-advisory.html"><img src="../real-estate-strategy-cube-stack.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">الأفراد · المستثمرون · الشركات</p><h3>الاستشارات والاستراتيجية العقارية</h3><p>دراسات السوق وتحليل الفرص والاستراتيجيات العقارية المصممة لمساعدتكم على اتخاذ قرارات واضحة وتوجيه مشاريعكم.</p><span>اكتشفوا خدمات الاستشارة ←</span></div></a>
+        <div class="rh-service rh-service-multi"><img src="../keys-to-your-new-home.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">المشترون · البائعون · المستثمرون</p><h3><a href="property-buying-morocco.html">الوساطة والاستشارة العقارية</a></h3><p>نرافقكم في شراء عقاركم أو بيعه بالمغرب، من البحث أو العرض للبيع إلى التوقيع. ولمن يقيمون خارج المغرب، صُمّمت خدمة المواكبة الشاملة لدينا للشراء عن بُعد، مع التكفّل بكل مرحلة نيابةً عنكم.</p><div class="rh-service-ctas"><a href="property-buying-morocco.html">اكتشفوا عرضنا ←</a><a href="#contact" data-prefill="مرحباً، أرغب في بيع عقاري في المغرب وعرضه لديكم.">اعرضوا عقاركم ←</a></div></div></div>
+        <a class="rh-service" href="services-developers.html"><img src="../modern-courtyard-reflecting-pool.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">المنعشون العقاريون</p><h3>تسويق وبيع مشاريع المنعشين العقاريين</h3><p>نقرّب عقاراتكم من المشترين المحليين والدوليين من خلال مقاربة تجمع بين الاستراتيجية والتسويق والتطوير التجاري.</p><span>اكتشفوا حلولنا ←</span></div></a>
+        <a class="rh-service" href="real-estate-strategy-advisory.html"><img src="../real-estate-strategy-cube-stack.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">الشركات · المستثمرون الدوليون · المؤسسات</p><h3>استشارات الأعمال ودخول السوق</h3><p>دراسات السوق والمعلومات الاقتصادية والاستشارات الاستراتيجية للشركات والمستثمرين في القنيطرة وجهتها، بما في ذلك مواكبة المستثمرين الأجانب الراغبين في الاستقرار فيها وإطلاق نشاطهم.</p><span>اكتشفوا خدمات الاستشارة ←</span></div></a>
       </div>
     </div>
   </section>

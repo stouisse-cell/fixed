@@ -823,6 +823,15 @@
     linear-gradient(90deg, rgba(7,17,31,.5) 0%, rgba(7,17,31,0) 60%) !important; }
   @media (max-width: 760px) { .rh-stage video, .rh-stage .rh-poster { object-position: 38% center; } }
 </style>
+<style id="service-card-links">
+  /* Card with two links: the title link covers the card, the extra links sit above it */
+  .rh-service-multi { position: relative; }
+  .rh-service-multi h3 a { color: inherit; text-decoration: none; }
+  .rh-service-multi h3 a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+  .rh-service-ctas { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: 1.1rem; }
+  .rh-service-ctas a { position: relative; z-index: 2; color: var(--copper-dark,#8C6D3B); font-size: .78rem; letter-spacing: .08em; text-decoration: none; }
+  .rh-service-ctas a:hover, .rh-service-ctas a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+</style>
 </head>
 <body>
 <div id="progress-bar" aria-hidden="true"></div>
@@ -895,9 +904,9 @@
       <p class="section-eyebrow">Nos services</p>
       <h2 class="section-title">Notre expertise.<br><em>Au service de vos projets.</em></h2>
       <div class="rh-service-list">
-        <a class="rh-service" href="accompagnement-immobilier.html"><img src="../keys-to-your-new-home.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Acquéreurs &amp; investisseurs</p><h3>Accompagnement immobilier</h3><p>De la définition de votre projet à sa concrétisation, nous vous aidons à naviguer le marché immobilier marocain avec méthode, que vous soyez au Maroc ou à l'étranger.</p><span>Découvrir notre accompagnement →</span></div></a>
-        <a class="rh-service" href="services-developers.html"><img src="../modern-courtyard-reflecting-pool.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Promoteurs &amp; propriétaires</p><h3>Commercialisation immobilière</h3><p>Nous rapprochons vos biens des acquéreurs locaux et internationaux grâce à une approche associant stratégie, marketing et développement commercial.</p><span>Découvrir nos solutions →</span></div></a>
-        <a class="rh-service" href="conseil-strategie-immobiliere.html"><img src="../real-estate-strategy-cube-stack.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Particuliers · Investisseurs · Entreprises</p><h3>Conseil et stratégie immobilière</h3><p>Études de marché, analyses d’opportunités et stratégies immobilières sur mesure pour éclairer vos décisions et orienter vos projets.</p><span>Découvrir nos services de conseil →</span></div></a>
+        <div class="rh-service rh-service-multi"><img src="../keys-to-your-new-home.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Acquéreurs · Vendeurs · Investisseurs</p><h3><a href="accompagnement-immobilier.html">Courtage et conseil immobilier</a></h3><p>Nous vous accompagnons dans l'achat ou la vente de votre bien au Maroc, de la recherche ou de la mise en vente jusqu'à la signature. Pour les acquéreurs à l'étranger, notre accompagnement complet est conçu pour acheter à distance : chaque étape est prise en charge pour vous.</p><div class="rh-service-ctas"><a href="accompagnement-immobilier.html">Découvrir notre offre →</a><a href="#contact" data-prefill="Bonjour, je souhaite vendre mon bien au Maroc et vous en confier la commercialisation.">Confier votre bien →</a></div></div></div>
+        <a class="rh-service" href="services-developers.html"><img src="../modern-courtyard-reflecting-pool.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Promoteurs immobiliers</p><h3>Commercialisation pour promoteurs immobiliers</h3><p>Nous rapprochons vos biens des acquéreurs locaux et internationaux grâce à une approche associant stratégie, marketing et développement commercial.</p><span>Découvrir nos solutions →</span></div></a>
+        <a class="rh-service" href="conseil-strategie-immobiliere.html"><img src="../real-estate-strategy-cube-stack.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Entreprises · Investisseurs internationaux · Institutions</p><h3>Conseil aux entreprises et implantation</h3><p>Études de marché, intelligence économique et conseil stratégique pour les entreprises et les investisseurs à Kénitra et dans sa région, y compris l’accompagnement des investisseurs étrangers qui souhaitent s’y implanter et lancer leur activité.</p><span>Découvrir nos services de conseil →</span></div></a>
       </div>
     </div>
   </section>
