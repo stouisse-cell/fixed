@@ -816,6 +816,13 @@
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://rahiminternational.com/fr/","name":"Rahim International","inLanguage":"fr","publisher":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ali Rahim","jobTitle":"Fondateur","worksFor":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com"},"url":"https://rahiminternational.com/fr/about.html","image":"https://rahiminternational.com/alirahim.png"}</script>
+<style id="hero-video-overlay">
+  /* Overlay for the bridge hero video: dark under the text, lighter over the sky */
+  .rh-shade { background:
+    linear-gradient(0deg, rgba(6,17,31,.92) 0%, rgba(6,17,31,.62) 38%, rgba(6,17,31,.12) 72%),
+    linear-gradient(90deg, rgba(6,17,31,.5) 0%, rgba(6,17,31,0) 60%) !important; }
+  @media (max-width: 760px) { .rh-stage video, .rh-stage .rh-poster { object-position: 38% center; } }
+</style>
 </head>
 <body>
 <div id="progress-bar" aria-hidden="true"></div>
@@ -856,8 +863,8 @@
 
   <!-- HERO (cinematic intro) -->
   <section class="rh-stage" id="top" aria-label="Rahim International">
-    <img class="rh-poster" src="../hero-poster.jpg" alt="">
-    <video autoplay muted loop playsinline preload="auto" poster="../hero-poster.jpg"><source src="../hero.mp4" type="video/mp4"></video>
+    <img class="rh-poster" src="../hero-poster.jpg?v=20261206" alt="">
+    <video autoplay muted loop playsinline preload="auto" poster="../hero-poster.jpg?v=20261206"><source src="../hero.mp4?v=20261206" type="video/mp4"></video>
     <div class="rh-shade" aria-hidden="true"></div>
     <div class="rh-copy">
       <p class="hero-eyebrow">Conseil et courtage immobilier · Kénitra · Rabat · Salé</p>
