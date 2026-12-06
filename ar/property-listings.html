@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Didact+Gothic&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Didact+Gothic&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="../shared.css">
+<link rel="stylesheet" href="../shared.css?v=20261206-pal">
 <style>
   body { background: #eef2f6; }
   body, .hero-search-value, .hero-rail-value, .featured-title, .inventory-title, .summary-panel h3, .side-note h3 { direction: rtl; }
@@ -44,15 +44,15 @@
   .listings-hero { min-height: 58vh; position: relative; display: flex; align-items: flex-end; padding: 7.5rem 3.2% 3.4rem; background: var(--ink); overflow: hidden; border-radius: 28px; margin-top: 16px; }
   .listings-hero-bg, .listings-hero-overlay, .listings-hero-pattern { position: absolute; inset: 0; }
   .listings-hero-bg { background: url('../elaf.jpg') center/cover; opacity: 0.42; }
-  .listings-hero-overlay { background: radial-gradient(circle at 76% 24%, rgba(183,106,63,0.18), transparent 28%), linear-gradient(to right, rgba(7,17,31,0.96) 0%, rgba(8,26,51,0.74) 54%, rgba(8,26,51,0.24) 100%), linear-gradient(to top, rgba(7,17,31,0.72) 0%, transparent 60%); }
-  .listings-hero-pattern { background-image: repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(210,180,134,0.03) 80px), repeating-linear-gradient(90deg, transparent, transparent 79px, rgba(210,180,134,0.03) 80px); }
+  .listings-hero-overlay { background: radial-gradient(circle at 76% 24%, rgba(201,169,110,0.18), transparent 28%), linear-gradient(to right, rgba(7,17,31,0.96) 0%, rgba(8,26,51,0.74) 54%, rgba(8,26,51,0.24) 100%), linear-gradient(to top, rgba(7,17,31,0.72) 0%, transparent 60%); }
+  .listings-hero-pattern { background-image: repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(201,169,110,0.03) 80px), repeating-linear-gradient(90deg, transparent, transparent 79px, rgba(201,169,110,0.03) 80px); }
   .listings-hero-content { position: relative; z-index: 2; max-width: 900px; }
   .listings-hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 7vw, 5.8rem); font-weight: 300; line-height: 1.04; color: var(--white); margin-bottom: 1.4rem; }
   .listings-hero-title em { color: var(--gold); font-style: italic; }
   .listings-hero-sub { max-width: 700px; color: rgba(255,255,255,0.74); font-size: 0.96rem; font-weight: 300; line-height: 1.92; margin-bottom: 2.4rem; }
   .listings-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
   .hero-search-shell { position: relative; z-index: 3; margin: -2rem 2.2% 0; }
-  .hero-search-panel { background: rgba(248,250,252,0.96); border: 1px solid rgba(210,180,134,0.16); box-shadow: 0 24px 70px rgba(7,17,31,0.12); display: grid; grid-template-columns: 1.3fr repeat(3, 1fr) auto; gap: 10px; padding: 12px; overflow: hidden; border-radius: 22px; }
+  .hero-search-panel { background: rgba(248,250,252,0.96); border: 1px solid rgba(201,169,110,0.16); box-shadow: 0 24px 70px rgba(7,17,31,0.12); display: grid; grid-template-columns: 1.3fr repeat(3, 1fr) auto; gap: 10px; padding: 12px; overflow: hidden; border-radius: 22px; }
   .hero-search-cell { background: var(--white); padding: 1rem 1.2rem; min-height: 82px; display:flex; flex-direction:column; justify-content:center; border-radius: 16px; border: 1px solid rgba(7,17,31,0.05); }
   .hero-search-label { font-size: 0.58rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--copper-dark); margin-bottom: 0.45rem; }
   .hero-search-value { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 400; color: var(--navy); line-height: 1.1; }
@@ -76,7 +76,7 @@
   .app-stat span { font-size:0.64rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:var(--text-muted); }
   .listing-toolbar { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1rem 1.2rem; border:1px solid rgba(7,17,31,0.06); background:var(--white); margin-top:2rem; flex-wrap:wrap; border-radius:18px; }
   .toolbar-tags { display:flex; gap:0.6rem; flex-wrap:wrap; }
-  .toolbar-tag { padding:0.6rem 0.85rem; border:1px solid rgba(7,17,31,0.06); background:#f5f7fa; font-size:0.68rem; font-weight:500; letter-spacing:0.12em; text-transform:uppercase; color:var(--navy); border-radius:999px; }
+  .toolbar-tag { padding:0.6rem 0.85rem; border:1px solid rgba(7,17,31,0.06); background:#F7F4EE; font-size:0.68rem; font-weight:500; letter-spacing:0.12em; text-transform:uppercase; color:var(--navy); border-radius:999px; }
   .inventory-status { font-size:0.62rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#3d6f52; background:#edf8f0; border:1px solid #d3ecd8; padding:0.42rem 0.58rem; border-radius:999px; white-space:nowrap; }
   .featured-listing { display: grid; grid-template-columns: minmax(320px,0.95fr) minmax(0,1fr); background: var(--white); border: 1px solid rgba(7,17,31,0.06); overflow: hidden; border-radius: 24px; }
   .featured-media { min-height: 430px; background: url('../elaf.jpg') center/cover; position: relative; }
@@ -88,7 +88,7 @@
   .featured-title em { color: var(--gold-deep); font-style: italic; }
   .featured-summary { font-size: 0.9rem; font-weight: 300; line-height: 1.9; color: var(--text-muted); margin-bottom: 1.5rem; }
   .featured-overview-bar { display:grid; grid-template-columns: repeat(4,1fr); gap:10px; margin-bottom: 1.1rem; }
-  .overview-pill { background:#f5f7fa; border:1px solid rgba(7,17,31,0.06); border-radius:16px; padding:0.8rem 0.9rem; }
+  .overview-pill { background:#F7F4EE; border:1px solid rgba(7,17,31,0.06); border-radius:16px; padding:0.8rem 0.9rem; }
   .overview-pill strong { display:block; font-size:0.62rem; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:var(--copper-dark); margin-bottom:0.35rem; }
   .overview-pill span { font-family:'Cormorant Garamond', serif; font-size:1.1rem; color:var(--navy); line-height:1.1; }
   .featured-metrics { display: grid; grid-template-columns: repeat(2,1fr); gap: 1px; background: var(--border); }
@@ -114,7 +114,7 @@
   .inventory-spec strong { display:block; font-family:'Cormorant Garamond', serif; font-size:1.2rem; font-weight:300; color:var(--navy); line-height:1; margin-bottom:0.25rem; }
   .inventory-spec span { font-size:0.6rem; font-weight:500; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-muted); }
   .inventory-actions { display:flex; gap:0.8rem; flex-wrap:wrap; margin-top:auto; }
-  .summary-panel { background:linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); border:1px solid rgba(210,180,134,0.14); padding:1.6rem; color:var(--white); border-radius:22px; }
+  .summary-panel { background:linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); border:1px solid rgba(201,169,110,0.14); padding:1.6rem; color:var(--white); border-radius:22px; }
   .summary-panel h3 { font-family:'Cormorant Garamond', serif; font-size:2rem; font-weight:300; margin-bottom:1rem; color:var(--white); }
   .summary-panel p { font-size:0.84rem; font-weight:300; line-height:1.82; color:rgba(255,255,255,0.68); margin-bottom:1rem; }
   .mini-table { width:100%; border-collapse:collapse; }
@@ -123,7 +123,7 @@
   .mini-table td strong { font-weight:500; color:var(--navy); }
   .availability-card { background:var(--white); border:1px solid rgba(7,17,31,0.06); padding:1.5rem; border-radius:22px; }
   .availability-title { font-family:'Cormorant Garamond', serif; font-size:1.9rem; font-weight:400; color:var(--navy); margin-bottom:1rem; }
-  .status-chip { display:inline-flex; align-items:center; gap:0.45rem; padding:0.45rem 0.7rem; border:1px solid rgba(210,180,134,0.3); background:rgba(255,255,255,0.08); color:var(--gold); font-size:0.62rem; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; }
+  .status-chip { display:inline-flex; align-items:center; gap:0.45rem; padding:0.45rem 0.7rem; border:1px solid rgba(201,169,110,0.3); background:rgba(255,255,255,0.08); color:var(--gold); font-size:0.62rem; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; }
   .status-chip::before { content:''; width:7px; height:7px; border-radius:50%; background:currentColor; }
   .demand-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
   .demand-card { background:var(--white); border:1px solid rgba(7,17,31,0.06); padding:1.5rem; position:relative; overflow:hidden; border-radius:20px; }

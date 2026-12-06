@@ -28,12 +28,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Didact+Gothic&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Didact+Gothic&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="../../shared.css">
+<link rel="stylesheet" href="../../shared.css?v=20261206-pal">
 <style>
-  .guide-hero{padding:9rem 5% 5rem;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.7fr);gap:4rem;align-items:end;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 18%,rgba(183,106,63,.28),transparent 32%),radial-gradient(circle at 82% 78%,rgba(210,180,134,.14),transparent 28%),linear-gradient(225deg,rgba(7,17,31,.85) 0%,rgba(8,26,51,.75) 58%,rgba(23,43,76,.85) 100%),url('../../daam.png') center/cover no-repeat;}
-  .guide-hero::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 79px,rgba(210,180,134,.04) 80px),repeating-linear-gradient(90deg,transparent,transparent 79px,rgba(210,180,134,.03) 80px);}
+  .guide-hero{padding:9rem 5% 5rem;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.7fr);gap:4rem;align-items:end;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 18%,rgba(201,169,110,.28),transparent 32%),radial-gradient(circle at 82% 78%,rgba(201,169,110,.14),transparent 28%),linear-gradient(225deg,rgba(7,17,31,.85) 0%,rgba(8,26,51,.75) 58%,rgba(23,43,76,.85) 100%),url('../../daam.png') center/cover no-repeat;}
+  .guide-hero::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 79px,rgba(201,169,110,.04) 80px),repeating-linear-gradient(90deg,transparent,transparent 79px,rgba(201,169,110,.03) 80px);}
   .guide-hero-content,.guide-hero-panel{position:relative;z-index:2;}
-  .guide-hero-panel{background:linear-gradient(180deg,rgba(244,247,248,.96),rgba(231,208,189,.9));border:1px solid rgba(183,106,63,.32);box-shadow:var(--shadow);padding:2rem;position:relative;overflow:hidden;}
+  .guide-hero-panel{background:linear-gradient(180deg,rgba(247,244,238,.96),rgba(236,231,222,.9));border:1px solid rgba(201,169,110,.32);box-shadow:var(--shadow);padding:2rem;position:relative;overflow:hidden;}
   .guide-hero-panel::before{content:'';position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--copper),var(--gold));}
   .guide-title{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,7vw,5.6rem);font-weight:300;line-height:1.06;color:var(--white);}
   .guide-title em{color:var(--gold);font-style:italic;}
@@ -51,7 +51,7 @@
   .tier-card.tier-2::before{background:linear-gradient(90deg,var(--copper),var(--gold));}
   .tier-badge{display:inline-flex;font-size:.62rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:.3rem .8rem;margin-bottom:1.2rem;}
   .tier-1 .tier-badge{background:rgba(74,124,89,.1);color:#3a6147;border:1px solid rgba(74,124,89,.25);}
-  .tier-2 .tier-badge{background:rgba(183,106,63,.1);color:var(--copper-dark);border:1px solid rgba(183,106,63,.25);}
+  .tier-2 .tier-badge{background:rgba(201,169,110,.1);color:var(--copper-dark);border:1px solid rgba(201,169,110,.25);}
   .tier-amount{font-family:'Cormorant Garamond',serif;font-size:3.5rem;font-weight:300;line-height:1;color:var(--navy);margin-bottom:.4rem;}
   .tier-unit{font-size:.68rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);margin-bottom:1rem;}
   .tier-range{font-size:.84rem;font-weight:300;color:var(--text-muted);line-height:1.7;border-top:1px solid var(--border);padding-top:1rem;margin-top:1rem;}
@@ -73,12 +73,12 @@
   .elig-icon{flex-shrink:0;font-size:.9rem;margin-top:.05rem;}
 
   .steps-list{display:grid;gap:1.5rem;margin-top:2.5rem;}
-  .step-item{display:grid;grid-template-columns:52px 1fr;gap:1.5rem;align-items:start;padding:1.8rem;background:rgba(255,255,255,.05);border:1px solid rgba(210,180,134,.14);}
+  .step-item{display:grid;grid-template-columns:52px 1fr;gap:1.5rem;align-items:start;padding:1.8rem;background:rgba(255,255,255,.05);border:1px solid rgba(201,169,110,.14);}
   .step-num{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:300;color:var(--gold);line-height:1;}
   .step-title{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:400;color:var(--white);margin-bottom:.5rem;line-height:1.3;}
   .step-text{font-size:.84rem;font-weight:300;line-height:1.8;color:rgba(255,255,255,.62);}
 
-  .mre-rule-box{border:1px solid rgba(210,180,134,.35);background:rgba(183,106,63,.07);padding:2.2rem;margin-top:2rem;}
+  .mre-rule-box{border:1px solid rgba(201,169,110,.35);background:rgba(201,169,110,.07);padding:2.2rem;margin-top:2rem;}
   .mre-rule-title{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:300;color:var(--white);margin-bottom:1rem;line-height:1.3;}
   .mre-rule-text{font-size:.88rem;font-weight:300;line-height:1.85;color:rgba(255,255,255,.68);}
 
@@ -88,8 +88,8 @@
   .faq-section .faq-list{border-top-color:var(--border);}
   .faq-section .faq-item{border-bottom-color:var(--border);}
 
-  .opp-section{background:radial-gradient(circle at 16% 22%,rgba(183,106,63,.26),transparent 30%),linear-gradient(135deg,rgba(7,17,31,.98),rgba(8,26,51,.92));padding:var(--section-pad);}
-  .opp-box{border:1px solid rgba(210,180,134,.3);padding:2.5rem;background:linear-gradient(135deg,rgba(255,255,255,.05),rgba(183,106,63,.07));box-shadow:inset 0 6px 0 rgba(183,106,63,.48);}
+  .opp-section{background:radial-gradient(circle at 16% 22%,rgba(201,169,110,.26),transparent 30%),linear-gradient(135deg,rgba(7,17,31,.98),rgba(8,26,51,.92));padding:var(--section-pad);}
+  .opp-box{border:1px solid rgba(201,169,110,.3);padding:2.5rem;background:linear-gradient(135deg,rgba(255,255,255,.05),rgba(201,169,110,.07));box-shadow:inset 0 6px 0 rgba(201,169,110,.48);}
 
   @media(max-width:900px){.guide-hero,.tier-grid,.elig-grid{grid-template-columns:1fr;gap:2rem;}.stats-row{grid-template-columns:1fr 1fr;}.step-item{grid-template-columns:1fr;gap:.6rem;}}
   @media(max-width:680px){.stats-row{grid-template-columns:1fr 1fr;}}
@@ -165,7 +165,7 @@
   </header>
 
   <!-- WHAT IT IS -->
-  <section style="background:linear-gradient(135deg,var(--steel),#f7f1ea);padding:var(--section-pad);">
+  <section style="background:linear-gradient(135deg,var(--steel),#F7F4EE);padding:var(--section-pad);">
     <p class="eyebrow">ما هو Daam Sakani</p>
     <h2 class="section-title" style="color:var(--navy);">مساعدة مباشرة من الدولة<br>للمشترين لأول مرة.</h2>
     <p class="body-text" style="max-width:700px;">تم إطلاق Daam Sakani بمبادرة ملكية في 17 أكتوبر 2023 ودخل حيز التنفيذ في 1 يناير 2024، ليحل محل نموذج الدعم غير المباشر السابق في المغرب. وبدلاً من تدفق الدعم للمطورين، تذهب الأموال الآن مباشرة إلى المشتري — عبر منصة رقمية وبالتنسيق مع الموثق.</p>
