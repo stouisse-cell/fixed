@@ -116,10 +116,10 @@
     const prefix = '../'.repeat(directoryDepth);
     const advisoryPage = language === 'fr' ? 'conseil-strategie-immobiliere.html' : 'real-estate-strategy-advisory.html';
     const label = language === 'fr'
-      ? 'Conseil et stratégie immobilière'
+      ? 'Conseil et dÃ©veloppement stratÃ©gique'
       : language === 'ar'
-        ? 'الاستشارات والاستراتيجية العقارية'
-        : 'Real Estate Strategy & Advisory';
+        ? 'الاستشارة والتطوير الاستراتيجي'
+        : 'Strategic Consulting & Development';
     const footerNav = [...document.querySelectorAll('.footer-links')].find((links) =>
       links.querySelector(`a[href$="services-developers.html"]`)
     );
