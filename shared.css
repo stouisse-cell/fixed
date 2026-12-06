@@ -2196,3 +2196,13 @@ footer { border-top-color: rgba(201,169,110,0.12); }
 .language-switcher a { border-color: rgba(201,169,110,0.24); }
 .footer-grid { border-bottom-color: rgba(201,169,110,0.1); }
 .footer-contact-icon { border-color: rgba(201,169,110,0.2); }
+
+/* Phones: let long button labels wrap onto two lines instead of overflowing */
+@media (max-width: 600px) {
+  .btn-primary, .btn-outline, .btn-gold, .btn-outline-dark, .btn-light, .nav-cta {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+    line-height: 1.5;
+  }
+}
