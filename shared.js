@@ -687,7 +687,7 @@
   var me = document.currentScript || document.querySelector('script[src*="shared.js"]');
   if (!me || !me.src) return;
   var s = document.createElement('script');
-  s.src = me.src.replace(/shared\.js(\?.*)?$/, 'brochure.js') + '?v=20261206-1';
+  s.src = me.src.replace(/shared\.js(\?.*)?$/, 'brochure.js') + '?v=20261206-2';
   s.async = true;
   document.head.appendChild(s);
 })();

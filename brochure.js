@@ -29,6 +29,7 @@
         any: 'Vous avez un projet immobilier au Maroc ?'
       },
       intro: 'Indiquez-nous en quelques mots où en est votre projet, et nous vous envoyons par e-mail la brochure qui correspond à votre situation.',
+      intro_short: 'Répondez à quelques questions et recevez par e-mail la brochure adaptée à votre situation.',
       inside: 'Dans la brochure',
       items: ['Nos formules et ce que chacune inclut', 'Nos honoraires et nos offres en cours', 'Des exemples des documents que vous recevez', 'Notre accompagnement pour l’achat sur plan et le suivi de chantier'],
       after: 'Avec la brochure, vous recevez le lien vers notre questionnaire de préconsultation ainsi que les instructions pour réserver votre consultation gratuite, sans engagement.',
@@ -70,6 +71,7 @@
         any: 'Do you have a property project in Morocco?'
       },
       intro: 'Tell us in a few words where your project stands, and we will email you the brochure that matches your situation.',
+      intro_short: 'Answer a few questions and we will email you the brochure that fits your situation.',
       inside: 'In the brochure',
       items: ['Our service packages and what each one includes', 'Our fees and current offers', 'Examples of the documents you receive', 'Our support for off-plan purchases and construction follow-up'],
       after: 'With the brochure, you receive the link to our pre-consultation questionnaire, to fill in when you are ready to move forward.',
@@ -111,6 +113,7 @@
         any: 'هل لديك مشروع عقاري في المغرب؟'
       },
       intro: 'أخبرنا في كلمات قليلة أين وصل مشروعك، وسنرسل إليك عبر البريد الإلكتروني الكتيّب الذي يناسب وضعك.',
+      intro_short: 'أجب عن بضعة أسئلة، وسنرسل إليك عبر البريد الإلكتروني الكتيّب الذي يناسب وضعك.',
       inside: 'في الكتيّب',
       items: ['باقاتنا وما تشمله كل واحدة منها', 'أتعابنا وعروضنا الحالية', 'نماذج من الوثائق التي تتوصل بها', 'مرافقتنا في الشراء على التصميم ومتابعة الورش'],
       after: 'مع الكتيّب، تتوصل برابط استبيان ما قبل الاستشارة، لتملأه حين تكون مستعداً للمضي قدماً.',
@@ -152,10 +155,10 @@
   // profil proposé par défaut selon la page
   function pageProfile() {
     var p = location.pathname;
-    if (/investors-mre|mre-buying-guide/.test(p)) return 'mre';
+    if (/investors-mre|mre-buying-guide|accompagnement-immobilier-mre|property-buying-morocco-mre/.test(p)) return 'mre';
     if (/foreign-investor-guide/.test(p)) return 'international';
-    if (/investors-local/.test(p)) return 'resident';
-    if (/investors-international/.test(p)) return 'international';
+    if (/investors-local|accompagnement-immobilier-residents|property-buying-morocco-residents/.test(p)) return 'resident';
+    if (/investors-international|accompagnement-immobilier-international|property-buying-morocco-international/.test(p)) return 'international';
     if (/services-developers/.test(p)) return 'seller';
     return '';
   }
@@ -342,7 +345,7 @@
       dialog.className = 'bro-dialog';
       dialog.setAttribute('aria-labelledby', 'bro-dialog-title');
       dialog.innerHTML = '<div class="bro-dialog-inner"><div class="bro-dialog-head"><h2 id="bro-dialog-title">' + T.title + '</h2>' +
-        '<p>' + T.lead[profile || 'any'] + ' ' + T.intro + (profile === 'seller' ? '' : ' ' + T.after) + '</p></div>' +
+        '<p>' + T.lead[profile || 'any'] + ' ' + T.intro_short + '</p></div>' +
         '<button type="button" class="bro-close" aria-label="' + T.close + '">×</button><div class="bro-slot"></div></div>';
       document.body.appendChild(dialog);
       mountForm(dialog.querySelector('.bro-slot'), profile);
