@@ -1405,6 +1405,16 @@ body.buyer-design .ai-audiences a:hover img, body.buyer-design .ai-audiences a:f
 /* In-menu copy of the consultation button: only shown in the collapsed (hamburger) menu. */
 .nav-links .nav-cta-item { display: none; }
 
+/* Keep the expanded desktop row anchored after the brand when labels are long. */
+@media (min-width: 1500px) {
+  .nav-links { justify-content: flex-start; gap: .75rem; }
+  .nav-links a,
+  .nav-dropdown-toggle,
+  .nav-cta { font-size: .62rem; letter-spacing: .05em; }
+  .nav-cta { padding: .45rem .8rem; }
+  .language-switcher { gap: .2rem; }
+}
+
 /* Collapse the desktop nav earlier — this menu is too wide to remain on a
    single row once the viewport gets near laptop/tablet widths. */
 @media (max-width: 1499px) {

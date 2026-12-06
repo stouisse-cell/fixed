@@ -102,6 +102,32 @@
 
   normalizeAcquisitionNavigation();
 
+  function normalizeFooterNavigation() {
+    const language = document.documentElement.lang === 'fr' || document.documentElement.lang === 'ar'
+      ? document.documentElement.lang
+      : 'en';
+    const pathParts = window.location.pathname.split('/').filter(Boolean);
+    const localeIndex = pathParts.indexOf(language);
+    const directoryDepth = localeIndex >= 0
+      ? Math.max(0, pathParts.length - localeIndex - 2)
+      : Math.max(0, pathParts.length - 1);
+    const prefix = '../'.repeat(directoryDepth);
+    const advisoryPage = language === 'fr' ? 'conseil-strategie-immobiliere.html' : 'real-estate-strategy-advisory.html';
+    const label = language === 'fr'
+      ? 'Conseil et stratégie immobilière'
+      : language === 'ar'
+        ? 'الاستشارات والاستراتيجية العقارية'
+        : 'Real Estate Strategy & Advisory';
+    const footerNav = [...document.querySelectorAll('.footer-links')].find((links) =>
+      links.querySelector(`a[href$="services-developers.html"]`)
+    );
+    if (!footerNav || footerNav.querySelector(`a[href$="${advisoryPage}"]`)) return;
+    const developerLink = footerNav.querySelector(`a[href$="services-developers.html"]`);
+    developerLink.insertAdjacentHTML('afterend', `<a href="${prefix}${advisoryPage}">${label}</a>`);
+  }
+
+  normalizeFooterNavigation();
+
   if (['en', 'fr', 'ar'].includes(document.documentElement.lang) && /(^|\/)index\.html$/i.test(window.location.pathname)) {
     const homepageScript = document.createElement('script');
     homepageScript.src = `${document.documentElement.lang === 'en' ? '' : '../'}homepage-translations.js?v=20261205-3`;
