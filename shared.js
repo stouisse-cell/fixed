@@ -682,64 +682,6 @@
 
 })();
 
-/* Shared acquisition-index hero CTAs */
-(function () {
-  var path = window.location.pathname.replace(/\/$/, '');
-  var isEnglish = path === '/property-buying-morocco.html' || path.endsWith('/property-buying-morocco.html') && !path.includes('/ar/');
-  var isArabic = path === '/ar/property-buying-morocco.html' || path.endsWith('/ar/property-buying-morocco.html');
-  if (!isEnglish && !isArabic) return;
-  var hero = document.querySelector('.page-hero-content');
-  if (!hero) return;
-  var eyebrow = document.createElement('p');
-  eyebrow.className = 'page-hero-eyebrow';
-  eyebrow.textContent = isArabic ? 'مرافقة عقارية · المغرب' : 'Property acquisition guidance · Morocco';
-  var title = hero.querySelector('.page-hero-title');
-  if (title) hero.insertBefore(eyebrow, title);
-  var actions = hero.querySelector('.page-hero-actions');
-  if (actions) actions.innerHTML = '<a href="#brochure" data-brochure class="btn-gold">' + (isArabic ? 'احصل على الكتيّب' : 'Receive the brochure') + '</a><a href="/index.html#contact" class="btn-outline">' + (isArabic ? 'تواصلوا معنا' : 'Contact us') + '</a>';
-})();
-
-(function () {
-  var path = window.location.pathname;
-  var isArabic = path.includes('/ar/property-buying-morocco-');
-  var isEnglish = !path.includes('/fr/') && /property-buying-morocco-(mre|residents|international)\.html$/.test(path);
-  if (!isArabic && !isEnglish) return;
-  var start = document.querySelector('.mre-start');
-  if (!start) return;
-  var legacyPackages = document.querySelector('#formules');
-  if (legacyPackages) {
-    legacyPackages.remove();
-    var formula = document.createElement('section');
-    formula.className = 'rb-sec rb-dark';
-    formula.id = 'formules';
-    formula.innerHTML = isArabic
-      ? '<div class="rb-inner"><p class="mre-eyebrow">مرافقة تناسب مشروعكم</p><h2 class="section-title">مرافقة عقارية على مقاسكم</h2><div class="mre-formula-grid"><div><p class="mre-formula-intro">مرافقة شخصية مع مستشار محلي ومتابعة تتناسب مع وضعيتكم ومشروعكم.</p><div class="mre-formula-actions"><a href="#brochure" data-brochure class="btn-gold">احصلوا على الكتيّب</a><a href="/index.html#contact" class="btn-outline">تواصلوا معنا</a></div></div><div class="mre-included"><p class="mre-included-title">تشمل خصوصاً</p><ul><li>تحديد المشروع والمعايير</li><li>البحث عن الفرص المناسبة</li><li>الزيارات وعرض العقارات</li><li>التحليل والمقارنة والتفاوض</li><li>التحقق قبل الالتزام</li><li>تنسيق مراحل الاقتناء</li></ul></div></div></div>'
-      : '<div class="rb-inner"><p class="mre-eyebrow">Guidance adapted to your project</p><h2 class="section-title">Personalised property guidance</h2><div class="mre-formula-grid"><div><p class="mre-formula-intro">Personalised guidance with a local adviser and follow-up adapted to your situation and project.</p><div class="mre-formula-actions"><a href="#brochure" data-brochure class="btn-gold">Receive the brochure</a><a href="/index.html#contact" class="btn-outline">Contact us</a></div></div><div class="mre-included"><p class="mre-included-title">Includes in particular</p><ul><li>Project and criteria definition</li><li>Research and opportunity identification</li><li>Property visits and presentations</li><li>Comparative analysis and negotiation</li><li>Checks before commitment</li><li>Coordination of the acquisition stages</li></ul></div></div></div>';
-    start.before(formula);
-  }
-  var legacyFaq = document.querySelector('.bp-faq');
-  if (legacyFaq) {
-    var faqSection = legacyFaq.closest('section');
-    if (faqSection) faqSection.remove();
-  }
-  var legacyChoice = start.querySelector('.bp-choice');
-  if (legacyChoice) legacyChoice.remove();
-  var steps = start.querySelector('.bp-steps');
-  if (steps) {
-    steps.innerHTML = isArabic
-      ? '<li><strong>احصلوا على الكتيّب</strong>اكتشفوا مرافقتنا والخطوات التالية لمشروعكم العقاري.<span>عبر البريد الإلكتروني</span></li><li><strong>أكملوا استبيان ما قبل الاستشارة</strong>يصلكم الرابط مع الكتيّب لتشاركونا وضعيتكم ومشروعكم.<span>وفق وتيرتكم</span></li><li><strong>احجزوا استشارتكم المجانية</strong>تحدثوا مع مستشاركم حول مشروعكم، دون التزام.<span>عن بُعد أو حضورياً</span></li>'
-      : '<li><strong>Receive our brochure</strong>Discover our guidance and the next steps for your property project.<span>By email</span></li><li><strong>Complete the pre-consultation questionnaire</strong>The link arrives with the brochure so you can tell us about your situation and project.<span>At your pace</span></li><li><strong>Book your free consultation</strong>Discuss your project with your adviser, with no obligation.<span>Remotely or in person</span></li>';
-  }
-  var presence = document.querySelector('.mre-presence');
-  if (presence && start.nextElementSibling !== presence) start.after(presence);
-  if (presence && !presence.querySelector('[data-brochure]')) {
-    var cta = document.createElement('a');
-    cta.href = '#brochure'; cta.setAttribute('data-brochure', ''); cta.className = 'btn-gold mre-presence-cta';
-    cta.textContent = isArabic ? 'احصلوا على الكتيّب' : 'Receive the brochure';
-    presence.querySelector('.mre-presence-copy')?.appendChild(cta);
-  }
-})();
-
 /* Demande de brochure : formulaire partagé, chargé depuis le même dossier que ce fichier */
 (function () {
   var me = document.currentScript || document.querySelector('script[src*="shared.js"]');
