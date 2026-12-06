@@ -1406,7 +1406,7 @@ body.buyer-design .ai-audiences a:hover img, body.buyer-design .ai-audiences a:f
 .nav-links .nav-cta-item { display: none; }
 
 /* Keep the expanded desktop row anchored after the brand when labels are long. */
-@media (min-width: 1500px) {
+@media (min-width: 1280px) {
   .nav-links { justify-content: flex-start; gap: .75rem; }
   .nav-links a,
   .nav-dropdown-toggle,
@@ -1415,9 +1415,24 @@ body.buyer-design .ai-audiences a:hover img, body.buyer-design .ai-audiences a:f
   .language-switcher { gap: .2rem; }
 }
 
+@media (min-width: 1280px) and (max-width: 1499px) {
+  .site-nav { padding-left: 3%; padding-right: 3%; gap: .45rem; }
+  .brand { gap: .4rem; }
+  .brand-logo { width: 48px; height: 44px; }
+  .brand-name { font-size: 1.05rem; }
+  .brand-subtitle { font-size: .42rem; letter-spacing: .08em; }
+  .nav-links { gap: .42rem; }
+  .nav-links a,
+  .nav-dropdown-toggle,
+  .nav-cta { font-size: .54rem; letter-spacing: .015em; }
+  .nav-cta { padding: .4rem .55rem; }
+  .language-switcher { gap: .12rem; }
+  .language-switcher a { padding-left: .25rem; padding-right: .25rem; }
+}
+
 /* Collapse the desktop nav earlier — this menu is too wide to remain on a
    single row once the viewport gets near laptop/tablet widths. */
-@media (max-width: 1499px) {
+@media (max-width: 1279px) {
   .nav-links .nav-cta-item { display: block; width: 100%; }
   .nav-links .nav-cta-item .nav-cta { display: flex; justify-content: center; color: var(--navy); font-weight: 700; text-align: center; }
   .site-nav {
