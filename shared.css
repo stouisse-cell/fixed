@@ -71,7 +71,7 @@ img, video, svg { display: block; max-width: 100%; }
 .site-nav {
   position: fixed;
   top: 0; left: 0; right: 0;
-  z-index: 100;
+  z-index: 1000;
   height: 84px;
   padding: 0 5%;
   background: rgba(7,17,31,0.96);
