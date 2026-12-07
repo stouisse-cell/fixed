@@ -136,6 +136,53 @@
 
   normalizeFooterNavigation();
 
+  function normalizeFooterLibrary() {
+    const language = document.documentElement.lang === 'fr' || document.documentElement.lang === 'ar'
+      ? document.documentElement.lang
+      : 'en';
+    const pathParts = window.location.pathname.split('/').filter(Boolean);
+    const localeIndex = pathParts.indexOf(language);
+    const directoryDepth = localeIndex >= 0
+      ? Math.max(0, pathParts.length - localeIndex - 2)
+      : Math.max(0, pathParts.length - 1);
+    const prefix = '../'.repeat(directoryDepth);
+    const siteRoot = language === 'en' ? prefix : `${prefix}../`;
+    const t = {
+      en: { res: 'Resources', mkt: 'Market Insights', guides: 'Guides', tools: 'Tools', hood: 'Kénitra neighbourhood guide', hoodFile: 'kenitra-neighborhood-guide.html',
+        all: 'All market insights', dir: 'market-insights/', privacy: 'Privacy Policy',
+        latest: [['morocco-property-market-gaps.html', 'The Three Market Gaps'], ['kenitra-demand-drivers.html', 'What Drives the Market Today'], ['kenitra-market-analysis.html', 'Kénitra Market Analysis']] },
+      fr: { res: 'Ressources', mkt: 'Analyses de marché', guides: 'Guides', tools: 'Outils', hood: 'Guide des quartiers de Kénitra', hoodFile: 'kenitra-guide-quartiers.html',
+        all: 'Toutes les analyses', dir: 'analyses-marche/', privacy: 'Politique de confidentialité',
+        latest: [['ecarts-marche-immobilier-maroc.html', 'Les trois écarts du marché'], ['tendances-marche-kenitra.html', 'Tendances du marché aujourd’hui'], ['analyse-marche-kenitra.html', 'Analyse du marché de Kénitra']] },
+      ar: { res: 'الموارد', mkt: 'تحليلات السوق', guides: 'الأدلة', tools: 'الأدوات', hood: 'دليل أحياء القنيطرة', hoodFile: 'kenitra-dalil-ahya.html',
+        all: 'جميع التحليلات', dir: 'tahlilet-souq/', privacy: 'سياسة الخصوصية',
+        latest: [['fajawat-souq-aqari-maghrib.html', 'الفجوات الثلاث في السوق'], ['kenitra-itijahat-souq.html', 'اتجاهات السوق اليوم'], ['kenitra-tahlilet-souq-shamil.html', 'تحليل سوق القنيطرة']] }
+    }[language];
+    const labels = [...document.querySelectorAll('footer .footer-col-label')];
+    const linksFor = (names) => {
+      const label = labels.find((el) => names.includes(el.textContent.trim()));
+      return label ? label.parentElement.querySelector('.footer-links') : null;
+    };
+    const resLinks = linksFor(['Resources', 'Ressources', 'الموارد']);
+    const mktLinks = linksFor(['Market Insights', 'Analyses de marché', 'تحليلات السوق']);
+    const guides = `${prefix}guides/`;
+    if (resLinks) {
+      resLinks.innerHTML = `<a href="${guides}index.html#guides">${t.guides}</a><a href="${guides}index.html#tools">${t.tools}</a><a href="${guides}${t.hoodFile}">${t.hood}</a>`;
+    }
+    if (mktLinks) {
+      const dir = `${prefix}${t.dir}`;
+      mktLinks.innerHTML = `<a href="${dir}index.html">${t.all}</a>` + t.latest.map(([file, title]) => `<a href="${dir}${file}">${title}</a>`).join('');
+    }
+    const copy = document.querySelector('footer .footer-copy');
+    if (resLinks && copy && !copy.querySelector('a[href$="privacy-policy.html"]')) {
+      const portal = copy.querySelector('.footer-portal');
+      const link = `<a class="footer-portal" href="${siteRoot}privacy-policy.html">${t.privacy}</a>`;
+      if (portal) portal.insertAdjacentHTML('beforebegin', link); else copy.insertAdjacentHTML('beforeend', link);
+    }
+  }
+
+  normalizeFooterLibrary();
+
 
   // ---- Progress Bar ----
   const progressBar = document.getElementById('progress-bar');

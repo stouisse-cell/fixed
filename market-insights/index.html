@@ -34,44 +34,58 @@
 <meta name="twitter:description" content="Editorial market analysis for buyers and investors in the Rabat-Salé-Kénitra region — neighbourhood pricing, demand drivers, and investment logic.">
 <meta name="twitter:image" content="https://rahiminternational.com/marketinsights.png.jpeg">
 <style>
-/* Market Insights overview */
-.breadcrumb{margin-top:84px}
-@media(max-width:768px){.breadcrumb{margin-top:72px}}
-.mi-hero{position:relative;padding:6rem 5% 4rem;background:linear-gradient(100deg,rgba(8,26,51,.97),rgba(8,26,51,.75)),url('../marketinsights.png.jpeg') center/cover;color:#fff}
-.mi-overview,.mi-feature-grid,.mi-index-head,.articles-grid,.mi-related{max-width:1160px;margin-inline:auto}
-.mi-hero-inner{max-width:800px}
-.mi-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.8rem,5.5vw,4.6rem);font-weight:400;line-height:1.1;color:#fff}
-.mi-hero h1 em{color:var(--gold);font-style:normal}
-.mi-hero-inner>p:last-child{font-size:1.05rem;line-height:1.8;color:#d6dfe7;max-width:680px;margin-top:1.3rem}
-.mi-feature-wrap,.mi-index-wrap{padding:3.5rem 5%;background:#F7F4EE}
-.mi-feature-wrap{padding-bottom:0}
-.mi-featured{display:block;text-decoration:none;padding:clamp(1.5rem,4vw,3rem);border:1px solid #E3DCCD;border-inline-start:4px solid var(--gold);background:#fff;color:var(--navy)}
-.mi-feature-label,.article-card-label{font-size:.75rem;line-height:1.5;letter-spacing:.09em;text-transform:uppercase;color:var(--copper-dark)}
-.mi-feature-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:400;line-height:1.15;margin:.75rem 0 1rem;max-width:900px}
-.mi-feature-text{font-size:1rem;line-height:1.8;color:#526171;max-width:800px;margin-bottom:1.3rem}
-.mi-feature-meta,.article-card-meta{font-size:.8rem;line-height:1.6;color:#596879}
-.mi-feature-arrow,.article-card-arrow{display:block;margin-top:1.25rem;color:var(--copper-dark);font-size:.9rem}
-.mi-index-head{margin-bottom:1.8rem}
-.mi-index-head .section-title{font-size:clamp(2rem,3vw,2.8rem);margin-bottom:.7rem;color:var(--navy)}
-.mi-index-head .section-copy{max-width:740px;font-size:1rem;line-height:1.8;color:#526171}
-.articles-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}
-.article-card{display:flex;flex-direction:column;min-width:0;padding:clamp(1.4rem,3vw,2rem);border:1px solid #E3DCCD;background:#fff;text-decoration:none;color:var(--navy);transition:border-color .2s,box-shadow .2s}
-.article-card-title{font-family:'Cormorant Garamond',serif;font-size:1.85rem;font-weight:400;line-height:1.2;margin:.75rem 0}
-.article-card-text{font-size:.98rem;line-height:1.8;color:#526171;margin-bottom:1.4rem}
-.article-card-meta{margin-top:auto}
-.article-card-arrow{padding-top:.9rem;border-top:1px solid #E3DCCD}
-.mi-featured:hover,.article-card:hover{border-color:#b69560;box-shadow:0 8px 24px rgba(8,26,51,.06)}
-.mi-featured:focus-visible,.article-card:focus-visible,.mi-related a:focus-visible{outline:3px solid var(--copper-dark);outline-offset:5px}
-.mi-related{margin-top:2.5rem;padding-top:2rem;border-top:1px solid #E3DCCD}
-.mi-related a{display:block;max-width:800px;text-decoration:none}
-.mi-related .mi-side-label{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--copper-dark)}
-.mi-related .mi-side-title{font-family:'Cormorant Garamond',serif;font-size:1.65rem;line-height:1.3;color:var(--navy);margin:.6rem 0}
-.mi-related .mi-side-text{font-size:.98rem;line-height:1.8;color:#526171}
-[dir="rtl"] .mi-hero h1,[dir="rtl"] .mi-feature-title,[dir="rtl"] .article-card-title,[dir="rtl"] .mi-side-title{font-family:'Amiri',serif}
-[dir="rtl"] .mi-feature-label,[dir="rtl"] .article-card-label,[dir="rtl"] .mi-side-label{letter-spacing:0;font-size:.9rem}
-[dir="rtl"] .mi-hero{background:linear-gradient(260deg,rgba(8,26,51,.97),rgba(8,26,51,.75)),url('../../marketinsights.png.jpeg') center/cover}
-@media(max-width:680px){.mi-hero{padding:3.5rem 5% 3rem}.mi-feature-wrap,.mi-index-wrap{padding:2.5rem 5%}.mi-feature-wrap{padding-bottom:0}.articles-grid{grid-template-columns:1fr}.article-card-title{font-size:1.7rem}}
-@media(prefers-reduced-motion:reduce){.article-card{transition:none}}
+  /* Market Insights overview */
+  .breadcrumb{margin-top:84px}
+  @media(max-width:768px){.breadcrumb{margin-top:72px}}
+  .mi-hero { position: relative; overflow: hidden; background: var(--navy); padding: 10rem 5% 4.5rem; min-height: 52vh; display: flex; align-items: flex-end; }
+  .mi-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+  .mi-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,17,31,.92) 0%, rgba(7,17,31,.72) 50%, rgba(7,17,31,.35) 100%); }
+  [dir="rtl"] .mi-hero::after { background: linear-gradient(270deg, rgba(7,17,31,.92) 0%, rgba(7,17,31,.72) 50%, rgba(7,17,31,.35) 100%); }
+  .mi-hero-inner { position: relative; z-index: 1; max-width: 1180px; width: 100%; margin: 0 auto; }
+  .mi-hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(3rem, 6.4vw, 5.2rem); line-height: 1.04; color: #fff; margin: 0 0 1.1rem; }
+  .mi-hero h1 em { color: var(--gold); font-style: normal; }
+  .mi-hero p { margin: 0; max-width: 38rem; font-size: 1.1rem; line-height: 1.8; color: rgba(255,255,255,.82); }
+  [dir="rtl"] .mi-hero h1, [dir="rtl"] .mi-card-title, [dir="rtl"] .mi-sec-title { font-family: 'Amiri', serif; }
+  .mi-body { background: var(--cream, #F7F4EE); padding: clamp(3rem, 6vw, 5rem) 5% clamp(4rem, 8vw, 6rem); }
+  .mi-wrap { max-width: 1180px; margin: 0 auto; }
+  .mi-card { display: flex; flex-direction: column; background: #fff; text-decoration: none; overflow: hidden; border-radius: 18px; box-shadow: 0 2px 10px rgba(8,26,51,.06); transform: translateZ(0); transition: box-shadow .25s, transform .25s; }
+  .mi-card:hover { box-shadow: 0 18px 40px rgba(8,26,51,.14); transform: translateY(-4px); }
+  .mi-card-img { margin: .55rem .55rem 0; border-radius: 13px; aspect-ratio: 4 / 3; overflow: hidden; background: #e9e3d6; }
+  .mi-card-img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+  .mi-card:hover .mi-card-img img { transform: scale(1.05); }
+  .mi-card-body { display: flex; flex-direction: column; flex: 1; padding: 1.1rem 1.25rem 1.15rem; }
+  .mi-card-type { align-self: flex-start; margin: 0 0 .7rem; padding: .32rem .75rem; border-radius: 999px; background: rgba(201,169,110,.14); font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; color: var(--copper-dark, #8C6D3B); }
+  [dir="rtl"] .mi-card-type { letter-spacing: 0; font-size: .85rem; }
+  .mi-card-title { margin: 0 0 1rem; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.4rem; line-height: 1.2; color: var(--navy); transition: color .2s; }
+  .mi-card:hover .mi-card-title { color: var(--copper-dark, #8C6D3B); }
+  .mi-card-meta { margin: auto 0 0; display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-size: .8rem; color: #6b7684; }
+  .mi-card-meta span:last-child { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: rgba(201,169,110,.14); color: var(--copper-dark, #8C6D3B); font-size: 1rem; transition: background .2s, color .2s; }
+  .mi-card:hover .mi-card-meta span:last-child { background: var(--gold); color: #fff; }
+  .mi-card.is-featured { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); margin-bottom: clamp(3rem, 6vw, 4.5rem); }
+  .mi-card.is-featured .mi-card-img { margin: .65rem; aspect-ratio: auto; min-height: 340px; }
+  .mi-card.is-featured .mi-card-img { position: relative; }
+  .mi-card.is-featured .mi-card-img img { position: absolute; inset: 0; }
+  .mi-card.is-featured .mi-card-body { justify-content: center; padding: clamp(1.6rem, 3vw, 2.6rem) clamp(1.6rem, 3vw, 2.6rem) clamp(1.6rem, 3vw, 2.4rem) clamp(.8rem, 1.5vw, 1.2rem); }
+  [dir="rtl"] .mi-card.is-featured .mi-card-body { padding-inline: clamp(.8rem, 1.5vw, 1.2rem) clamp(1.6rem, 3vw, 2.6rem); }
+  .mi-card.is-featured .mi-card-title { font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1.12; margin-bottom: 1rem; }
+  .mi-card-text { margin: 0 0 1.6rem; font-size: 1rem; line-height: 1.75; color: #4b5563; }
+  .mi-card.is-featured .mi-card-meta { margin-top: 0; }
+  .mi-sec-title { margin: 0 0 1.6rem; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(1.7rem, 2.8vw, 2.3rem); line-height: 1.15; color: var(--navy); }
+  .mi-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem; }
+  @media (max-width: 1100px) { .mi-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 860px) {
+    .mi-card.is-featured { grid-template-columns: minmax(0, 1fr); }
+    .mi-card.is-featured .mi-card-img { margin: .55rem .55rem 0; min-height: 0; aspect-ratio: 16 / 9; }
+    .mi-card.is-featured .mi-card-body, [dir="rtl"] .mi-card.is-featured .mi-card-body { padding: 1.3rem 1.4rem 1.4rem; }
+  }
+  @media (max-width: 760px) {
+    .mi-hero { min-height: 0; padding-top: 8.5rem; }
+    .mi-hero::after { background: rgba(7,17,31,.78) !important; }
+  }
+  @media (max-width: 520px) {
+    .mi-cards { grid-template-columns: minmax(0, 1fr); }
+    .mi-card-img { aspect-ratio: 16 / 9; }
+  }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Rahim International","url":"https://rahiminternational.com","email":"contact@rahiminternational.com","telephone":"+212642773249","address":{"@type":"PostalAddress","addressLocality":"Kénitra","addressCountry":"MA"},"description":"Real estate advisory, consulting, marketing, and brokerage for buyers and developers in the Rabat-Salé-Kénitra region of Morocco.","inLanguage":"en"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Market Insights — Rahim International","url":"https://rahiminternational.com/market-insights/","description":"In-depth market analyses and buyer strategy articles for the Kénitra and Rabat-Salé-Kénitra real estate market.","inLanguage":"en","hasPart":[{"@type":"Article","name":"Kénitra Market Analysis: How the City Is Actually Priced by Neighbourhood","url":"https://rahiminternational.com/market-insights/kenitra-market-analysis.html"},{"@type":"Article","name":"Choose the Neighbourhood Before the Apartment: A Buyer's Strategy for Kénitra","url":"https://rahiminternational.com/market-insights/kenitra-neighborhood-strategy.html"}]}</script>
@@ -116,71 +130,13 @@
 </nav>
 <nav class="breadcrumb"><a href="../index.html">Home</a><span>›</span><span class="current">Market Insights</span></nav>
 
-<div class="mi-hero">
-  <div class="mi-overview">
-    <div class="mi-hero-inner">
-      <p class="eyebrow">Rahim International Analysis</p>
-      <h1>Market Insights<br><em>Rabat-Salé-Kénitra.</em></h1>
-      <p>Independent analysis for buyers, investors, and developers active in the Morocco corridor — where value concentrates, how pricing behaves by neighbourhood, and what the numbers actually mean for your decision.</p>
-    </div>
-  </div>
-</div>
+<section class="mi-hero"><img src="../img/insights/insights-banner.jpg" alt="" fetchpriority="high"><div class="mi-hero-inner"><h1>Market Insights<br><em>Rabat-Salé-Kénitra.</em></h1><p>Independent analysis for buyers, investors, and developers active in the Morocco corridor — where value concentrates, how pricing behaves by neighbourhood, and what the numbers actually mean for your decision.</p></div></section>
 
-<section class="mi-feature-wrap">
-  <div class="mi-feature-grid">
-    <a class="mi-featured" href="morocco-property-market-gaps.html">
-      <div class="mi-feature-label">Market Analysis</div>
-      <h2 class="mi-feature-title">Visibility, Information and Time: The Three Gaps</h2>
-      <p class="mi-feature-text">Why good properties and well-informed buyers so often fail to meet in Morocco, and what buyers in Morocco and abroad can do about each gap.</p>
-      <div class="mi-feature-meta">November 2026 · 9 min read</div>
-      <span class="mi-feature-arrow">Read Article →</span>
-    </a>
-  </div>
-</section>
-
-<section class="mi-index-wrap">
-  <div class="mi-index-head">
-    <h2 class="section-title">More market insights</h2>
-    <p class="section-copy">Explore neighbourhoods, pricing and the forces shaping the Kénitra property market.</p>
-  </div>
-  <div class="articles-grid">
-    <a class="article-card" href="kenitra-neighborhood-strategy.html">
-      <div class="article-card-label">Buyer Strategy</div>
-      <h3 class="article-card-title">How to Choose the Right Kénitra Neighbourhood</h3>
-      <p class="article-card-text">Why smart buyers in Kénitra start with location, access, demand, and long-term defensibility before they compare finishes, square metres, or surface-level bargains.</p>
-      <div class="article-card-meta">May 2026 · 5 min read</div>
-      <span class="article-card-arrow">Read Article →</span>
-    </a>
-    <a class="article-card" href="kenitra-market-analysis.html">
-      <div class="article-card-label">Market Analysis</div>
-      <h3 class="article-card-title">Kénitra Market Analysis</h3>
-      <p class="article-card-text">An analysis of why Kénitra does not price as one city, how its internal barriers shape demand, and why the right neighbourhood matters more than the nicest-looking unit.</p>
-      <div class="article-card-meta">May 2026 · 9 min read</div>
-      <span class="article-card-arrow">Read Article →</span>
-    </a>
-    <a class="article-card" href="kenitra-demand-drivers.html">
-      <div class="article-card-label">Macro Analysis</div>
-      <h3 class="article-card-title">What Is Driving Kénitra's Real Estate Market Today?</h3>
-      <p class="article-card-text">The forces behind the market today: affordability, first-time buyers, Daam Sakane, MRE demand, expansion districts, and infrastructure-led confidence.</p>
-      <div class="article-card-meta">May 2026 · 6 min read</div>
-      <span class="article-card-arrow">Read Article →</span>
-    </a>
-    <a class="article-card" href="kenitra-neighborhoods.html">
-      <div class="article-card-label">Neighbourhood Analysis</div>
-      <h3 class="article-card-title">Kénitra’s Geography of Value</h3>
-      <p class="article-card-text">Where the Centre Ville really ends, why the Campus area stands apart, how the western belts divide, and which zones suit coastal, family, rental or Daam Sakane buyers, zone by zone.</p>
-      <div class="article-card-meta">May 2026 · 7 min read</div>
-      <span class="article-card-arrow">Read Article →</span>
-    </a>
-  </div>
-  <div class="mi-related">
-    <a class="mi-related-link" href="../guides/kenitra-vs-rabat.html">
-        <div class="mi-side-label">Related Guide</div>
-        <h3 class="mi-side-title">Kénitra vs Rabat for buyers comparing lifestyle, budget, and appreciation logic.</h3>
-        <p class="mi-side-text">A practical comparison for buyers deciding whether they should pay for centrality in Rabat or capture newer-build value in Kénitra.</p>
-      </a>
-  </div>
-</section>
+<section class="mi-body"><div class="mi-wrap">
+  <a class="mi-card is-featured" href="morocco-property-market-gaps.html"><div class="mi-card-img"><img src="../img/insights/three-gaps.jpg" alt="" fetchpriority="high" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Market Analysis</p><h2 class="mi-card-title">Visibility, Information and Time: The Three Gaps</h2><p class="mi-card-text">Why good properties and well-informed buyers so often fail to meet in Morocco, and what buyers in Morocco and abroad can do about each gap.</p><p class="mi-card-meta"><span>November 2026 · 9 min read</span><span aria-hidden="true">→</span></p></div></a>
+  <h2 class="mi-sec-title">More market insights</h2>
+  <div class="mi-cards"><a class="mi-card" href="kenitra-neighborhood-strategy.html"><div class="mi-card-img"><img src="../img/insights/choose-neighbourhood.jpg" alt="" loading="lazy" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Buyer Strategy</p><h3 class="mi-card-title">How to Choose the Right Kénitra Neighbourhood</h3><p class="mi-card-meta"><span>May 2026 · 5 min read</span><span aria-hidden="true">→</span></p></div></a><a class="mi-card" href="kenitra-market-analysis.html"><div class="mi-card-img"><img src="../img/insights/market-analysis.jpg" alt="" loading="lazy" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Market Analysis</p><h3 class="mi-card-title">Kénitra Market Analysis</h3><p class="mi-card-meta"><span>May 2026 · 9 min read</span><span aria-hidden="true">→</span></p></div></a><a class="mi-card" href="kenitra-demand-drivers.html"><div class="mi-card-img"><img src="../img/insights/demand-drivers.jpg" alt="" loading="lazy" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Macro Analysis</p><h3 class="mi-card-title">What Is Driving Kénitra's Real Estate Market Today?</h3><p class="mi-card-meta"><span>May 2026 · 6 min read</span><span aria-hidden="true">→</span></p></div></a><a class="mi-card" href="kenitra-neighborhoods.html"><div class="mi-card-img"><img src="../img/insights/geography-of-value.jpg" alt="" loading="lazy" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Neighbourhood Analysis</p><h3 class="mi-card-title">Kénitra’s Geography of Value</h3><p class="mi-card-meta"><span>May 2026 · 7 min read</span><span aria-hidden="true">→</span></p></div></a></div>
+</div></section>
 
 <section style="background:var(--ink);padding:var(--section-pad);text-align:center;">
   <p class="section-eyebrow">Speak With Us</p>
@@ -203,6 +159,6 @@
   <div class="footer-bottom"><div class="footer-copy">© 2026 Rahim International. All rights reserved.<a class="footer-portal" href="../portail/index.html" rel="nofollow">Client area</a></div><div class="footer-langs"><a href="index.html" class="active">EN</a><a href="../fr/analyses-marche/index.html">FR</a><a href="../ar/tahlilet-souq/index.html">AR</a></div></div>
 </footer>
 <div class="float-buttons"><a href="https://wa.me/212642773249?text=Hello%2C%20I'd%20like%20to%20inquire%20about%20your%20real%20estate%20advisory%20services." class="btn-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a><button class="btn-back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg></button></div>
-<script src="../shared.js?v=20261206-res"></script>
+<script src="../shared.js?v=20261206-lib"></script>
 </body>
 </html>
