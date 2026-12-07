@@ -458,14 +458,6 @@
   [dir="rtl"] .ra-lead { font-family: 'Amiri', serif; font-size: clamp(1.4rem, 2.2vw, 1.85rem); line-height: 1.7; }
   .ra-origin-text .ra-text:last-child { margin-bottom: 0; }
   /* Principles: editorial list, sticky title */
-  .ra-pr-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
-  .ra-pr-grid > .section-title { position: sticky; top: 120px; margin: 0; font-size: clamp(2.4rem, 4vw, 3.4rem); }
-  .ra-principles { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(140,109,59,.45); }
-  .ra-principles li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); column-gap: 1.6rem; padding: 2.2rem 0; border-bottom: 1px solid rgba(140,109,59,.45); }
-  .ra-num { grid-row: span 2; font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 4.5vw, 4rem); line-height: .9; color: var(--gold); }
-  .ra-principles h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(1.6rem, 2.4vw, 2.1rem); line-height: 1.2; color: var(--navy); margin: 0 0 .6rem; }
-  [dir="rtl"] .ra-principles h3, [dir="rtl"] .ra-num { font-family: 'Amiri', serif; }
-  .ra-principles p { margin: 0; max-width: 38rem; font-size: 1.04rem; line-height: 1.85; color: #3d4a5c; }
   /* Kénitra: short photo banner with dark overlay */
   .ra-kbanner { position: relative; overflow: hidden; background: var(--navy); min-height: 52vh; display: flex; align-items: center; padding: clamp(4rem, 8vw, 6.5rem) 5% !important; }
   .ra-kbanner > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
@@ -490,14 +482,32 @@
   .ra-navy .section-eyebrow, .ra-cream .section-eyebrow, .ra-white .section-eyebrow { margin-bottom: .8rem; }
   @media (max-width: 860px) {
     .ra-band { min-height: 70vh; }
-    .ra-origin, .ra-people, .ra-pr-grid { grid-template-columns: minmax(0, 1fr); }
-    .ra-pr-grid > .section-title { position: static; }
+    .ra-origin, .ra-people { grid-template-columns: minmax(0, 1fr); }
     .ra-kbanner { min-height: 0; }
     .ra-kbanner::after { background: rgba(7,17,31,.8) !important; }
   }
   @media (max-width: 560px) {
-    .ra-principles li { grid-template-columns: 3.6rem minmax(0, 1fr); column-gap: 1rem; padding: 1.7rem 0; }
     .ra-person-photo, .ra-person-initials { width: 120px; height: 120px; }
+  }
+  .ra-svc-band { padding: clamp(3.5rem, 7vw, 5.5rem) 5% !important; }
+  .ra-svc-band .section-title { text-align: center; margin: 0 0 clamp(2rem, 4vw, 3rem); }
+  .ra-svc { list-style: none; margin: 0 auto; padding: 0; max-width: 1180px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ra-svc li + li { border-inline-start: 1px solid rgba(140,109,59,.45); }
+  .ra-svc a { display: flex; flex-direction: column; height: 100%; padding: .6rem clamp(1.4rem, 3vw, 2.6rem); text-decoration: none; }
+  .ra-svc-aud { margin: 0 0 1rem; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; line-height: 1.6; min-height: 3.2em; color: var(--copper-dark); }
+  .ra-svc h3 { margin: 0 0 1.4rem; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(1.5rem, 2.2vw, 1.95rem); line-height: 1.2; color: var(--navy); transition: color .2s; }
+  [dir="rtl"] .ra-svc h3 { font-family: 'Amiri', serif; }
+  [dir="rtl"] .ra-svc-aud { letter-spacing: 0; font-size: .85rem; }
+  .ra-svc-arrow { margin-top: auto; font-size: 1.3rem; color: var(--gold); transition: transform .2s; }
+  .ra-svc a:hover h3 { color: var(--copper-dark); }
+  .ra-svc a:hover .ra-svc-arrow { transform: translateX(6px); }
+  [dir="rtl"] .ra-svc a:hover .ra-svc-arrow { transform: translateX(-6px); }
+  @media (max-width: 860px) {
+    .ra-svc { grid-template-columns: minmax(0, 1fr); max-width: 34rem; }
+    .ra-svc li + li { border-inline-start: 0; border-top: 1px solid rgba(140,109,59,.45); }
+    .ra-svc a { padding: 1.6rem 0; text-align: center; align-items: center; }
+    .ra-svc h3 { margin-bottom: .8rem; }
+    .ra-svc-aud { min-height: 0; }
   }
 </style>
 </head>
@@ -591,12 +601,10 @@
     </div>
   </section>
 
-  <!-- PRINCIPLES -->
-  <section class="ra-sec ra-cream">
-    <div class="ra-wrap ra-pr-grid">
-      <h2 class="section-title">Our principles</h2>
-      <ol class="ra-principles"><li><span class="ra-num">01</span><h3>Knowledge before action</h3><p>Every recommendation and commercial strategy should be grounded in a sound understanding of the market.</p></li><li><span class="ra-num">02</span><h3>Value beyond the transaction</h3><p>Our role is not simply to facilitate transactions, but to help our clients identify opportunities and make better decisions.</p></li><li><span class="ra-num">03</span><h3>Rigour and transparency</h3><p>We approach every project with diligence, clear communication and accountability.</p></li><li><span class="ra-num">04</span><h3>A long-term perspective</h3><p>We prioritise lasting relationships, continuous learning and sustainable business development over short-term commercial gains.</p></li></ol>
-    </div>
+  <!-- SERVICES -->
+  <section class="ra-sec ra-cream ra-svc-band">
+    <h2 class="section-title">Our services</h2>
+    <ul class="ra-svc"><li><a href="property-buying-morocco.html"><p class="ra-svc-aud">Buyers · Sellers · Investors</p><h3>Real Estate Brokerage &amp; Advisory</h3><span class="ra-svc-arrow" aria-hidden="true">→</span></a></li><li><a href="services-developers.html"><p class="ra-svc-aud">Developers · Property owners · Real estate professionals</p><h3>Property Marketing &amp; Commercial Development</h3><span class="ra-svc-arrow" aria-hidden="true">→</span></a></li><li><a href="real-estate-strategy-advisory.html"><p class="ra-svc-aud">Businesses · Investors · International companies</p><h3>Strategic Real Estate &amp; Investment Advisory</h3><span class="ra-svc-arrow" aria-hidden="true">→</span></a></li></ul>
   </section>
 
   <!-- TEAM -->
