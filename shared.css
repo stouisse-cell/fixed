@@ -1430,6 +1430,18 @@ body.buyer-design .ai-audiences a:hover img, body.buyer-design .ai-audiences a:f
   .language-switcher a { padding-left: .25rem; padding-right: .25rem; }
 }
 
+/* Desktop menu spacing (Dec 2026): spread the items evenly between the brand and the button. */
+@media (min-width: 1280px) {
+  .nav-links, html[lang^="fr"] .nav-links, html[dir="rtl"] .nav-links { justify-content: center; gap: clamp(1.1rem, 1.9vw, 2.4rem); }
+  .nav-links a, .nav-dropdown-toggle, .nav-cta { font-size: .64rem; letter-spacing: .08em; }
+  .language-switcher { margin-inline-start: .4rem; }
+}
+@media (min-width: 1280px) and (max-width: 1499px) {
+  .nav-links, html[lang^="fr"] .nav-links { gap: clamp(.85rem, 1.5vw, 1.4rem); }
+  .nav-links a, .nav-dropdown-toggle, .nav-cta { font-size: .6rem; letter-spacing: .05em; }
+  html[lang^="fr"] .nav-links a, html[lang^="fr"] .nav-dropdown-toggle { letter-spacing: .03em; }
+}
+
 /* Collapse the desktop nav earlier — this menu is too wide to remain on a
    single row once the viewport gets near laptop/tablet widths. */
 @media (max-width: 1279px) {
