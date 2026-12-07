@@ -164,3 +164,25 @@
 }
 /* Keep the brochure spam-trap hidden without pushing RTL pages sideways. */
 .buyer-design .bro-hp { left: 0 !important; clip-path: inset(50%); pointer-events: none; }
+/* In-text links to guides (Dec 2026) */
+.buyer-design .bp-story a { color: var(--navy); text-decoration: underline; text-decoration-color: var(--copper-dark, #8C6D3B); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.buyer-design .bp-story a:hover { color: var(--copper-dark, #8C6D3B); }
+/* Guides and analysis band (Dec 2026) */
+.bp-res-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; max-width: 900px; }
+.bp-res-card { display: flex; flex-direction: column; background: #fff; text-decoration: none; overflow: hidden; box-shadow: 0 1px 0 rgba(8,26,51,.06); transition: box-shadow .25s; }
+.bp-res-card:hover { box-shadow: 0 14px 34px rgba(8,26,51,.12); }
+.bp-res-img { aspect-ratio: 16 / 9; overflow: hidden; background: #e9e3d6; }
+.bp-res-img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.bp-res-card:hover .bp-res-img img { transform: scale(1.05); }
+.bp-res-body { display: flex; flex-direction: column; flex: 1; padding: 1.3rem 1.4rem 1.2rem; }
+.bp-res-type { margin: 0 0 .5rem; font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; color: var(--copper-dark, #8C6D3B); }
+.bp-res-title { margin: 0 0 .6rem; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.55rem; line-height: 1.2; color: var(--navy); transition: color .2s; }
+.bp-res-card:hover .bp-res-title { color: var(--copper-dark, #8C6D3B); }
+.bp-res-text { margin: 0 0 1.1rem; font-size: .95rem; line-height: 1.75; color: #3d4a5c; }
+.bp-res-link { margin: auto 0 0; font-size: .76rem; letter-spacing: .08em; color: var(--copper-dark, #8C6D3B); }
+.bp-res-link span { display: inline-block; transition: transform .2s; }
+.bp-res-card:hover .bp-res-link span { transform: translateX(4px); }
+[dir="rtl"] .bp-res-card:hover .bp-res-link span { transform: translateX(-4px); }
+[dir="rtl"] .bp-res-type, [dir="rtl"] .bp-res-link { letter-spacing: 0; font-size: .88rem; }
+[dir="rtl"] .bp-res-title { font-family: 'Amiri', serif; }
+@media (max-width: 700px) { .bp-res-cards { grid-template-columns: minmax(0, 1fr); } }
