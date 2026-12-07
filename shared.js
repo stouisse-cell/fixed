@@ -150,13 +150,13 @@
     const t = {
       en: { res: 'Resources', mkt: 'Market Insights', guides: 'Guides', tools: 'Tools', hood: 'Kénitra neighbourhood guide', hoodFile: 'kenitra-neighborhood-guide.html',
         all: 'All market insights', dir: 'market-insights/', privacy: 'Privacy Policy',
-        latest: [['morocco-property-market-gaps.html', 'The Three Market Gaps'], ['kenitra-demand-drivers.html', 'What Drives the Market Today'], ['kenitra-market-analysis.html', 'Kénitra Market Analysis']] },
+        latest: [['cement-tax-property-prices-morocco.html', 'Cement Tax and Property Prices'], ['morocco-property-market-gaps.html', 'The Three Market Gaps'], ['kenitra-market-analysis.html', 'Kénitra Market Analysis']] },
       fr: { res: 'Ressources', mkt: 'Analyses de marché', guides: 'Guides', tools: 'Outils', hood: 'Guide des quartiers de Kénitra', hoodFile: 'kenitra-guide-quartiers.html',
         all: 'Toutes les analyses', dir: 'analyses-marche/', privacy: 'Politique de confidentialité',
-        latest: [['ecarts-marche-immobilier-maroc.html', 'Les trois écarts du marché'], ['tendances-marche-kenitra.html', 'Tendances du marché aujourd’hui'], ['analyse-marche-kenitra.html', 'Analyse du marché de Kénitra']] },
+        latest: [['is-cimentiers-prix-immobilier-maroc.html', 'L’IS des cimentiers et l’immobilier'], ['ecarts-marche-immobilier-maroc.html', 'Les trois écarts du marché'], ['analyse-marche-kenitra.html', 'Analyse du marché de Kénitra']] },
       ar: { res: 'الموارد', mkt: 'تحليلات السوق', guides: 'الأدلة', tools: 'الأدوات', hood: 'دليل أحياء القنيطرة', hoodFile: 'kenitra-dalil-ahya.html',
         all: 'جميع التحليلات', dir: 'tahlilet-souq/', privacy: 'سياسة الخصوصية',
-        latest: [['fajawat-souq-aqari-maghrib.html', 'الفجوات الثلاث في السوق'], ['kenitra-itijahat-souq.html', 'اتجاهات السوق اليوم'], ['kenitra-tahlilet-souq-shamil.html', 'تحليل سوق القنيطرة']] }
+        latest: [['daribat-ismant-asaar-aqar.html', 'ضريبة الإسمنت وأسعار العقار'], ['fajawat-souq-aqari-maghrib.html', 'الفجوات الثلاث في السوق'], ['kenitra-tahlilet-souq-shamil.html', 'تحليل سوق القنيطرة']] }
     }[language];
     const labels = [...document.querySelectorAll('footer .footer-col-label')];
     const linksFor = (names) => {

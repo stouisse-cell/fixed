@@ -652,4 +652,30 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://rahiminternational.com/ar/guides/dalil-tamwil-aqari.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rahiminternational.com/guides/mortgage-financing-guide.html"/>
   </url>
+
+  <!-- MARKET INSIGHTS — CEMENT TAX AND PROPERTY PRICES -->
+  <url>
+    <loc>https://rahiminternational.com/market-insights/cement-tax-property-prices-morocco.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rahiminternational.com/market-insights/cement-tax-property-prices-morocco.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rahiminternational.com/fr/analyses-marche/is-cimentiers-prix-immobilier-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rahiminternational.com/ar/tahlilet-souq/daribat-ismant-asaar-aqar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rahiminternational.com/market-insights/cement-tax-property-prices-morocco.html"/>
+  </url>
+  <url>
+    <loc>https://rahiminternational.com/fr/analyses-marche/is-cimentiers-prix-immobilier-maroc.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rahiminternational.com/market-insights/cement-tax-property-prices-morocco.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rahiminternational.com/fr/analyses-marche/is-cimentiers-prix-immobilier-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rahiminternational.com/ar/tahlilet-souq/daribat-ismant-asaar-aqar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rahiminternational.com/market-insights/cement-tax-property-prices-morocco.html"/>
+  </url>
+  <url>
+    <loc>https://rahiminternational.com/ar/tahlilet-souq/daribat-ismant-asaar-aqar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rahiminternational.com/market-insights/cement-tax-property-prices-morocco.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rahiminternational.com/fr/analyses-marche/is-cimentiers-prix-immobilier-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rahiminternational.com/ar/tahlilet-souq/daribat-ismant-asaar-aqar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rahiminternational.com/market-insights/cement-tax-property-prices-morocco.html"/>
+  </url>
 </urlset>
