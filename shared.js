@@ -110,6 +110,13 @@
 
   normalizeAcquisitionNavigation();
 
+  const developerTarget = language === 'fr'
+    ? '/fr/commercialisation-immobiliere-maroc.html'
+    : language === 'ar'
+      ? '/ar/التسويق-العقاري-للمطورين-في-المغرب.html'
+      : '/real-estate-marketing-morocco.html';
+  document.querySelectorAll('a[href$="services-developers.html"]').forEach((link) => link.setAttribute('href', developerTarget));
+
   function normalizeFooterNavigation() {
     const language = document.documentElement.lang === 'fr' || document.documentElement.lang === 'ar'
       ? document.documentElement.lang
