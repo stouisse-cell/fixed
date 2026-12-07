@@ -11,16 +11,16 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>تحليل سوق القنيطرة: الأسعار والقيمة منطقةً بمنطقة | راحيم إنترناشيونال</title>
-<meta name="description" content="تحليل سوق القنيطرة: اثنتا عشرة منطقة سكنية مع أسعار الشقق للمتر المربع والإيجارات ومدة التنقل إلى محطة القطار فائق السرعة ونوع المشتري الذي تناسبه كل منطقة.">
+<title>تقييم العقار في المغرب: حين لا يكفي سعر المتر المربع | راحيم إنترناشيونال</title>
+<meta name="description" content="لماذا لا يكفي متوسط سعر المتر المربع لتقييم عقار في المغرب: السعر المعلن والسعر المصرّح به والسعر المدفوع فعلياً، وحالة القنيطرة من أقل من 5,000 إلى 20,000 درهم للمتر المربع.">
 <link rel="canonical" href="https://rahiminternational.com/ar/tahlilet-souq/kenitra-tahlilet-souq-shamil.html">
 <link rel="alternate" hreflang="en" href="https://rahiminternational.com/market-insights/kenitra-market-analysis.html">
 <link rel="alternate" hreflang="fr" href="https://rahiminternational.com/fr/analyses-marche/analyse-marche-kenitra.html">
 <link rel="alternate" hreflang="ar" href="https://rahiminternational.com/ar/tahlilet-souq/kenitra-tahlilet-souq-shamil.html">
 <link rel="alternate" hreflang="x-default" href="https://rahiminternational.com/market-insights/kenitra-market-analysis.html">
 <link rel="icon" type="image/png" href="../../logo.png">
-<meta property="og:title" content="تحليل سوق القنيطرة: الأسعار والقيمة منطقةً بمنطقة | راحيم إنترناشيونال">
-<meta property="og:description" content="تحليل سوق القنيطرة: اثنتا عشرة منطقة سكنية مع أسعار الشقق للمتر المربع والإيجارات ومدة التنقل إلى محطة القطار فائق السرعة ونوع المشتري الذي تناسبه كل منطقة.">
+<meta property="og:title" content="تقييم العقار في المغرب: حين لا يكفي سعر المتر المربع | راحيم إنترناشيونال">
+<meta property="og:description" content="لماذا لا يكفي متوسط سعر المتر المربع لتقييم عقار في المغرب: السعر المعلن والسعر المصرّح به والسعر المدفوع فعلياً، وحالة القنيطرة من أقل من 5,000 إلى 20,000 درهم للمتر المربع.">
 <meta property="og:image" content="https://rahiminternational.com/kenitra1.png">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -59,24 +59,35 @@
   .article-cta h3{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;color:var(--white);margin:0 0 0.8rem;}
   .article-cta p{color:rgba(255,255,255,0.7);margin:0 0 1.4rem;}
   .article-cta-actions{display:flex;flex-wrap:wrap;gap:0.9rem;}
-  .zone-table-wrap{margin:2.4rem 0 .8rem;overflow-x:auto;border-radius:16px;box-shadow:0 2px 10px rgba(8,26,51,.06);background:#fff;}
-  .zone-table{width:100%;min-width:640px;border-collapse:collapse;font-size:.84rem;line-height:1.55;}
-  .zone-table th{padding:.9rem 1rem;background:var(--navy);color:#fff;font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-align:start;vertical-align:bottom;}
-  [dir="rtl"] .zone-table th{letter-spacing:0;font-size:.8rem;}
-  .zone-table td{padding:.8rem 1rem;border-top:1px solid rgba(7,17,31,.08);vertical-align:top;color:#20324a;}
-  .zone-table td:first-child{font-weight:500;color:var(--navy);white-space:nowrap;}
-  .zone-table td:nth-child(3),.zone-table td:nth-child(4),.zone-table td:nth-child(5){white-space:nowrap;}
-  .zone-table tbody tr:nth-child(even) td{background:#FAF8F3;}
-  .zone-num{display:inline-block;min-width:1.7rem;color:var(--gold-deep);font-weight:600;}
-  .zone-table-note{font-size:.8rem;line-height:1.7;color:#6b7684;margin:0 0 1.5rem;}
+  .val-chart{margin:2.6rem 0;padding:1.8rem 1.9rem 1.5rem;background:#fff;border-radius:18px;box-shadow:0 18px 44px rgba(7,17,31,0.08);}
+  .val-chart-title{margin:0 0 .3rem;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);}
+  [dir="rtl"] .val-chart-title{letter-spacing:0;font-size:.9rem;}
+  .val-chart-sub{margin:0 0 1.4rem;font-size:.82rem;line-height:1.6;color:#6b7684;}
+  .val-rows{list-style:none;margin:0;padding:0;}
+  .val-row{display:grid;grid-template-columns:11.5rem minmax(0,1fr);align-items:center;gap:1rem;padding:.42rem 0;}
+  .val-name{font-size:.86rem;line-height:1.35;color:var(--navy);}
+  .val-name small{display:block;font-size:.72rem;color:#6b7684;}
+  .val-track{position:relative;height:30px;background:linear-gradient(90deg,transparent 0,transparent calc(6.25% - 1px),rgba(7,17,31,.08) calc(6.25% - 1px),rgba(7,17,31,.08) 6.25%,transparent 6.25%,transparent calc(37.5% - 1px),rgba(7,17,31,.08) calc(37.5% - 1px),rgba(7,17,31,.08) 37.5%,transparent 37.5%,transparent calc(68.75% - 1px),rgba(7,17,31,.08) calc(68.75% - 1px),rgba(7,17,31,.08) 68.75%,transparent 68.75%,transparent calc(100% - 1px),rgba(7,17,31,.08) calc(100% - 1px));}
+  [dir="rtl"] .val-track{background:linear-gradient(270deg,transparent 0,transparent calc(6.25% - 1px),rgba(7,17,31,.08) calc(6.25% - 1px),rgba(7,17,31,.08) 6.25%,transparent 6.25%,transparent calc(37.5% - 1px),rgba(7,17,31,.08) calc(37.5% - 1px),rgba(7,17,31,.08) 37.5%,transparent 37.5%,transparent calc(68.75% - 1px),rgba(7,17,31,.08) calc(68.75% - 1px),rgba(7,17,31,.08) 68.75%,transparent 68.75%,transparent calc(100% - 1px),rgba(7,17,31,.08) calc(100% - 1px));}
+  .val-bar{position:absolute;top:9px;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--gold),var(--gold-deep));}
+  [dir="rtl"] .val-bar{background:linear-gradient(270deg,var(--gold),var(--gold-deep));}
+  .val-val{position:absolute;top:5px;font-size:.74rem;line-height:20px;white-space:nowrap;color:#27405b;padding-inline-start:.5rem;}
+  .val-val.is-in{padding-inline-start:0;padding-inline-end:.5rem;transform:translateX(-100%);}
+  [dir="rtl"] .val-val.is-in{transform:translateX(100%);}
+  .val-axis{display:grid;grid-template-columns:11.5rem minmax(0,1fr);gap:1rem;margin-top:.4rem;}
+  .val-ticks{position:relative;height:1.2rem;font-size:.7rem;color:#6b7684;}
+  .val-ticks span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap;}
+  [dir="rtl"] .val-ticks span{transform:translateX(50%);}
+  .val-chart-note{margin:1rem 0 0;font-size:.76rem;line-height:1.7;color:#6b7684;}
+  @media(max-width:620px){.val-chart{padding:1.4rem 1.1rem 1.2rem;}.val-row{grid-template-columns:minmax(0,1fr);gap:.2rem;padding:.55rem 0;}.val-axis{grid-template-columns:minmax(0,1fr);}.val-axis > span:first-child{display:none;}}
   @media(max-width:720px){.article-hero-inner{padding-top:8rem;padding-bottom:3rem;}.article-pullquote{padding:1.5rem;}.article-pullquote p{font-size:1.35rem;}.article-cta-actions{flex-direction:column;align-items:flex-start;}}
 </style>
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="تحليل سوق القنيطرة: الأسعار والقيمة منطقةً بمنطقة | راحيم إنترناشيونال">
-<meta name="twitter:description" content="تحليل سوق القنيطرة: اثنتا عشرة منطقة سكنية مع أسعار الشقق للمتر المربع والإيجارات ومدة التنقل إلى محطة القطار فائق السرعة ونوع المشتري الذي تناسبه كل منطقة.">
+<meta name="twitter:title" content="تقييم العقار في المغرب: حين لا يكفي سعر المتر المربع | راحيم إنترناشيونال">
+<meta name="twitter:description" content="لماذا لا يكفي متوسط سعر المتر المربع لتقييم عقار في المغرب: السعر المعلن والسعر المصرّح به والسعر المدفوع فعلياً، وحالة القنيطرة من أقل من 5,000 إلى 20,000 درهم للمتر المربع.">
 <meta name="twitter:image" content="https://rahiminternational.com/kenitra1.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"تحليل سوق القنيطرة: الأسعار والقيمة منطقةً بمنطقة","description":"تحليل سوق القنيطرة: اثنتا عشرة منطقة سكنية مع أسعار الشقق للمتر المربع والإيجارات ومدة التنقل إلى محطة القطار فائق السرعة ونوع المشتري الذي تناسبه كل منطقة.","image":"https://rahiminternational.com/kenitra1.png","datePublished":"2026-05-22","dateModified":"2026-12-06","inLanguage":"ar","author":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com"},"publisher":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com","logo":{"@type":"ImageObject","url":"https://rahiminternational.com/alirahim.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://rahiminternational.com/ar/tahlilet-souq/kenitra-tahlilet-souq-shamil.html"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://rahiminternational.com/ar/index.html"},{"@type":"ListItem","position":2,"name":"تحليلات السوق","item":"https://rahiminternational.com/ar/tahlilet-souq/index.html"},{"@type":"ListItem","position":3,"name":"تحليل سوق القنيطرة","item":"https://rahiminternational.com/ar/tahlilet-souq/kenitra-tahlilet-souq-shamil.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"تقييم العقار في المغرب: حين لا يكفي سعر المتر المربع","description":"لماذا لا يكفي متوسط سعر المتر المربع لتقييم عقار في المغرب: السعر المعلن والسعر المصرّح به والسعر المدفوع فعلياً، وحالة القنيطرة من أقل من 5,000 إلى 20,000 درهم للمتر المربع.","image":"https://rahiminternational.com/kenitra1.png","datePublished":"2026-12-06","dateModified":"2026-12-06","inLanguage":"ar","author":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com"},"publisher":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com","logo":{"@type":"ImageObject","url":"https://rahiminternational.com/alirahim.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://rahiminternational.com/ar/tahlilet-souq/kenitra-tahlilet-souq-shamil.html"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://rahiminternational.com/ar/index.html"},{"@type":"ListItem","position":2,"name":"تحليلات السوق","item":"https://rahiminternational.com/ar/tahlilet-souq/index.html"},{"@type":"ListItem","position":3,"name":"تقييم العقار في المغرب","item":"https://rahiminternational.com/ar/tahlilet-souq/kenitra-tahlilet-souq-shamil.html"}]}</script>
 <meta property="og:locale" content="ar_MA">
 <meta name="theme-color" content="#07111f">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -118,109 +129,72 @@
   </ul>
   <a href="../index.html#contact" class="nav-cta">استشارة مجانية</a>
 </nav>
-<nav class="breadcrumb"><a href="../index.html">الرئيسية</a><span>›</span><a href="index.html">تحليلات السوق</a><span>›</span><span class="current">تحليل سوق القنيطرة</span></nav>
+<nav class="breadcrumb"><a href="../index.html">الرئيسية</a><span>›</span><a href="index.html">تحليلات السوق</a><span>›</span><span class="current">تقييم العقار في المغرب</span></nav>
 <main class="article-page">
   <section class="article-hero">
     <div class="article-hero-media" aria-hidden="true"></div>
     <div class="article-hero-overlay" aria-hidden="true"></div>
     <div class="article-hero-inner">
-      <p class="article-kicker">تحليل السوق · مايو 2026</p>
-      <h1 class="article-title">تحليل سوق القنيطرة: الأسعار والقيمة منطقةً بمنطقة</h1>
-      <p class="article-standfirst">لا تُسعَّر القنيطرة كمدينة واحدة. يقسّم هذا التحليل المدينة إلى اثنتي عشرة منطقة سكنية، مع أسعار الشراء والإيجار ومدة التنقل لكل منها، ويوضح نوع المشتري الذي تناسبه كل منطقة.</p>
+      <p class="article-kicker">تحليل السوق · دراسة حالة: القنيطرة</p>
+      <h1 class="article-title">تقييم العقار في المغرب: حين لا يكفي سعر المتر المربع</h1>
+      <p class="article-standfirst">السعر المعلن، والسعر المصرّح به، والسعر المدفوع فعلياً: انطلاقاً من حالة القنيطرة، لماذا لا يكفي متوسط على مستوى المدينة لتقييم عقار بعينه.</p>
       <div class="article-meta-row">
-        <div class="article-meta-item"><div class="article-meta-label">نُشر</div><div class="article-meta-value">22 مايو 2026</div></div>
+        <div class="article-meta-item"><div class="article-meta-label">نُشر</div><div class="article-meta-value">6 دجنبر 2026</div></div>
         <div class="article-meta-item"><div class="article-meta-label">بقلم</div><div class="article-meta-value">راحيم إنترناشيونال</div></div>
-        <div class="article-meta-item"><div class="article-meta-label">وقت القراءة</div><div class="article-meta-value">13 دقيقة</div></div>
+        <div class="article-meta-item"><div class="article-meta-label">وقت القراءة</div><div class="article-meta-value">4 دقائق</div></div>
       </div>
     </div>
   </section>
 
   <section class="article-shell">
     <article class="article-main article-body">
-      <p class="article-lead">كثيراً ما تُوصف القنيطرة بأنها مدينة واحدة متوسطة الأسعار شمال الرباط، لكنها لا تعمل كسوق واحدة. فوادي سبو والسكك الحديدية والقاعدة الجوية والأراضي المؤسساتية والغابة وقلة الطرق الرئيسية تقسّم المدينة إلى مناطق متقاربة على الخريطة لكنها منفصلة في الحياة اليومية، وقد يفصل بين حيّين يبدوان متجاورين ثلاثون دقيقة بالسيارة في ساعات الذروة. وتحدد هذه الفواصل نوع السكن الذي يُبنى في كل منطقة، ومن يشتري فيها، وكيف يتصرف الطلب على الإيجار، ومدى سهولة إعادة بيع العقار. ونتيجة لذلك، تتراوح أسعار الشقق بين نحو 5,800 درهم للمتر المربع للمباني القديمة في شرق المدينة و15,000 درهم للمباني الجديدة في وسط المدينة، ويعود معظم هذا الفارق إلى الموقع لا إلى الشقة نفسها.</p>
+      <p class="article-lead">كم تساوي قيمة عقار في المغرب فعلاً؟ وراء هذا السؤال الذي يبدو بسيطاً إشكالية معقدة: ضعف شفافية المعاملات، وصعوبة الوصول إلى معطيات موثوقة، والتباين الكبير داخل السوق العقارية. يكفي بحث بسيط على الإنترنت للحصول على متوسط سعر المتر المربع في مدينة ما. لكن ما مدى دلالة هذا الرقم عندما يتعلق الأمر بتقييم عقار بعينه؟</p>
 
-      <p>لهذا السبب، يُعدّ متوسط السعر للمتر المربع مؤشراً ضعيفاً على القيمة في القنيطرة. فقد تنتمي شقتان بتشطيبات متشابهة وسعر معروض متقارب إلى سوقين مختلفتين تماماً: قد تقع إحداهما في حي مركزي يتميز بطلب إيجاري منتظم وإعادة بيع سريعة، بينما تقع الأخرى في حي حديث يدفع فيه المشتري مقابل المساحة أو الأهلية لدعم السكن أو النمو المستقبلي، لا مقابل الموقع الحالي. يقسّم هذا التحليل المدينة إلى اثنتي عشرة منطقة سكنية، ويقدّم لكل منها أسعار الشراء والإيجار ومدة التنقل إلى محطة القطار فائق السرعة، إلى جانب نوع المشتري الذي تناسبه. وللاطلاع على الملف الكامل لكل حي من أحياء القنيطرة الـ46، راجعوا <a href="../guides/kenitra-dalil-ahya.html">دليل الأحياء التفاعلي</a>.</p>
+      <h2>السعر المعلن والسعر المصرّح به والسعر المدفوع فعلياً</h2>
+
+      <p>تكمن إحدى أبرز صعوبات التقييم العقاري في المغرب في مدى موثوقية المعطيات المتاحة. فالسعر المعلن في الإعلان العقاري لا يطابق بالضرورة السعر المتفاوض عليه بين البائع والمشتري. بل إن السعر المصرّح به في عقد البيع لا يطابق دائماً المبلغ المدفوع فعلياً، ولا سيما بسبب ممارسة الأداءات غير المصرّح بها جزئياً، المعروفة شعبياً بـ«النوار». لذلك ينبغي التمييز بين ثلاثة مفاهيم:</p>
+
+      <ul>
+        <li><strong>السعر المعلن:</strong> المبلغ الذي يطلبه البائع.</li>
+        <li><strong>السعر المصرّح به:</strong> المبلغ المسجّل رسمياً في عقد البيع.</li>
+        <li><strong>السعر المدفوع فعلياً:</strong> المبلغ الإجمالي الذي يؤديه المشتري، بما في ذلك أي مبلغ غير مصرّح به عند الاقتضاء.</li>
+      </ul>
+
+      <p>في غياب تتبّع كامل للمعاملات وقاعدة معطيات عمومية مفصّلة تتيح الاطلاع على البيوع المماثلة، كيف يمكن تحديد مرجع موثوق للأسعار؟ وعلى أي أساس تُحتسب المتوسطات المتاحة؟ وهل تشمل المبالغ غير المصرّح بها؟ يشكّل هذا الغموض عائقاً كبيراً أمام فهم السوق والتقييم الموضوعي للعقارات. كما أن لهذه الممارسة عواقب على المشتري: فالتمويل البنكي يُحتسب على أساس السعر المصرّح به، والضريبة على الأرباح العقارية المستحقة عند إعادة البيع تُحتسب على الفرق بين سعري الشراء والبيع المصرّح بهما.</p>
+
+      <h2>القنيطرة: مدينة واحدة وأسواق عقارية متعددة</h2>
+
+      <p>خلال دراستنا لسوق العقار في القنيطرة في مايو 2026، رصدنا أسعاراً تتراوح بين أقل من 5,000 درهم للمتر المربع لبعض الشقق القديمة و15,000 درهم للمتر المربع للبنايات الجديدة في وسط المدينة، وتصل إلى 20,000 درهم للمتر المربع على الواجهة البحرية بالمهدية. تُبيّن هذه الفوارق حدود المتوسط على مستوى المدينة. فكيف نقارن شقة قديمة بإقامة جديدة، أو منزلاً فردياً بفيلا، أو مسكناً في الضواحي بشقة على شاطئ البحر؟</p>
+
+      <figure class="val-chart">
+        <p class="val-chart-title">أسعار الشراء التقريبية في القنيطرة (درهم/م²)</p>
+        <p class="val-chart-sub">مجموعة مختارة من الأحياء، من الأقل سعراً إلى الأعلى. معطيات مايو 2026.</p>
+        <ul class="val-rows"><li class="val-row"><span class="val-name">عين السبع<small>شقق قديمة</small></span><span class="val-track"><span class="val-bar" style="inset-inline-start:3.12%;width:9.38%"></span><span class="val-val" style="inset-inline-start:12.5%"><span dir="ltr">4,500–6,000</span></span></span></li><li class="val-row"><span class="val-name">محيط المدينة القديمة</span><span class="val-track"><span class="val-bar" style="inset-inline-start:11.25%;width:8.75%"></span><span class="val-val" style="inset-inline-start:20.0%"><span dir="ltr">5,800–7,200</span></span></span></li><li class="val-row"><span class="val-name">الطيبية</span><span class="val-track"><span class="val-bar" style="inset-inline-start:12.5%;width:11.25%"></span><span class="val-val" style="inset-inline-start:23.75%"><span dir="ltr">6,000–7,800</span></span></span></li><li class="val-row"><span class="val-name">بئر الرامي الشرقية</span><span class="val-track"><span class="val-bar" style="inset-inline-start:12.5%;width:15.62%"></span><span class="val-val" style="inset-inline-start:28.12%"><span dir="ltr">6,000–8,500</span></span></span></li><li class="val-row"><span class="val-name">الحوزية</span><span class="val-track"><span class="val-bar" style="inset-inline-start:15.62%;width:15.63%"></span><span class="val-val" style="inset-inline-start:31.25%"><span dir="ltr">6,500–9,000</span></span></span></li><li class="val-row"><span class="val-name">الغولف / فيلا دو غولف</span><span class="val-track"><span class="val-bar" style="inset-inline-start:21.88%;width:12.5%"></span><span class="val-val" style="inset-inline-start:34.38%"><span dir="ltr">7,500–9,500</span></span></span></li><li class="val-row"><span class="val-name">المعمورة</span><span class="val-track"><span class="val-bar" style="inset-inline-start:37.5%;width:31.25%"></span><span class="val-val" style="inset-inline-start:68.75%"><span dir="ltr">10,000–15,000</span></span></span></li><li class="val-row"><span class="val-name">شاطئ المهدية</span><span class="val-track"><span class="val-bar" style="inset-inline-start:50.0%;width:50.0%"></span><span class="val-val is-in" style="inset-inline-start:50.0%"><span dir="ltr">12,000–20,000</span></span></span></li></ul>
+        <div class="val-axis"><span></span><div class="val-ticks"><span style="inset-inline-start:6.25%">5,000</span><span style="inset-inline-start:37.5%">10,000</span><span style="inset-inline-start:68.75%">15,000</span><span style="inset-inline-start:100.0%">20,000</span></div></div>
+        <figcaption class="val-chart-note">المصدر: راحيم إنترناشيونال، الدليل التفاعلي لأحياء القنيطرة، مايو 2026. نطاقات تقريبية للأسعار المطلوبة؛ وتتوقف قيمة عقار بعينه على العمارة والطابق والحالة ومستوى التشطيب.</figcaption>
+      </figure>
+
+      <p>وحتى داخل الحي الواحد، قد تكون الفوارق كبيرة. فعمر البناية وجودة البناء ومستوى التشطيب والموقع الدقيق والتجهيزات كلها عوامل تؤثر مباشرة في قيمة العقار. والسعر الأدنى من متوسط المدينة لا يعني بالضرورة صفقة جيدة، كما أن السعر الأعلى منه لا يعني بالضرورة مبالغة في التقييم.</p>
+
+      <h2>ضرورة مقاربة دقيقة للسوق على مستوى الأحياء</h2>
+
+      <p>أمام هذه الحدود، يتطلب التقييم العقاري في المغرب عملاً ميدانياً حقيقياً: تحليل كل حي على حدة، والتمييز بين أنواع العقارات، والفصل بين الجديد والقديم، وجمع مراجع قابلة للمقارنة، ومقارنة المعلومات الواردة من مصادر متعددة. ولا يتعلق الأمر بمعرفة الأسعار المتداولة فحسب، بل بفهم العوامل التي تحددها: سهولة الولوج، والبنيات التحتية، والمحيط السكني، والطلب المحلي، وآفاق التنمية.</p>
+
+      <p>من هذا المنطلق، شرعت راحيم إنترناشيونال في رسم خريطة لـ46 حياً في القنيطرة وتحليلها، من أجل فهم أفضل لعوامل تكوّن القيمة الخاصة بكل قطاع. وفي سوق تتسم معطياتها بالتشتت، وأحياناً بعدم الاكتمال وصعوبة التحقق، تصبح المعرفة المعمّقة بالميدان أمراً أساسياً.</p>
 
       <div class="article-pullquote">
-        <p>"في القنيطرة، التجاور قد يكون مضللاً. الأحياء التي تبدو متقاربة على الخريطة قد تعمل كمدن مختلفة تماماً."</p>
-        <cite>راحيم إنترناشيونال — رؤية السوق</cite>
+        <p>«متوسط سعر المتر المربع مؤشر إحصائي، وليس منهجاً للتقييم. وقبل تحديد قيمة عقار ما، ينبغي أولاً فهم السوق التي ينتمي إليها.»</p>
+        <cite>راحيم إنترناشيونال</cite>
       </div>
 
-      <h2>كيف تُقرأ المدينة: خمس أسواق</h2>
-
-      <p>تنقسم المناطق الاثنتا عشرة إلى خمس أسواق كبرى، تستجيب كل منها لنوع مختلف من المشترين. الأولى هي وسط المدينة، الذي يجمع إمكانية التنقل سيراً على الأقدام، والوظائف الإدارية والمهنية، والخدمات والمدارس والمصحات ومحطة القطار فائق السرعة، ولذلك يشكّل المرجع السعري لبقية المدينة. والثانية هي الحزام الواقع شرق الوسط مباشرة، إلى جانب الحي الجامعي على الجانب الآخر من السكة الحديدية، حيث توفر المباني الأقدم والطلب الإيجاري المنتظم قرباً من الوسط بأسعار أقل. والثالثة هي مجموعة الأحزمة السكنية في الجنوب والغرب، التي تضم أهم الأحياء العائلية في المدينة وأقوى مناطق الفيلات وجزءاً كبيراً من السكن المتوسط الحديث. والرابعة هي ممر المهدية على الساحل، حيث تتبع القصبة وAlliance والشاطئ منطقاً خاصاً بكل منها، ويكون الطلب موسمياً جزئياً ومرتبطاً بنمط العيش أكثر من التنقل اليومي. والخامسة هي المدينة الخارجية في الشرق والجنوب الشرقي والشمال، حيث تكتسي القدرة على الشراء والأهلية لدعم السكن والنمو على المدى الطويل أهمية أكبر من القرب من الوسط.</p>
-
-      <p>وحتى داخل السوق الواحدة، تبقى الفروق مهمة. فالمعمورة وميموزا لا تتصرفان بالطريقة نفسها تماماً، وبئر الرامي الغربي ليس بئر الرامي الشرقي، وLe Vallon ليس الطيبية، وشاطئ المهدية ليس قصبة المهدية. يعرض الجدول التالي الأرقام الرئيسية لكل منطقة، وتشرح الأقسام اللاحقة ما يقف وراءها.</p>
-
-      <div class="zone-table-wrap"><table class="zone-table"><thead><tr><th>المنطقة</th><th>الأحياء الرئيسية</th><th>سعر الشراء<br>(درهم/م²)</th><th>الإيجار طويل الأمد<br>(درهم/شهر)</th><th>إلى محطة القطار فائق السرعة</th></tr></thead><tbody><tr><td><span class="zone-num">01</span> وسط المدينة</td><td>المعمورة، ميموزا، La Ville Haute، Val Fleury</td><td><span dir="ltr">7,000–15,000</span></td><td><span dir="ltr">2,150–8,500</span></td><td>داخل المنطقة</td></tr><tr><td><span class="zone-num">02</span> الوسط الشرقي</td><td>الملاح، Quartier Genie، La Cigogne، La Chenille، جردة القاضي</td><td><span dir="ltr">6,500–10,000</span></td><td><span dir="ltr">2,300–4,500</span></td><td><span dir="ltr">5–15</span> دقيقة</td></tr><tr><td><span class="zone-num">03</span> الحي الجامعي</td><td>المنطقة الجامعية، على الجانب الآخر من السكة الحديدية</td><td>إعادة بيع في الغالب</td><td><span dir="ltr">2,500–4,500</span></td><td>قريب من الوسط</td></tr><tr><td><span class="zone-num">04</span> قصبة المهدية</td><td>الضحى (إقامة الغولف)، Alliance المهدية، Villa du Golf، قصبة المهدية العتيقة</td><td><span dir="ltr">7,400–9,500</span> (جديد)</td><td>—</td><td><span dir="ltr">18–28</span> دقيقة</td></tr><tr><td><span class="zone-num">05</span> شاطئ المهدية</td><td>شقق على الساحل</td><td>ابتداءً من 12,000</td><td><span dir="ltr">3,200–5,500</span> وأكثر</td><td><span dir="ltr">25–35</span> دقيقة</td></tr><tr><td><span class="zone-num">06</span> الوسط الجنوبي</td><td>بئر الرامي الغربي، بئر الرامي الشرقي، المغرب العربي</td><td><span dir="ltr">6,500–8,800</span></td><td><span dir="ltr">2,800–5,500</span></td><td><span dir="ltr">10–18</span> دقيقة</td></tr><tr><td><span class="zone-num">07</span> الجنوب</td><td>بئر الرامي الجنوبي، الحديقة 1 و2، الجنان</td><td><span dir="ltr">6,200–9,000</span></td><td><span dir="ltr">2,300–4,800</span></td><td><span dir="ltr">15–24</span> دقيقة</td></tr><tr><td><span class="zone-num">08</span> الوسط الغربي</td><td>الطيبية، La Cité، Le Vallon، Quartier Sayad</td><td><span dir="ltr">6,000–8,500</span></td><td><span dir="ltr">2,500–4,500</span></td><td><span dir="ltr">10–20</span> دقيقة</td></tr><tr><td><span class="zone-num">09</span> الغرب</td><td>أولاد أوجيه، الحوزية، الإسماعيلية، الحدادة</td><td><span dir="ltr">6,500–9,000</span></td><td><span dir="ltr">2,500–5,500</span></td><td><span dir="ltr">18–30</span> دقيقة</td></tr><tr><td><span class="zone-num">10</span> الشرق</td><td>المدينة القديمة (الخبازات)، المنتزه، باب فاس</td><td>المنتزه <span dir="ltr">8,000–9,000</span></td><td><span dir="ltr">1,800–3,500</span></td><td><span dir="ltr">12–25</span> دقيقة</td></tr><tr><td><span class="zone-num">11</span> الجنوب الشرقي</td><td>الساكنية، حي الوفاء، عين السبع</td><td><span dir="ltr">6,000–9,000</span></td><td><span dir="ltr">1,500–2,300</span></td><td><span dir="ltr">20–30</span> دقيقة</td></tr><tr><td><span class="zone-num">12</span> الشمال</td><td>حي العصام، الفوارات</td><td>إعلانات قليلة</td><td><span dir="ltr">1,800–2,500</span></td><td>—</td></tr></tbody></table></div>
-      <p class="zone-table-note">أرقام تقريبية، مايو 2026. أسعار الشراء خاصة بالشقق، ومدد التنقل محسوبة بالسيارة إلى محطة القطار فائق السرعة بالقنيطرة.</p>
-
-      <h2>وسط المدينة (المنطقة 01): قلب الأسعار وإعادة البيع</h2>
-
-      <p>وسط المدينة، الذي يضم المعمورة وميموزا وLa Ville Haute وVal Fleury والكورنيش، هو القلب التاريخي والإداري والتجاري للمدينة وأقوى سوق للشقق فيها. تتراوح أسعار الشراء بين 7,000 و15,000 درهم للمتر المربع، إذ تقع المعمورة وميموزا في أعلى هذا النطاق، بين 10,000 و15,000 درهم، بينما تقدم La Ville Haute نطاقاً أوسع بين 7,000 و12,500 درهم. وتتراوح الإيجارات طويلة الأمد بين 2,150 و8,500 درهم شهرياً، بحسب مساحة الشقة وجودة المبنى. تجذب المعمورة وميموزا المهنيين ومغاربة العالم والمستثمرين والموظفين والأشخاص الذين يعملون في الرباط، ويضيف الكورنيش جاذبية ضفة النهر، بينما يتميز Val Fleury بهدوء أكبر ومساحات خضراء أوسع وطابع أقرب إلى الفيلات.</p>
-
-      <p>تفسّر مزايا هذه المنطقة ارتفاع أسعارها. فمحطة القطار فائق السرعة تقع داخلها، وغالباً على مسافة مشي، مما يضع الرباط على بعد نحو 20 دقيقة والدار البيضاء على بعد ما يزيد قليلاً عن ساعة. وتتركز فيها الوظائف الإدارية والبنوك والمحلات التجارية والخدمات المهنية، لذلك يبقى الطلب على الإيجار منتظماً طوال السنة بدل أن يكون موسمياً. كما يتمتع وسط المدينة بأقوى سوق لإعادة البيع في المدينة، أي أن المالك يستطيع عادة البيع في مدة معقولة وبسعر عادل، وهذا الأمر، بالنسبة لمستثمر يخطط لخمس إلى عشر سنوات، لا يقل أهمية عن العائد الإيجاري عند الشراء. والمشتري الذي يقارن وسط المدينة بحي أرخص ويستنتج أن أسعار الوسط مبالغ فيها، يقارن في الغالب بين منتجين مختلفين، لا بين المنتج نفسه بسعرين مختلفين.</p>
-
-      <div class="article-pullquote">
-        <p>«العلاوة السعرية التي يحققها وسط المدينة مقارنة بالأطراف تعكس سهولة الوصول وعمق سوق الشغل وسيولة إعادة البيع، وهي مزايا لا تستطيع المناطق الخارجية بطبيعتها أن توفرها.»</p>
-        <cite>علي رحيم · مؤسس راحيم إنترناشيونال</cite>
-      </div>
-
-      <p>تظهر في بعض أجزاء الوسط شقق مؤهلة لدعم السكن، لكنها نادرة بسبب مستوى الأسعار في المنطقة، وتستحق الاهتمام عندما تُعرض. وفي معظم الحالات، يكون الشراء في وسط المدينة قراراً مبنياً على جودة الموقع لا على الدعم.</p>
-
-      <h2>الوسط الشرقي والحي الجامعي (المنطقتان 02 و03): قرب من الوسط بسعر أقل</h2>
-
-      <p>يضم الوسط الشرقي للقنيطرة الملاح وQuartier Genie وLa Cigogne وLa Chenille وجردة القاضي، وهو أول حزام سكني شرق الوسط. تتراوح أسعار الشراء بين 6,500 و10,000 درهم للمتر المربع، والإيجارات بين 2,300 و4,500 درهم شهرياً، وتبعد المحطة بين خمس وخمس عشرة دقيقة بالسيارة بحسب الشارع. والملاح هو الحي الرئيسي في المنطقة، بمبانيه القديمة ومحطة الحافلات الرئيسية في المدينة وتجديده التدريجي، بينما تقدم الأحياء الواقعة شرقاً شققاً عملية بأسعار أدنى باستمرار من أسعار الوسط. إنها أحياء كثيفة وتجارية وتقليدية، تشكّل فيها المحلات والخدمات اليومية جزءاً من الشارع. ويمكن قضاء الكثير فيها سيراً على الأقدام، لكن بطريقة تختلف عن المعمورة أو Val Fleury، فالحياة اليومية هنا أكثر كثافة وأكثر محلية، وأشد ارتباطاً بتجارة الشارع والنقل.</p>
-
-      <p>أما الحي الجامعي، الذي تفصله السكة الحديدية عن الوسط، فيتبع منطقاً مختلفاً. إنه منطقة الإيجار الطلابي في القنيطرة، حيث يأتي الطلب من جامعة ابن طفيل لا من الموظفين الذين يتنقلون يومياً. تُؤجَّر الشقق الصغيرة بين 2,500 و4,500 درهم شهرياً، بنسبة إشغال منتظمة تتبع السنة الجامعية. والبناء الجديد قليل، لذلك فهي سوق إعادة بيع في الغالب، تناسب المستثمرين في الإيجار الذين يفهمون هذا المنتج ونوع المستأجرين الذي يجذبه.</p>
-
-      <h2>ممر المهدية (المنطقتان 04 و05): ثلاث أسواق على ساحل واحد</h2>
-
-      <p>شهدت قصبة المهدية واحداً من أوضح التحولات في القنيطرة خلال العشرين سنة الماضية، وهي تضم اليوم مجموعة واسعة من المنتجات. ففي الضحى (إقامة الغولف) تُباع الشقق المستعملة بين 200,000 و250,000 درهم كسعر إجمالي، مما يجعلها أكبر تجمع في المدينة للمساكن المؤهلة للشريحة الأولى من دعم السكن. وقد نمت Alliance المهدية كثيراً منذ إنشائها، إذ تُباع فيها الشقق الجديدة من الفئة المتوسطة بين 7,400 و9,000 درهم للمتر المربع، إلى جانب مركز تجاري وشوارع تجارية متنامية ومنطقة Villa du Golf بين 7,500 و9,500 درهم للمتر المربع. أما قصبة المهدية العتيقة، على تل القصبة القديمة، فتتميز بهوية تاريخية أقوى، وقد تطورت منذ التسعينيات إلى مزيج من المنازل ذات طابقين أو ثلاثة ومناطق الفيلات. وتبعد المحطة بين 18 و28 دقيقة بالسيارة.</p>
-
-      <p>تُعدّ Alliance من أوضح الخيارات في المدينة لشراء مسكن أول أو للشراء على المدى الطويل. فهي منظمة وحديثة، وتوفر شققاً أكبر وبنية تحتية أحدث، وتناسب المستفيدين من دعم السكن. وعيبها هو البعد عن الوسط والحاجة إلى سيارة. وليس هذا بالضرورة مشكلة، لكن يجب أن يتوافق هدف المشتري مع الموقع. فبالنسبة لمشترٍ يبحث عن المساحة والأهلية للدعم ومسكن يقيم فيه سنوات طويلة، قد تكون Alliance خياراً ممتازاً، أما بالنسبة لمشترٍ يبحث عن أقوى استثمار بالميزانية نفسها، فقد توجد مواقع أفضل في أماكن أخرى. وتمثل Alliance مثالاً واضحاً على أن الشقة الأكبر والأحدث ليست تلقائياً الشراء الأفضل.</p>
-
-      <p>شاطئ المهدية سوق منفصلة عن المدينة التي خلفه. تبدأ أسعار الشقق الجديدة على الساحل من 12,000 درهم للمتر المربع، وهو مستوى أعلى من معظم السوق الحضرية، رغم أنها تبعد بين 25 و35 دقيقة عن المحطة. فالأسعار هنا يحركها الطلب الموسمي والمساكن الثانوية، لا التنقل اليومي. وتتراوح الإيجارات طويلة الأمد بين 3,200 وأكثر من 5,500 درهم شهرياً، بينما تتبع الإيجارات الصيفية القصيرة نمطاً مختلفاً تماماً. وبالنسبة لمغاربة العالم الباحثين عن مسكن ثانوي، والمستثمرين في الإيجار القصير، والمشترين الراغبين في الوصول إلى المحيط الأطلسي على مقربة من الرباط، فإن لشاطئ المهدية منطقه الخاص، لكن ينبغي تقييمه كسوق ساحلية، لا مقارنته مباشرة بأسعار المدينة.</p>
-
-      <h2>الأحزمة الجنوبية (المنطقتان 06 و07): أحياء عائلية ونمو منتظم</h2>
-
-      <p>يضم الوسط الجنوبي للقنيطرة بئر الرامي الغربي وبئر الرامي الشرقي والمغرب العربي، وهو أول حزام سكني جنوب الوسط. بئر الرامي الغربي هو أبرز منطقة فيلات في المدينة وأحد أفضل أحيائها العائلية، بقطع أرضية أكبر وشوارع راسخة وطابع فيلات تشكّل على مدى عقود، ويُعدّ على نطاق واسع أرقى عنوان سكني خارج وسط المدينة. أما بئر الرامي الشرقي فأكثر تنوعاً، إذ تجتمع فيه الشقق الحديثة والمحلات التجارية إلى جانب مبانٍ أقدم، وتكمن أهميته في أنه لا يزال يوفر مساكن مؤهلة لدعم السكن في موقع أفضل من كثير من المشاريع الحديثة الأبعد. تتراوح أسعار الشقق في المنطقة بين 6,500 و8,800 درهم للمتر المربع، والإيجارات بين 2,800 و5,500 درهم شهرياً، وتبعد المحطة بين 10 و18 دقيقة. وبالنسبة للأسر التي تريد وصولاً سهلاً إلى الوسط دون دفع أسعار وسط المدينة، فهذه هي المقارنة الأولى الطبيعية.</p>
-
-      <p>ويضم جنوب القنيطرة بئر الرامي الجنوبي والحديقة 1 و2 والجنان، ويقع أبعد نحو الجنوب، وهو أكثر توجهاً نحو السكن الميسّر. وقد أصبح الجنان منطقة نشطة لعمارات من ثلاثة وأربعة طوابق، مع النمو المنتظم للمدينة نحو الجنوب. تتراوح الأسعار بين 6,200 و9,000 درهم للمتر المربع، والإيجارات بين 2,300 و4,800 درهم شهرياً، وتبعد المحطة بين 15 و24 دقيقة. وتضم المنطقتان الجنوبيتان عدداً كبيراً من المساكن المؤهلة للشريحة الثانية من دعم السكن، كما أن استمرار نمو المدينة في هذا الاتجاه يعزز جدوى الشراء هنا على المدى الطويل.</p>
-
-      <h2>القوس الغربي (المنطقتان 08 و09): قيمة غرب الوسط</h2>
-
-      <p>يضم الوسط الغربي للقنيطرة الطيبية وLa Cité وLe Vallon وQuartier Sayad، ويمتد على جانب وادي سبو. تحتل La Cité موقعاً هادئاً على ضفة النهر شمال La Ville Haute، بينما يقدم Le Vallon وQuartier Sayad شققاً من الفئة المتوسطة أقرب إلى الوسط من بقية الحزام الغربي. تتراوح الأسعار بين 6,000 و8,500 درهم للمتر المربع، والإيجارات بين 2,500 و4,500 درهم شهرياً، وتبعد المحطة بين 10 و20 دقيقة. ويقع Le Vallon في الطرف الأعلى من المنطقة، بمبانٍ أحدث ومساحات خضراء وروابط جيدة مع الوسط، ولا تزال بعض مساكنه مؤهلة لدعم السكن، عادة قرب الحد الأعلى للأسعار المسموح بها. وبالنسبة للمشترين الذين يبحثون عن قيمة غرب الوسط دون الابتعاد كثيراً، فهذه هي المنطقة الأولى التي ينبغي دراستها.</p>
-
-      <p>ويضم غرب القنيطرة أولاد أوجيه والحوزية والإسماعيلية والحدادة، ويغطي نطاقاً أوسع مما يوحي به اسمه الواحد. فقد تحسنت الحوزية كثيراً في السنوات الأخيرة، إذ جعلت منها العمارات الجديدة والمدارس الخاصة والمقاهي ومحلات المواد الغذائية الصغيرة واحداً من أكثر الأحياء الجديدة للطبقة المتوسطة جاذبية في المدينة. أما الحدادة، مثل Le Vallon، فتقع في الطرف الأعلى من السوق الغربية، بمبانٍ أحدث ووصول جيد إلى الوسط. تتراوح الأسعار في المنطقة بين 6,500 و9,000 درهم للمتر المربع، والإيجارات بين 2,500 و5,500 درهم شهرياً، وتبعد المحطة بين 18 و30 دقيقة. وبالنسبة للمشترين الباحثين عن القيمة والمستثمرين في الإيجار طويل الأمد الذين لا يحتاجون إلى عنوان مركزي، يوفر الحزام الغربي عموماً مساحة أكبر مقابل السعر مقارنة بالوسط.</p>
-
-      <h2>المدينة الخارجية (المناطق 10 إلى 12): القدرة على الشراء والصبر</h2>
-
-      <p>يضم شرق القنيطرة المدينة القديمة (الخبازات) والأحياء الشعبية المحيطة بها والمنتزه وباب فاس، ويُظهر كيف يعيش جزء كبير من المدينة فعلاً، بعيداً عن صورتها الترويجية. ويختلف المنتزه عن بقية المنطقة، فقد بُني على الأراضي الغابوية التي تفصل المدينة القديمة عن وسط المدينة، وهو حي حديث بمساحات خضراء وحديقة عمومية ومدارس ومطاعم ومقاهٍ، أقرب في طابعه إلى الأحياء السكنية في الوسط، مع بقائه بجوار النسيج التقليدي في الشرق وعلى بعد نحو خمس دقائق بالسيارة من الوسط. تُباع الشقق فيه بين 8,000 و9,000 درهم للمتر المربع وتُؤجَّر بين 3,000 و3,500 درهم شهرياً، ولا تزال بعض مساكنه مؤهلة لدعم السكن، وإن كان عددها المتبقي قليلاً. وفي المدينة القديمة والأحياء الشعبية، تُعدّ الإيجارات بين 1,800 و2,500 درهم شهرياً من الأدنى في المدينة، مع مبانٍ قديمة وطابع محلي قوي. وتبعد المحطة بين 12 و25 دقيقة بحسب الحي.</p>
-
-      <p>ويضم جنوب شرق القنيطرة الساكنية وحي الوفاء وعين السبع، ويمتد على طول الطريق نحو الرباط. قبل ثلاثين سنة كانت الساكنية حدود المدينة، أما اليوم فهي حي مندمج بالكامل بشوارع مخططة وبنوك ومطاعم وخدمات يومية، وواحدة من أهم المناطق المختلطة والميسّرة في المدينة. ويكتسي حي الوفاء وعين السبع أهمية بفضل قربهما من الطريق السيار وإمكانات تطورهما على المدى الأطول. تتراوح الأسعار في المنطقة بين 6,000 و9,000 درهم للمتر المربع، والإيجارات طويلة الأمد بين 1,500 و2,300 درهم شهرياً، وتبعد المحطة بين 20 و30 دقيقة. أما شمال القنيطرة، الذي يضم حي العصام والفوارات، فهو طرف سكني أهدأ، قليل الإعلانات على المنصات العقارية الرئيسية، وتتراوح إيجاراته بين 1,800 و2,500 درهم شهرياً، وتكمن جاذبيته أساساً في انخفاض كلفة الدخول.</p>
-
-      <p>تلبي هذه المناطق الخارجية طلباً حقيقياً ودائماً على السكن من الأسر المحلية والموظفين وعمال الصناعة. غير أن إعادة بيع العقار فيها بسرعة وبسعر عادل أصعب بشكل ملحوظ مما هي عليه في الوسط أو في ممرات النمو. لذلك فهي تناسب الملاك الذين يعتزمون السكن لسنوات طويلة والمستفيدين من دعم السكن أكثر بكثير مما تناسب المستثمرين الذين قد يحتاجون إلى البيع خلال خمس سنوات.</p>
-
-      <h2>دعم السكن بحسب المنطقة</h2>
-
-      <div class="insight-note">
-        <p><strong>الشريحة الأولى</strong> (مساكن يصل سعرها إلى 300,000 درهم، بدعم قدره 100,000 درهم) توجد أساساً في جهة الضحى بقصبة المهدية، وفي أجزاء من الأحزمة الغربية والجنوبية، وفي جنوب شرق القنيطرة وشمالها. <strong>الشريحة الثانية</strong> (مساكن يتراوح سعرها بين 300,001 و700,000 درهم، بدعم قدره 70,000 درهم) تتركز في الوسط الجنوبي وجنوب القنيطرة، وفي جهة Alliance بقصبة المهدية، وفي أجزاء مختارة من شرق القنيطرة حول المنتزه. وفي وسط المدينة، لا يستوفي الشروط إلا جزء صغير من المساكن، لأن الأسعار في المنطقة تتجاوز الحد المسموح به في الغالب. وللاطلاع على شروط البرنامج وطريقة الاستفادة منه، راجعوا <a href="../guides/daam-sakani-guide.html">دليل دعم السكن</a>.</p>
-      </div>
-
-      <h2>ماذا يعني هذا للمشتري</h2>
-
-      <p>تقود الأرقام السابقة إلى بعض الاستنتاجات العملية التي تتوقف على هدف الشراء. فبالنسبة لمشترٍ أولويته الاستثمار والموقع المركزي والحياة اليومية سيراً على الأقدام، يبقى وسط المدينة الأهم، وسعره المرتفع هو ثمن الطلب الإيجاري المنتظم وسهولة إعادة البيع. وبالنسبة لأسرة تريد بيئة سكنية أفضل مع وصول جيد إلى الوسط، فإن بئر الرامي وأفضل أجزاء الحزام الغربي، مثل Le Vallon والحدادة والحوزية، هي الأماكن الطبيعية للبحث. وبالنسبة لمشترٍ يريد شقة حديثة وأهلية لدعم السكن، فإن Alliance والجنان وحي الوفاء وبئر الرامي الشرقي، والمنتزه حيث لا تزال هناك مساكن متاحة، تستحق اهتماماً جدياً. وبالنسبة لمن يبحث عن فيلا، فللمدينة تراتبية مستقلة يتصدرها بئر الرامي الغربي، ثم Val Fleury ومنطقة Villa du Golf وقصبة المهدية العتيقة، بحسب الميزانية. أما من يريد مسكناً ثانوياً على البحر أو دخلاً من الإيجار القصير، فينبغي أن يقيّم شاطئ المهدية كسوق ساحلية لها أسعارها وإيقاعها الموسمي الخاص.</p>
-
-      <p>إن أنفع تغيير يمكن أن يقوم به المشتري هو أن يتوقف عن التساؤل عما إذا كانت القنيطرة رخيصة أو غالية بشكل عام، وأن يتوقف عن افتراض أن الشقة الأكثر جاذبية هي الشراء الأفضل. فالسؤال الصحيح هو ما إذا كانت منطقة محددة توفر المزيج المناسب من سهولة الوصول ونوع السكن والطلب وإمكانية إعادة البيع بما يخدم هدف المشتري. والمشتري الذي يجيب عن هذا السؤال أولاً، ثم يقارن الشقق داخل المناطق المناسبة فقط، سيقرأ المدينة بوضوح أكبر بكثير، وسيقلل كثيراً من خطر دفع سعر يبدو معقولاً مقابل العقار الخطأ.</p>
     </article>
 
     <div class="article-cta">
-      <h3>افتح دليل الأحياء الكاملة</h3>
-      <p>الملف الكامل لأحياء القنيطرة الـ46، مع أسعار الشراء ونطاقات الإيجار والأهلية لدعم السكن وأنواع السكن وملفات المشترين، على خريطة تفاعلية.</p>
+      <h3>اكتشفوا بحثنا</h3>
+      <p>يعرض الدليل التفاعلي لأحياء القنيطرة الأسعار والخصائص والديناميات المحلية لـ46 حياً على خريطة.</p>
       <div class="article-cta-actions">
-        <a href="../guides/kenitra-dalil-ahya.html" class="btn-gold">اقرأ دليل الأحياء &larr;</a>
-        <a href="../index.html#contact" class="btn-outline-dark">تحدث مع مستشار</a>
+        <a href="../guides/kenitra-dalil-ahya.html#map" class="btn-gold">افتحوا الخريطة التفاعلية &larr;</a>
+        <a href="../index.html#contact" class="btn-outline-dark">تحدثوا إلى مستشار</a>
       </div>
     </div>
   </section>
@@ -231,12 +205,12 @@
     <div class="footer-brand"><img loading="lazy" decoding="async" src="../../logo.png" alt="Rahim International" class="footer-brand-logo"><span class="brand-name" style="margin-top:.5rem;">Rahim <span>International</span></span><p class="footer-tagline">وساطة واستشارات عقارية لمغاربة العالم والمستثمرين والمطورين العقاريين. القنيطرة · الرباط · سلا.</p></div>
     <div><div class="footer-col-label">التنقل</div><div class="footer-links"><a href="../index.html">الرئيسية</a><a href="../property-buying-morocco-mre.html">مغاربة العالم MRE</a><a href="../property-buying-morocco-international.html">المشترون الدوليون</a><a href="../property-buying-morocco-residents.html">المقيمون في المغرب</a><a href="../services-developers.html">المنعشون العقاريون والملاك</a><a href="../about.html">من نحن</a></div></div>
     <div><div class="footer-col-label">الموارد</div><div class="footer-links"><a href="../guides/index.html">الأدلة</a><a href="../../privacy-policy.html">سياسة الخصوصية</a></div></div>
-    <div><div class="footer-col-label">تحليلات السوق</div><div class="footer-links"><a href="index.html">جميع التحليلات</a><a href="fajawat-souq-aqari-maghrib.html">الفجوات الثلاث في السوق</a><a href="kenitra-tahlilet-souq-shamil.html">تحليل سوق القنيطرة</a><a href="kenitra-itijahat-souq.html">اتجاهات السوق اليوم</a></div></div>
+    <div><div class="footer-col-label">تحليلات السوق</div><div class="footer-links"><a href="index.html">جميع التحليلات</a><a href="fajawat-souq-aqari-maghrib.html">الفجوات الثلاث في السوق</a><a href="kenitra-tahlilet-souq-shamil.html">تقييم العقار في المغرب</a><a href="kenitra-itijahat-souq.html">اتجاهات السوق اليوم</a></div></div>
     <div><div class="footer-col-label">اتصل بنا</div><div class="footer-contact-item"><div class="footer-contact-icon">✉</div><div><div class="footer-contact-label">البريد الإلكتروني</div><div class="footer-contact-value"><a href="mailto:contact@rahiminternational.com">contact@rahiminternational.com</a></div></div></div><div class="footer-contact-item"><div class="footer-contact-icon">☎</div><div><div class="footer-contact-label">الهاتف وواتساب</div><div class="footer-contact-value"><a href="tel:+212642773249" dir="ltr">+212 642 77 32 49</a></div></div></div></div>
   </div>
   <div class="footer-bottom"><div class="footer-copy">© 2026 Rahim International. جميع الحقوق محفوظة.<a class="footer-portal" href="../../portail/index.html" rel="nofollow">فضاء العملاء</a></div><div class="footer-langs"><a href="../../market-insights/kenitra-market-analysis.html">EN</a><a href="../../fr/analyses-marche/analyse-marche-kenitra.html">FR</a><a href="kenitra-tahlilet-souq-shamil.html" class="active">AR</a></div></div>
 </footer>
 <div class="float-buttons"><a href="https://wa.me/212642773249?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9." class="btn-whatsapp" target="_blank" rel="noopener" aria-label="محادثة واتساب"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a><button class="btn-back-top" aria-label="العودة إلى الأعلى"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg></button></div>
-<script src="../../shared.js?v=20261206-cem"></script>
+<script src="../../shared.js?v=20261206-val"></script>
 </body>
 </html>

@@ -11,16 +11,16 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kénitra Market Analysis: Prices and Value, Zone by Zone | Rahim International</title>
-<meta name="description" content="Kénitra market analysis: twelve residential zones with apartment prices per square metre, rents, travel time to the LGV station and the type of buyer each zone suits.">
+<title>Valuing Property in Morocco: When the Price per Square Metre Is Not Enough | Rahim International</title>
+<meta name="description" content="Why the average price per square metre is not enough to value a property in Morocco: asking, declared and actual prices, and the case of Kénitra, from under 5,000 to 20,000 DH/m².">
 <link rel="canonical" href="https://rahiminternational.com/market-insights/kenitra-market-analysis.html">
 <link rel="alternate" hreflang="en" href="https://rahiminternational.com/market-insights/kenitra-market-analysis.html">
 <link rel="alternate" hreflang="fr" href="https://rahiminternational.com/fr/analyses-marche/analyse-marche-kenitra.html">
 <link rel="alternate" hreflang="ar" href="https://rahiminternational.com/ar/tahlilet-souq/kenitra-tahlilet-souq-shamil.html">
 <link rel="alternate" hreflang="x-default" href="https://rahiminternational.com/market-insights/kenitra-market-analysis.html">
 <link rel="icon" type="image/png" href="../logo.png">
-<meta property="og:title" content="Kénitra Market Analysis: Prices and Value, Zone by Zone | Rahim International">
-<meta property="og:description" content="Kénitra market analysis: twelve residential zones with apartment prices per square metre, rents, travel time to the LGV station and the type of buyer each zone suits.">
+<meta property="og:title" content="Valuing Property in Morocco: When the Price per Square Metre Is Not Enough | Rahim International">
+<meta property="og:description" content="Why the average price per square metre is not enough to value a property in Morocco: asking, declared and actual prices, and the case of Kénitra, from under 5,000 to 20,000 DH/m².">
 <meta property="og:image" content="https://rahiminternational.com/kenitra1.png">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -59,23 +59,35 @@
   .article-cta h3{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;color:var(--white);margin:0 0 0.8rem;}
   .article-cta p{color:rgba(255,255,255,0.7);margin:0 0 1.4rem;}
   .article-cta-actions{display:flex;flex-wrap:wrap;gap:0.9rem;}
-  .zone-table-wrap{margin:2.4rem 0 .8rem;overflow-x:auto;border-radius:16px;box-shadow:0 2px 10px rgba(8,26,51,.06);background:#fff;}
-  .zone-table{width:100%;min-width:640px;border-collapse:collapse;font-size:.84rem;line-height:1.55;}
-  .zone-table th{padding:.9rem 1rem;background:var(--navy);color:#fff;font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-align:start;vertical-align:bottom;}
-  .zone-table td{padding:.8rem 1rem;border-top:1px solid rgba(7,17,31,.08);vertical-align:top;color:#20324a;}
-  .zone-table td:first-child{font-weight:500;color:var(--navy);white-space:nowrap;}
-  .zone-table td:nth-child(3),.zone-table td:nth-child(4),.zone-table td:nth-child(5){white-space:nowrap;}
-  .zone-table tbody tr:nth-child(even) td{background:#FAF8F3;}
-  .zone-num{display:inline-block;min-width:1.7rem;color:var(--gold-deep);font-weight:600;}
-  .zone-table-note{font-size:.8rem;line-height:1.7;color:#6b7684;margin:0 0 1.5rem;}
+  .val-chart{margin:2.6rem 0;padding:1.8rem 1.9rem 1.5rem;background:#fff;border-radius:18px;box-shadow:0 18px 44px rgba(7,17,31,0.08);}
+  .val-chart-title{margin:0 0 .3rem;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);}
+  [dir="rtl"] .val-chart-title{letter-spacing:0;font-size:.9rem;}
+  .val-chart-sub{margin:0 0 1.4rem;font-size:.82rem;line-height:1.6;color:#6b7684;}
+  .val-rows{list-style:none;margin:0;padding:0;}
+  .val-row{display:grid;grid-template-columns:11.5rem minmax(0,1fr);align-items:center;gap:1rem;padding:.42rem 0;}
+  .val-name{font-size:.86rem;line-height:1.35;color:var(--navy);}
+  .val-name small{display:block;font-size:.72rem;color:#6b7684;}
+  .val-track{position:relative;height:30px;background:linear-gradient(90deg,transparent 0,transparent calc(6.25% - 1px),rgba(7,17,31,.08) calc(6.25% - 1px),rgba(7,17,31,.08) 6.25%,transparent 6.25%,transparent calc(37.5% - 1px),rgba(7,17,31,.08) calc(37.5% - 1px),rgba(7,17,31,.08) 37.5%,transparent 37.5%,transparent calc(68.75% - 1px),rgba(7,17,31,.08) calc(68.75% - 1px),rgba(7,17,31,.08) 68.75%,transparent 68.75%,transparent calc(100% - 1px),rgba(7,17,31,.08) calc(100% - 1px));}
+  [dir="rtl"] .val-track{background:linear-gradient(270deg,transparent 0,transparent calc(6.25% - 1px),rgba(7,17,31,.08) calc(6.25% - 1px),rgba(7,17,31,.08) 6.25%,transparent 6.25%,transparent calc(37.5% - 1px),rgba(7,17,31,.08) calc(37.5% - 1px),rgba(7,17,31,.08) 37.5%,transparent 37.5%,transparent calc(68.75% - 1px),rgba(7,17,31,.08) calc(68.75% - 1px),rgba(7,17,31,.08) 68.75%,transparent 68.75%,transparent calc(100% - 1px),rgba(7,17,31,.08) calc(100% - 1px));}
+  .val-bar{position:absolute;top:9px;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--gold),var(--gold-deep));}
+  [dir="rtl"] .val-bar{background:linear-gradient(270deg,var(--gold),var(--gold-deep));}
+  .val-val{position:absolute;top:5px;font-size:.74rem;line-height:20px;white-space:nowrap;color:#27405b;padding-inline-start:.5rem;}
+  .val-val.is-in{padding-inline-start:0;padding-inline-end:.5rem;transform:translateX(-100%);}
+  [dir="rtl"] .val-val.is-in{transform:translateX(100%);}
+  .val-axis{display:grid;grid-template-columns:11.5rem minmax(0,1fr);gap:1rem;margin-top:.4rem;}
+  .val-ticks{position:relative;height:1.2rem;font-size:.7rem;color:#6b7684;}
+  .val-ticks span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap;}
+  [dir="rtl"] .val-ticks span{transform:translateX(50%);}
+  .val-chart-note{margin:1rem 0 0;font-size:.76rem;line-height:1.7;color:#6b7684;}
+  @media(max-width:620px){.val-chart{padding:1.4rem 1.1rem 1.2rem;}.val-row{grid-template-columns:minmax(0,1fr);gap:.2rem;padding:.55rem 0;}.val-axis{grid-template-columns:minmax(0,1fr);}.val-axis > span:first-child{display:none;}}
   @media(max-width:720px){.article-hero-inner{padding-top:8rem;padding-bottom:3rem;}.article-pullquote{padding:1.5rem;}.article-pullquote p{font-size:1.35rem;}.article-cta-actions{flex-direction:column;align-items:flex-start;}}
 </style>
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Kénitra Market Analysis: Prices and Value, Zone by Zone | Rahim International">
-<meta name="twitter:description" content="Kénitra market analysis: twelve residential zones with apartment prices per square metre, rents, travel time to the LGV station and the type of buyer each zone suits.">
+<meta name="twitter:title" content="Valuing Property in Morocco: When the Price per Square Metre Is Not Enough | Rahim International">
+<meta name="twitter:description" content="Why the average price per square metre is not enough to value a property in Morocco: asking, declared and actual prices, and the case of Kénitra, from under 5,000 to 20,000 DH/m².">
 <meta name="twitter:image" content="https://rahiminternational.com/kenitra1.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Kénitra Market Analysis: Prices and Value, Zone by Zone","description":"Kénitra market analysis: twelve residential zones with apartment prices per square metre, rents, travel time to the LGV station and the type of buyer each zone suits.","image":"https://rahiminternational.com/kenitra1.png","datePublished":"2026-05-22","dateModified":"2026-12-06","inLanguage":"en","author":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com"},"publisher":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com","logo":{"@type":"ImageObject","url":"https://rahiminternational.com/alirahim.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://rahiminternational.com/market-insights/kenitra-market-analysis.html"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://rahiminternational.com/"},{"@type":"ListItem","position":2,"name":"Market Insights","item":"https://rahiminternational.com/market-insights/index.html"},{"@type":"ListItem","position":3,"name":"Kénitra Market Analysis","item":"https://rahiminternational.com/market-insights/kenitra-market-analysis.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Valuing Property in Morocco: When the Price per Square Metre Is Not Enough","description":"Why the average price per square metre is not enough to value a property in Morocco: asking, declared and actual prices, and the case of Kénitra, from under 5,000 to 20,000 DH/m².","image":"https://rahiminternational.com/kenitra1.png","datePublished":"2026-12-06","dateModified":"2026-12-06","inLanguage":"en","author":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com"},"publisher":{"@type":"Organization","name":"Rahim International","url":"https://rahiminternational.com","logo":{"@type":"ImageObject","url":"https://rahiminternational.com/alirahim.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://rahiminternational.com/market-insights/kenitra-market-analysis.html"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://rahiminternational.com/"},{"@type":"ListItem","position":2,"name":"Market Insights","item":"https://rahiminternational.com/market-insights/index.html"},{"@type":"ListItem","position":3,"name":"Valuing Property in Morocco","item":"https://rahiminternational.com/market-insights/kenitra-market-analysis.html"}]}</script>
 <meta property="og:locale" content="en_US">
 <meta name="theme-color" content="#07111f">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
@@ -117,108 +129,71 @@
   </ul>
   <a href="../index.html#contact" class="nav-cta">Free consultation</a>
 </nav>
-<nav class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="index.html">Market Insights</a><span>›</span><span class="current">Kénitra Market Analysis</span></nav>
+<nav class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="index.html">Market Insights</a><span>›</span><span class="current">Valuing Property in Morocco</span></nav>
 <main class="article-page">
   <section class="article-hero">
     <div class="article-hero-media" aria-hidden="true"></div>
     <div class="article-hero-overlay" aria-hidden="true"></div>
     <div class="article-hero-inner">
-      <p class="article-kicker">Market Analysis · May 2026</p>
-      <h1 class="article-title">Kénitra Market Analysis: Prices and Value, Zone by Zone</h1>
-      <p class="article-standfirst">Kénitra does not price as one city. This analysis divides it into twelve residential zones, with buy prices, rents and travel times for each, and explains which type of buyer each zone suits.</p>
+      <p class="article-kicker">Market Analysis · Case Study: Kénitra</p>
+      <h1 class="article-title">Valuing Property in Morocco: When the Price per Square Metre Is Not Enough</h1>
+      <p class="article-standfirst">Asking price, declared price, price actually paid: using Kénitra as a case study, why a city-wide average cannot be used to value a specific property.</p>
       <div class="article-meta-row">
-        <div class="article-meta-item"><div class="article-meta-label">Published</div><div class="article-meta-value">May 22, 2026</div></div>
+        <div class="article-meta-item"><div class="article-meta-label">Published</div><div class="article-meta-value">December 6, 2026</div></div>
         <div class="article-meta-item"><div class="article-meta-label">By</div><div class="article-meta-value">Rahim International</div></div>
-        <div class="article-meta-item"><div class="article-meta-label">Read time</div><div class="article-meta-value">13 minutes</div></div>
+        <div class="article-meta-item"><div class="article-meta-label">Read time</div><div class="article-meta-value">4 minutes</div></div>
       </div>
     </div>
   </section>
 
   <section class="article-shell">
     <article class="article-main article-body">
-      <p class="article-lead">Kénitra is often described as one mid-priced city north of Rabat, but it does not behave as one market. The Sebou river, the railway lines, the air base, institutional land, the forest and a limited number of main roads divide the city into areas that are close on a map but separate in daily life, and two neighbourhoods that look adjacent can be thirty minutes apart by car at peak hours. These divisions shape what kind of housing is built in each area, who buys there, how rental demand behaves and how easily a property can be resold. As a result, apartment prices range from about 5,800 MAD per square metre for older stock in the east of the city to 15,000 MAD for new buildings in Centre Ville, and most of that difference comes from location rather than from the apartment itself.</p>
+      <p class="article-lead">What is a property in Morocco really worth? Behind this apparently simple question lies a complex problem: a lack of transparency in transactions, the difficulty of obtaining reliable data, and a property market that varies considerably from one place and one type of property to another. A quick internet search will give an average price per square metre for a city. But how relevant is that figure when it comes to valuing a specific property?</p>
 
-      <p>For this reason, the average price per square metre is a weak guide to value in Kénitra. Two apartments with similar finishes and a similar asking price can belong to very different markets: one may be in a central district with steady rental demand and quick resale, while the other may be in a newer district where the buyer is paying for space, Daam Sakani eligibility or future growth rather than for location today. This analysis divides the city into twelve residential zones and gives, for each one, buy prices, rents and travel time to the high-speed rail station, together with the type of buyer it suits. For the full profile of each of Kénitra's 46 neighbourhoods, see our <a href="../guides/kenitra-neighborhood-guide.html">interactive neighbourhood guide</a>.</p>
+      <h2>Asking price, declared price and price actually paid</h2>
+
+      <p>One of the main difficulties in valuing property in Morocco is the reliability of the available data. The price shown in a property listing does not necessarily correspond to the price negotiated between the seller and the buyer. Moreover, the price declared in the deed of sale does not always correspond to the amount actually paid, notably because of the practice of partly undeclared payments, commonly known as “le noir”. Three notions must therefore be distinguished:</p>
+
+      <ul>
+        <li><strong>The asking price:</strong> the amount requested by the seller.</li>
+        <li><strong>The declared price:</strong> the amount officially recorded in the deed of sale.</li>
+        <li><strong>The price actually paid:</strong> the total amount paid by the buyer, including any undeclared sum.</li>
+      </ul>
+
+      <p>Without full traceability of transactions and a detailed public database of comparable sales, how can a reliable price reference be established? On what basis are the available averages calculated? Do they include undeclared amounts? This lack of transparency is a major obstacle to understanding the market and to valuing property objectively. For the buyer, the practice also has consequences: bank financing is calculated on the declared price, and the capital gains tax due on a later resale is calculated on the difference between the declared purchase and sale prices.</p>
+
+      <h2>Kénitra: one city, several property markets</h2>
+
+      <p>During our study of the Kénitra property market in May 2026, we recorded prices ranging from under 5,000 DH/m² for some older apartments to 15,000 DH/m² for new buildings in the city centre, and up to 20,000 DH/m² on the seafront at Mehdia. These differences show the limits of a city-wide average. How can an older apartment be compared with a new residence, a townhouse with a villa, or a home on the outskirts with a seafront apartment?</p>
+
+      <figure class="val-chart">
+        <p class="val-chart-title">Indicative purchase prices in Kénitra (DH/m²)</p>
+        <p class="val-chart-sub">A selection of neighbourhoods, from lowest to highest. Data collected in May 2026.</p>
+        <ul class="val-rows"><li class="val-row"><span class="val-name">Aïn Sebaa<small>older apartments</small></span><span class="val-track"><span class="val-bar" style="inset-inline-start:3.12%;width:9.38%"></span><span class="val-val" style="inset-inline-start:12.5%">4,500–6,000</span></span></li><li class="val-row"><span class="val-name">Greater Medina Area</span><span class="val-track"><span class="val-bar" style="inset-inline-start:11.25%;width:8.75%"></span><span class="val-val" style="inset-inline-start:20.0%">5,800–7,200</span></span></li><li class="val-row"><span class="val-name">Taïbia</span><span class="val-track"><span class="val-bar" style="inset-inline-start:12.5%;width:11.25%"></span><span class="val-val" style="inset-inline-start:23.75%">6,000–7,800</span></span></li><li class="val-row"><span class="val-name">Bir Rami Est</span><span class="val-track"><span class="val-bar" style="inset-inline-start:12.5%;width:15.62%"></span><span class="val-val" style="inset-inline-start:28.12%">6,000–8,500</span></span></li><li class="val-row"><span class="val-name">Al Haouzia</span><span class="val-track"><span class="val-bar" style="inset-inline-start:15.62%;width:15.63%"></span><span class="val-val" style="inset-inline-start:31.25%">6,500–9,000</span></span></li><li class="val-row"><span class="val-name">Golf / Villa du Golf</span><span class="val-track"><span class="val-bar" style="inset-inline-start:21.88%;width:12.5%"></span><span class="val-val" style="inset-inline-start:34.38%">7,500–9,500</span></span></li><li class="val-row"><span class="val-name">Maamora</span><span class="val-track"><span class="val-bar" style="inset-inline-start:37.5%;width:31.25%"></span><span class="val-val" style="inset-inline-start:68.75%">10,000–15,000</span></span></li><li class="val-row"><span class="val-name">Mehdia Plage</span><span class="val-track"><span class="val-bar" style="inset-inline-start:50.0%;width:50.0%"></span><span class="val-val is-in" style="inset-inline-start:50.0%">12,000–20,000</span></span></li></ul>
+        <div class="val-axis"><span></span><div class="val-ticks"><span style="inset-inline-start:6.25%">5,000</span><span style="inset-inline-start:37.5%">10,000</span><span style="inset-inline-start:68.75%">15,000</span><span style="inset-inline-start:100.0%">20,000</span></div></div>
+        <figcaption class="val-chart-note">Source: Rahim International, interactive Kénitra neighbourhood guide, May 2026. Indicative asking-price ranges; the value of a specific property depends on the building, floor, condition and finishes.</figcaption>
+      </figure>
+
+      <p>Even within a single neighbourhood, the differences can be considerable. The age of the building, the quality of construction, the standard of finish, the exact location and the amenities all have a direct effect on value. A price below the city average does not necessarily mean a good deal, just as a price above it does not necessarily mean the property is overvalued.</p>
+
+      <h2>The need for a detailed, neighbourhood-level approach</h2>
+
+      <p>Given these limits, valuing property in Morocco requires real field work: analysing neighbourhoods individually, distinguishing between types of property, separating new-build from resale, collecting comparable references and cross-checking information from several sources. The aim is not only to know the prices being asked, but to understand the factors that determine them: accessibility, infrastructure, the residential environment, local demand and development prospects.</p>
+
+      <p>With this in mind, Rahim International set out to map and analyse 46 neighbourhoods in Kénitra, in order to better understand the factors that drive value in each area. In a market where data is fragmented, sometimes incomplete and difficult to verify, detailed knowledge of the ground becomes essential.</p>
 
       <div class="article-pullquote">
-        <p>"In Kénitra, adjacency can be misleading. Neighbourhoods that look close on a map can function like different cities."</p>
-        <cite>Rahim International Market View</cite>
+        <p>“The average price per square metre is a statistical indicator, not a valuation method. Before determining the value of a property, one must first understand the market it belongs to.”</p>
+        <cite>Rahim International</cite>
       </div>
 
-      <h2>How to Read the City: Five Markets</h2>
-
-      <p>The twelve zones fall into five broader markets, and each one answers to a different type of buyer. The first is Centre Ville, which concentrates walkability, administrative and professional employment, services, schools, clinics and the high-speed rail station, and which therefore sets the price reference for the rest of the city. The second is the ring just east of the centre, together with the university area across the railway line, where older stock and steady rental demand offer central access at lower prices. The third is the group of residential belts to the south and west, which contains the city's main family districts, its strongest villa areas and much of its newer mid-market housing. The fourth is the Mehdia corridor on the coast, where the Kasbah, Alliance and the beach each follow their own logic, and where demand is partly seasonal and driven by lifestyle rather than by commuting. The fifth is the outer city to the east, south-east and north, where affordability, Daam Sakani eligibility and long-term growth matter more than a central location.</p>
-
-      <p>Even inside the same market, the differences are important. Maamora and Mimosas do not behave in exactly the same way, Bir Rami Ouest is not Bir Rami Est, Le Vallon is not Taibia, and Mehdia Plage is not Kasbah Mehdia. The table below gives the main figures for each zone, and the sections that follow explain what lies behind them.</p>
-
-      <div class="zone-table-wrap"><table class="zone-table"><thead><tr><th>Zone</th><th>Main neighbourhoods</th><th>Buy price<br>(MAD/m²)</th><th>Long-term rent<br>(MAD/month)</th><th>To the LGV station</th></tr></thead><tbody><tr><td><span class="zone-num">01</span> Centre Ville</td><td>Maamora, Mimosas, La Ville Haute, Val Fleury</td><td>7,000–15,000</td><td>2,150–8,500</td><td>In the zone</td></tr><tr><td><span class="zone-num">02</span> East-Central</td><td>El Mellah, Quartier Genie, La Cigogne, La Chenille, Jarda Al Qadi</td><td>6,500–10,000</td><td>2,300–4,500</td><td>5–15 min</td></tr><tr><td><span class="zone-num">03</span> Campus Universitaire</td><td>University area, across the railway line</td><td>Mostly resale</td><td>2,500–4,500</td><td>Near the centre</td></tr><tr><td><span class="zone-num">04</span> Kasbah Mehdia</td><td>Addoha (Résidence du Golf), Alliance Mehdia, Villa du Golf, Kasbah El Mehdia</td><td>7,400–9,500 (new)</td><td>—</td><td>18–28 min</td></tr><tr><td><span class="zone-num">05</span> Mehdia Beach</td><td>Coastal apartments</td><td>From 12,000</td><td>3,200–5,500+</td><td>25–35 min</td></tr><tr><td><span class="zone-num">06</span> South-Central</td><td>Bir Rami Ouest, Bir Rami Est, Maghreb Al Arabi</td><td>6,500–8,800</td><td>2,800–5,500</td><td>10–18 min</td></tr><tr><td><span class="zone-num">07</span> South</td><td>Bir Rami Sud, Al Hadika 1 &amp; 2, Jenane</td><td>6,200–9,000</td><td>2,300–4,800</td><td>15–24 min</td></tr><tr><td><span class="zone-num">08</span> West-Central</td><td>Taibia, La Cité, Le Vallon, Quartier Sayad</td><td>6,000–8,500</td><td>2,500–4,500</td><td>10–20 min</td></tr><tr><td><span class="zone-num">09</span> West</td><td>Oulad Oujih, Al Haouzia, Ismailia, Al Haddada</td><td>6,500–9,000</td><td>2,500–5,500</td><td>18–30 min</td></tr><tr><td><span class="zone-num">10</span> East</td><td>Old Medina (Khabazzate), Al Montazah, Bab Fès</td><td>Al Montazah 8,000–9,000</td><td>1,800–3,500</td><td>12–25 min</td></tr><tr><td><span class="zone-num">11</span> South-East</td><td>Saknia, Hay El Oufaa, Aïn Sebaa</td><td>6,000–9,000</td><td>1,500–2,300</td><td>20–30 min</td></tr><tr><td><span class="zone-num">12</span> North</td><td>Quartier l'Assam, Fouarate</td><td>Few listings</td><td>1,800–2,500</td><td>—</td></tr></tbody></table></div>
-      <p class="zone-table-note">Indicative figures, May 2026. Buy prices are for apartments; travel times are by car to the Kénitra high-speed rail (LGV) station.</p>
-
-      <h2>Centre Ville (Zone 01): The Pricing and Resale Core</h2>
-
-      <p>Centre Ville, which includes Maamora, Mimosas, La Ville Haute, Val Fleury and the Corniche, is the historic, civic and commercial core of the city and its strongest apartment market. Buy prices run from 7,000 to 15,000 MAD per square metre: Maamora and Mimosas are at the top of that range, at 10,000 to 15,000 MAD, while La Ville Haute offers a wider band of 7,000 to 12,500 MAD. Long-term rents range from 2,150 to 8,500 MAD per month, depending on the size of the apartment and the quality of the building. Maamora and Mimosas attract professionals, MRE buyers, investors, civil servants and people who commute to Rabat, the Corniche adds the appeal of the riverfront, and Val Fleury is calmer, greener and more oriented towards villas.</p>
-
-      <p>The higher prices in this zone are explained by what it offers. The high-speed rail station is inside the zone, often within walking distance, which puts Rabat about 20 minutes away and Casablanca just over an hour away. Administrative employment, banks, shops and professional services are concentrated here, so rental demand is steady throughout the year rather than seasonal. Centre Ville also has the city's strongest resale market, which means that an owner can usually sell within a reasonable time at a fair price; for an investor with a horizon of five to ten years, this matters as much as the rental yield at the time of purchase. A buyer who compares Centre Ville with a cheaper district and concludes that the centre is overpriced is usually comparing two different products, not the same product at two different prices.</p>
-
-      <div class="article-pullquote">
-        <p>"The premium Centre Ville commands over the periphery reflects access, employment depth, and exit liquidity that the outer zones structurally cannot replicate."</p>
-        <cite>Ali Rahim · Founder, Rahim International</cite>
-      </div>
-
-      <p>Apartments eligible for Daam Sakani do appear in parts of the centre, but they are rare because of the zone's price level, and they deserve attention when they become available. In most cases, buying in Centre Ville is a decision based on the quality of the location rather than on the subsidy.</p>
-
-      <h2>East-Central and Campus (Zones 02 and 03): Central Access at a Lower Price</h2>
-
-      <p>East-Central Kénitra, which includes El Mellah, Quartier Genie, La Cigogne, La Chenille and Jarda Al Qadi, is the first residential ring east of the centre. Buy prices run from 6,500 to 10,000 MAD per square metre and rents from 2,300 to 4,500 MAD per month, and the station is five to fifteen minutes away by car depending on the street. El Mellah is the main district of the zone, with older buildings, the city's main bus station and gradual redevelopment, while the areas further east offer practical apartments at prices consistently below those of the centre. These are dense, commercial and traditional districts where shops and daily services are part of the street. They are walkable, but in a different way from Maamora or Val Fleury: daily life here is more intense and more local, and more closely tied to street commerce and transport.</p>
-
-      <p>Campus Universitaire, separated from the centre by the railway line, follows a different logic. It is Kénitra's student rental area, where demand comes from Ibn Tofail University rather than from commuters. Small apartments rent for 2,500 to 4,500 MAD per month, with steady occupancy that follows the academic calendar. There is little new construction, so this is mainly a resale market, suited to rental investors who understand the product and the type of tenant it attracts.</p>
-
-      <h2>The Mehdia Corridor (Zones 04 and 05): Three Markets on One Coast</h2>
-
-      <p>Kasbah Mehdia has seen one of the most visible transformations in Kénitra over the past twenty years, and it now covers a wide range of products. In Addoha (Résidence du Golf), used apartments sell for 200,000 to 250,000 MAD in total, which makes it the city's largest concentration of homes eligible for the first tier of Daam Sakani. Alliance Mehdia has grown considerably since it was first built: new mid-range apartments sell for 7,400 to 9,000 MAD per square metre, alongside a shopping mall, expanding commercial streets and a Villa du Golf area at 7,500 to 9,500 MAD per square metre. Kasbah El Mehdia, on the hill of the old kasbah, has a stronger historical identity and has developed since the 1990s into a mix of houses of two or three storeys and villa areas. The station is 18 to 28 minutes away by car.</p>
-
-      <p>Alliance is one of the clearest choices in the city for a first home or a long-term purchase. It is organised and recent, it offers larger apartments and newer infrastructure, and it suits Daam Sakani buyers well. The disadvantage is the distance from the centre and the need for a car. This is not necessarily a problem, but the buyer's goal must match the location. For a buyer who wants space, subsidy eligibility and a place to live for many years, Alliance can be an excellent choice; for a buyer who wants the strongest investment for the same budget, better-located options may exist elsewhere. Alliance is a clear example of a case where a bigger and newer apartment is not automatically the better purchase.</p>
-
-      <p>Mehdia Beach is a separate market from the city behind it. New apartments on the coast start at 12,000 MAD per square metre, which is higher than most of the urban market, even though they are 25 to 35 minutes from the station. Prices here are driven by seasonal demand and second homes, not by daily commuting. Long-term rents range from 3,200 to more than 5,500 MAD per month, and summer short-term rents follow a different pattern again. For MRE buyers looking for a second home, short-term rental investors and buyers who want access to the Atlantic within reach of Rabat, Mehdia Beach makes sense on its own terms, but it should be judged as a coastal market and not compared directly with prices in the city.</p>
-
-      <h2>The Southern Belts (Zones 06 and 07): Family Districts and Steady Growth</h2>
-
-      <p>South-Central Kénitra, which includes Bir Rami Ouest, Bir Rami Est and Maghreb Al Arabi, is the first residential ring south of the centre. Bir Rami Ouest is the city's leading villa area and one of its best family locations, with larger plots, mature streets and a villa character built over several decades, and it is widely regarded as the most prestigious residential address outside Centre Ville. Bir Rami Est is more mixed, with newer apartments and shops alongside older buildings, and it is important because it can still offer homes eligible for Daam Sakani in a better location than many newer developments further out. Apartment prices across the zone run from 6,500 to 8,800 MAD per square metre and rents from 2,800 to 5,500 MAD per month, with the station 10 to 18 minutes away. For families who want easy access to the centre without paying Centre Ville prices, this is the natural first comparison.</p>
-
-      <p>South Kénitra, which includes Bir Rami Sud, Al Hadika 1 and 2 and Jenane, lies further south and is more oriented towards affordable housing. Jenane has become an active area of apartment buildings of three and four floors, following the city's steady growth towards the south. Prices run from 6,200 to 9,000 MAD per square metre and rents from 2,300 to 4,800 MAD per month, with the station 15 to 24 minutes away. Both southern zones contain many homes eligible for the second tier of Daam Sakani, and the continued growth of the city in this direction supports the case for buying here over the long term.</p>
-
-      <h2>The Western Arc (Zones 08 and 09): Value West of the Centre</h2>
-
-      <p>West-Central Kénitra, which includes Taibia, La Cité, Le Vallon and Quartier Sayad, runs along the Sebou side of the city. La Cité occupies a quiet riverside position north of La Ville Haute, while Le Vallon and Quartier Sayad offer mid-market apartments closer to the centre than the rest of the western belt. Prices run from 6,000 to 8,500 MAD per square metre and rents from 2,500 to 4,500 MAD per month, with the station 10 to 20 minutes away. Le Vallon stands at the upper end of the zone, with more modern buildings, green space and good connections to the centre; some of its homes are still eligible for Daam Sakani, usually near the top of the eligible price range. For buyers who want value west of the centre without moving far out, this is the zone to examine first.</p>
-
-      <p>West Kénitra, which includes Oulad Oujih, Al Haouzia, Ismailia and Al Haddada, covers a wider range than its single name suggests. Al Haouzia has improved considerably in recent years: new apartment buildings, private schools, cafés and small food shops have made it one of the city's more attractive new middle-class neighbourhoods. Al Haddada, like Le Vallon, is at the upper end of the western market, with newer buildings and good access to the centre. Prices across the zone run from 6,500 to 9,000 MAD per square metre and rents from 2,500 to 5,500 MAD per month, with the station 18 to 30 minutes away. For buyers focused on value and for long-term rental investors who do not need a central address, the western belt generally offers more space for the price than the centre.</p>
-
-      <h2>The Outer City (Zones 10 to 12): Affordability and Patience</h2>
-
-      <p>East Kénitra, which includes the old Medina (Khabazzate), the working-class districts around it, Al Montazah and Bab Fès, shows how much of the city actually lives, away from its promotional image. Al Montazah is different from the rest of the zone. It was built on the forest land that separates the Medina from Centre Ville, and it is a newer district with green spaces, a public garden, schools, restaurants and cafés, closer in character to the residential districts of the centre while remaining next to the traditional eastern side and about five minutes by car from the centre. Apartments there sell for 8,000 to 9,000 MAD per square metre and rent for 3,000 to 3,500 MAD per month, and some homes are still eligible for Daam Sakani, although few remain. In the old Medina and the working-class districts, rents of 1,800 to 2,500 MAD per month are among the lowest in the city, with older buildings and a strongly local character. The station is 12 to 25 minutes away, depending on the area.</p>
-
-      <p>South-East Kénitra, which includes Saknia, Hay El Oufaa and Aïn Sebaa, follows the road towards Rabat. Thirty years ago Saknia was the edge of the city; today it is a fully integrated district with planned streets, banks, restaurants and everyday services, and one of the city's main affordable mixed-use areas. Hay El Oufaa and Aïn Sebaa are important because of their access to the motorway and their potential for longer-term change. Prices across the zone run from 6,000 to 9,000 MAD per square metre and long-term rents from 1,500 to 2,300 MAD per month, with the station 20 to 30 minutes away. North Kénitra, which includes Quartier l'Assam and Fouarate, is a quieter residential edge with few listings on the main property portals and rents of 1,800 to 2,500 MAD per month; its appeal is mainly the low cost of entry.</p>
-
-      <p>These outer zones meet real and lasting housing demand from local families, civil servants and industrial workers. However, properties here are noticeably harder to resell quickly at a fair price than in the centre or in the growth corridors. This suits owner-occupiers who plan to stay for many years, and Daam Sakani buyers, much better than investors who may need to sell within five years.</p>
-
-      <h2>Daam Sakani by Zone</h2>
-
-      <div class="insight-note">
-        <p><strong>Tier 1</strong> (homes priced at up to 300,000 MAD, subsidy of 100,000 MAD) is found mostly on the Addoha side of Kasbah Mehdia, in parts of the western and southern belts, in South-East Kénitra and in North Kénitra. <strong>Tier 2</strong> (homes priced from 300,001 to 700,000 MAD, subsidy of 70,000 MAD) is concentrated in South-Central and South Kénitra, on the Alliance side of Kasbah Mehdia and in selected parts of East Kénitra around Al Montazah. In Centre Ville, only a small share of homes qualify, because prices in the zone are generally above the limit. For the conditions of the programme and how to apply, see our <a href="../guides/daam-sakani-guide.html">Daam Sakani guide</a>.</p>
-      </div>
-
-      <h2>What This Means for Buyers</h2>
-
-      <p>The figures above lead to a few practical conclusions, which depend on the purpose of the purchase. For a buyer whose priority is investment, a central location and a walkable daily life, Centre Ville matters most, and its higher price is the cost of steady rental demand and easier resale. For a family that wants a stronger residential environment with good access to the centre, Bir Rami and the better parts of the western belts, such as Le Vallon, Al Haddada and Al Haouzia, are the natural places to look. For a buyer who wants a newer apartment and Daam Sakani eligibility, Alliance, Jenane, Hay El Oufaa, Bir Rami Est and, where homes remain, Al Montazah deserve serious attention. For a buyer looking for a villa, the city has a separate hierarchy led by Bir Rami Ouest, followed by Val Fleury, the Villa du Golf area and Kasbah El Mehdia, depending on budget. For a buyer who wants a second home by the sea or short-term rental income, Mehdia Beach should be judged as a coastal market with its own prices and its own seasonal pattern.</p>
-
-      <p>The most useful change a buyer can make is to stop asking whether Kénitra is cheap or expensive in general, and to stop assuming that the most attractive apartment is the best purchase. The better question is whether a specific zone offers the right combination of access, type of housing, demand and resale potential for the buyer's own goal. A buyer who answers that question first, and who then compares apartments only within the zones that fit, will read the city much more clearly and will greatly reduce the risk of paying a reasonable-looking price for the wrong property.</p>
     </article>
 
     <div class="article-cta">
-      <h3>Open the Full Neighbourhood Guide</h3>
-      <p>Complete profiles for all 46 Kénitra neighbourhoods, with buy prices, rent ranges, Daam Sakani eligibility, housing types and buyer profiles, on an interactive map.</p>
+      <h3>Explore our research</h3>
+      <p>The interactive Kénitra neighbourhood guide sets out the prices, characteristics and local dynamics of 46 neighbourhoods on a map.</p>
       <div class="article-cta-actions">
-        <a href="../guides/kenitra-neighborhood-guide.html" class="btn-gold">Read the neighbourhood guide &rarr;</a>
+        <a href="../guides/kenitra-neighborhood-guide.html#map" class="btn-gold">Open the interactive map &rarr;</a>
         <a href="../index.html#contact" class="btn-outline-dark">Speak to an Advisor</a>
       </div>
     </div>
@@ -230,12 +205,12 @@
     <div class="footer-brand"><img loading="lazy" decoding="async" src="../logo.png" alt="Rahim International" class="footer-brand-logo"><span class="brand-name" style="margin-top:.5rem;">Rahim <span>International</span></span><p class="footer-tagline">Real estate brokerage and advisory for Moroccans abroad, investors and developers. Kénitra · Rabat · Salé.</p></div>
     <div><div class="footer-col-label">Navigate</div><div class="footer-links"><a href="../index.html">Home</a><a href="../property-buying-morocco-mre.html">Moroccan Diaspora / MRE</a><a href="../property-buying-morocco-international.html">International Buyers</a><a href="../property-buying-morocco-residents.html">Residents of Morocco</a><a href="../services-developers.html">Real Estate Developers &amp; Property Owners</a><a href="../about.html">About</a></div></div>
     <div><div class="footer-col-label">Resources</div><div class="footer-links"><a href="../guides/index.html">Guides</a><a href="../privacy-policy.html">Privacy Policy</a></div></div>
-    <div><div class="footer-col-label">Market Insights</div><div class="footer-links"><a href="index.html">All market insights</a><a href="morocco-property-market-gaps.html">The Three Market Gaps</a><a href="kenitra-market-analysis.html">Kénitra Market Analysis</a><a href="kenitra-demand-drivers.html">What Drives the Market Today</a></div></div>
+    <div><div class="footer-col-label">Market Insights</div><div class="footer-links"><a href="index.html">All market insights</a><a href="morocco-property-market-gaps.html">The Three Market Gaps</a><a href="kenitra-market-analysis.html">Valuing Property in Morocco</a><a href="kenitra-demand-drivers.html">What Drives the Market Today</a></div></div>
     <div><div class="footer-col-label">Contact</div><div class="footer-contact-item"><div class="footer-contact-icon">✉</div><div><div class="footer-contact-label">Email</div><div class="footer-contact-value"><a href="mailto:contact@rahiminternational.com">contact@rahiminternational.com</a></div></div></div><div class="footer-contact-item"><div class="footer-contact-icon">☎</div><div><div class="footer-contact-label">Phone &amp; WhatsApp</div><div class="footer-contact-value"><a href="tel:+212642773249">+212 642 77 32 49</a></div></div></div></div>
   </div>
   <div class="footer-bottom"><div class="footer-copy">© 2026 Rahim International. All rights reserved.<a class="footer-portal" href="../portail/index.html" rel="nofollow">Client area</a></div><div class="footer-langs"><a href="kenitra-market-analysis.html" class="active">EN</a><a href="../fr/analyses-marche/analyse-marche-kenitra.html">FR</a><a href="../ar/tahlilet-souq/kenitra-tahlilet-souq-shamil.html">AR</a></div></div>
 </footer>
 <div class="float-buttons"><a href="https://wa.me/212642773249?text=Hello%2C%20I'd%20like%20to%20inquire%20about%20your%20real%20estate%20advisory%20services." class="btn-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a><button class="btn-back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg></button></div>
-<script src="../shared.js?v=20261206-cem"></script>
+<script src="../shared.js?v=20261206-val"></script>
 </body>
 </html>
