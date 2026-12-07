@@ -868,6 +868,23 @@
     #cabinet.rh-fbanner { min-height: 0; }
     #cabinet.rh-fbanner::after { background: rgba(7,17,31,.8) !important; }
   }
+  #contact .rh-rating { display: flex; align-items: center; gap: .7rem; margin-top: 1.6rem; font-size: .9rem; color: rgba(255,255,255,.7); }
+  #contact .rh-rating-stars { color: var(--gold); font-size: 1.05rem; letter-spacing: .12em; }
+  /* Contact: light version */
+  #contact.rh-pro { background: var(--cream, #F7F4EE); border-top: 1px solid #E8E0D0; }
+  #contact.rh-pro h2 { color: var(--navy); }
+  #contact.rh-pro h2 em { color: var(--copper-dark, #8C6D3B); }
+  #contact.rh-pro p { color: #3d4a5c; }
+  #contact .form-label { color: var(--copper-dark, #8C6D3B); }
+  #contact .form-input, #contact .form-select, #contact .form-textarea { background: #fff; color: var(--navy); border-color: #DCD2BF !important; }
+  #contact .form-input:focus, #contact .form-select:focus, #contact .form-textarea:focus { border-color: var(--gold) !important; background: #fff; }
+  #contact .form-input::placeholder, #contact .form-textarea::placeholder { color: #9aa3b0; }
+  #contact .form-select option { background: #fff; color: var(--navy); }
+  #contact .form-status { color: #3d4a5c; }
+  #contact .form-status.is-success { color: #2f7a4b; }
+  #contact .form-status.is-error { color: #b23b3b; }
+  #contact .rh-rating { color: #5b6676; }
+  #contact .rh-rating-stars { color: var(--copper-dark, #8C6D3B); }
   /* Contact: tighter */
   #contact .rh-contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2.5rem, 6vw, 5rem); max-width: 1080px; margin-inline: auto; align-items: center; }
   @media (max-width: 850px) {
@@ -976,6 +993,7 @@
         <p class="rh-label">Parlons de votre projet</p>
         <h2 id="contact-title">Tout projet commence<br><em>par un premier échange.</em></h2>
         <p>Que vous souhaitiez acheter ou vendre un bien, commercialiser un programme, ou trouver un investissement ou des locaux professionnels au Maroc, nous serons heureux d’échanger avec vous.</p>
+        <p class="rh-rating"><span class="rh-rating-stars" aria-hidden="true">★★★★★</span><span>Noté 5/5 par nos clients sur Google</span></p>
       </div>
       <form id="contact-form" class="contact-form" action="https://formspree.io/f/xojypvlq" method="POST" data-sending="Envoi en cours…" data-success="Message envoyé. Nous vous répondrons très prochainement." data-error="Une erreur s’est produite. Veuillez nous écrire directement à contact@rahiminternational.com.">
         <input type="hidden" name="subject" value="Demande de contact (FR), Rahim International">
