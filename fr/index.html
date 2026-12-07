@@ -849,15 +849,30 @@
   #services .rh-service span, #services .rh-service-ctas a { color: var(--gold); }
   #services .rh-service:hover { transform: none; box-shadow: none; }
   #services .rh-service:hover img { transform: scale(1.04); }
-  /* The firm: Kénitra photo */
-  #cabinet .rh-editorial { align-items: stretch; }
-  #cabinet .rh-cabinet img { height: 100%; min-height: 420px; max-height: none; }
+  /* The firm: photo banner */
+  #cabinet.rh-fbanner { position: relative; overflow: hidden; background: var(--navy); min-height: 62vh; display: flex; align-items: center; padding: clamp(4.5rem, 9vw, 7rem) 5% !important; }
+  #cabinet.rh-fbanner > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+  #cabinet.rh-fbanner::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,17,31,.9) 0%, rgba(7,17,31,.76) 45%, rgba(7,17,31,.35) 100%); }
+  [dir="rtl"] #cabinet.rh-fbanner::after { background: linear-gradient(270deg, rgba(7,17,31,.9) 0%, rgba(7,17,31,.76) 45%, rgba(7,17,31,.35) 100%); }
+  #cabinet .rh-fbanner-inner { position: relative; z-index: 1; max-width: 1180px; width: 100%; margin: 0 auto; }
+  #cabinet .rh-fbanner-inner > * { max-width: 36rem; }
+  #cabinet .section-eyebrow { color: var(--gold); }
+  #cabinet .section-eyebrow::before { background: var(--gold); }
+  #cabinet .section-title { color: #fff; margin-bottom: 1.3rem; }
+  #cabinet .section-title em { color: var(--gold); }
+  #cabinet .rh-lead { margin: 0 0 1.8rem; font-size: 1.1rem; line-height: 1.9; color: rgba(255,255,255,.84); }
+  #cabinet .rh-fbanner-link { display: inline-block; color: var(--gold); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 3px; }
+  [dir="rtl"] #cabinet .rh-fbanner-link { letter-spacing: 0; font-size: .95rem; }
+  #cabinet .rh-fbanner-link:hover { color: #fff; }
+  @media (max-width: 850px) {
+    #cabinet.rh-fbanner { min-height: 0; }
+    #cabinet.rh-fbanner::after { background: rgba(7,17,31,.8) !important; }
+  }
   /* Contact: tighter */
   #contact .rh-contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2.5rem, 6vw, 5rem); max-width: 1080px; margin-inline: auto; align-items: center; }
   @media (max-width: 850px) {
     #services .rh-service { display: block; min-height: 460px; }
     #services .rh-service img { height: 100%; min-height: 0; }
-    #cabinet .rh-cabinet img { min-height: 0; height: auto; aspect-ratio: 3 / 2; }
     #contact .rh-contact-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   }
   @media (max-width: 520px) {
@@ -937,25 +952,20 @@
       <h2 class="section-title">Notre expertise.<br><em>Au service de vos ambitions.</em></h2>
       <div class="rh-service-list">
         <div class="rh-service rh-service-multi"><img src="../keys-to-your-new-home.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Acquéreurs · Vendeurs · Investisseurs</p><h3><a href="accompagnement-immobilier.html">Conseil et courtage immobilier</a></h3><p>Recherche de biens, accompagnement à l’acquisition, vente et conseil en investissement pour une clientèle locale et internationale, y compris un service complet d’acquisition à distance.</p><div class="rh-service-ctas"><a href="accompagnement-immobilier.html">Découvrir notre offre →</a><a href="#contact" data-prefill="Bonjour, je souhaite vendre mon bien au Maroc et vous en confier la commercialisation.">Confier votre bien →</a></div></div></div>
-        <a class="rh-service" href="services-developers.html"><img src="../modern-courtyard-reflecting-pool.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Promoteurs · Propriétaires · Professionnels de l’immobilier</p><h3>Marketing et commercialisation immobilière</h3><p>Positionnement sur le marché, stratégie marketing et développement des ventes, pour relier les promoteurs et les propriétaires aux acquéreurs locaux et internationaux.</p><span>Découvrir nos solutions →</span></div></a>
-        <a class="rh-service" href="conseil-strategie-immobiliere.html"><img src="../real-estate-strategy-cube-stack.png" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Entreprises · Investisseurs · Sociétés internationales</p><h3>Conseil stratégique en immobilier et investissement</h3><p>Études de marché, analyses de faisabilité, choix de sites et recherche de terrains commerciaux, industriels et à bâtir pour les entreprises et les investisseurs à la recherche d’opportunités à Kénitra et dans sa région.</p><span>Découvrir nos services de conseil →</span></div></a>
+        <a class="rh-service" href="services-developers.html"><img src="../construction-to-modern-living.jpg" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Promoteurs · Propriétaires · Professionnels de l’immobilier</p><h3>Marketing et commercialisation immobilière</h3><p>Positionnement sur le marché, stratégie marketing et développement des ventes, pour relier les promoteurs et les propriétaires aux acquéreurs locaux et internationaux.</p><span>Découvrir nos solutions →</span></div></a>
+        <a class="rh-service" href="conseil-strategie-immobiliere.html"><img src="../kenitra-urban-analysis.jpg" style="object-position: 68% center" alt="" loading="lazy" decoding="async"><div><p class="rh-service-category">Entreprises · Investisseurs · Sociétés internationales</p><h3>Conseil stratégique en immobilier et investissement</h3><p>Études de marché, analyses de faisabilité, choix de sites et recherche de terrains commerciaux, industriels et à bâtir pour les entreprises et les investisseurs à la recherche d’opportunités à Kénitra et dans sa région.</p><span>Découvrir nos services de conseil →</span></div></a>
       </div>
     </div>
   </section>
 
   <!-- LE CABINET -->
-  <section class="rh-sec rh-cream2" id="cabinet">
-    <div class="rh-wrap rh-editorial rh-cabinet">
-      <div><img src="../kenitratgv.png" alt="La gare à grande vitesse de Kénitra" loading="lazy" decoding="async"></div>
-      <div>
-        <p class="section-eyebrow">Le cabinet</p>
-        <h2 class="section-title">Une expertise locale.<br><em>Une perspective internationale.</em></h2>
-        <p class="rh-lead">Rahim International est un cabinet indépendant de conseil et de courtage immobilier établi à Kénitra, à vocation nationale et internationale.</p>
-        <p class="rh-lead">Notre approche va au-delà du courtage traditionnel. Nous associons recherche de terrain, collecte de données, analyse de marché et conseil stratégique pour accompagner des projets immobiliers résidentiels, commerciaux et industriels.</p>
-        <p class="rh-lead">Notre équipe travaille entre le Maroc et l’étranger, ce qui nous permet de mieux comprendre les besoins des clients qui opèrent par-delà les frontières et de rapprocher leurs objectifs des réalités du marché local.</p>
-        <p class="rh-lead">Notre ambition est de contribuer au développement économique de Kénitra en facilitant les investissements immobiliers, les projets commerciaux et les partenariats avec les marchés internationaux.</p>
-        <a href="about.html">Découvrir le cabinet →</a>
-      </div>
+  <section class="rh-fbanner" id="cabinet">
+    <img src="../kenitra-station-banner.jpg" alt="La gare à grande vitesse de Kénitra" loading="lazy" decoding="async">
+    <div class="rh-fbanner-inner">
+      <p class="section-eyebrow">Le cabinet</p>
+      <h2 class="section-title">Une expertise locale.<br><em>Une perspective internationale.</em></h2>
+      <p class="rh-lead">Un cabinet indépendant de conseil et de courtage immobilier établi à Kénitra. Nous associons recherche de terrain, analyse de marché et conseil stratégique, avec une équipe présente à Kénitra et à l’étranger, qui travaille en français, en anglais et en arabe.</p>
+      <a class="rh-fbanner-link" href="about.html">Découvrir le cabinet →</a>
     </div>
   </section>
 
