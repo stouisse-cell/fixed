@@ -943,6 +943,38 @@
   .rh-service-ctas a { position: relative; z-index: 2; color: var(--copper-dark,#8C6D3B); font-size: .78rem; letter-spacing: .08em; text-decoration: none; }
   .rh-service-ctas a:hover, .rh-service-ctas a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 </style>
+<style id="home-2026-12">
+  /* Why we exist: statement band */
+  #about .rh-editorial { display: block; max-width: 900px; margin: 0 auto; text-align: center; }
+  #about .section-eyebrow { justify-content: center; }
+  #about .section-title { font-size: clamp(2.6rem, 5.4vw, 4.6rem); line-height: 1.08; margin: 0 0 clamp(1.8rem, 3vw, 2.6rem); }
+  #about .rh-lead { max-width: 44rem; margin-inline: auto; font-size: 1.08rem; line-height: 1.9; }
+  #about .rh-lead + .rh-lead { margin-top: 1rem; }
+  /* Services: full-image tiles */
+  #services .rh-service { position: relative; min-height: 560px; background: var(--navy); box-shadow: none; color: #fff; }
+  #services .rh-service img { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; object-fit: cover; transition: transform .6s ease; }
+  #services .rh-service > div { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: clamp(1.4rem, 2.2vw, 2rem); background: linear-gradient(180deg, rgba(8,26,51,.05) 0%, rgba(8,26,51,.35) 28%, rgba(8,26,51,.86) 50%, rgba(8,26,51,.97) 100%); }
+  #services .rh-service h3, #services .rh-service h3 a { color: #fff; }
+  #services .rh-service p { color: rgba(255,255,255,.8); }
+  #services .rh-service-category { color: var(--gold) !important; }
+  #services .rh-service span, #services .rh-service-ctas a { color: var(--gold); }
+  #services .rh-service:hover { transform: none; box-shadow: none; }
+  #services .rh-service:hover img { transform: scale(1.04); }
+  /* The firm: Kénitra photo */
+  #cabinet .rh-editorial { align-items: stretch; }
+  #cabinet .rh-cabinet img { height: 100%; min-height: 420px; max-height: none; }
+  /* Contact: tighter */
+  #contact .rh-contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2.5rem, 6vw, 5rem); max-width: 1080px; margin-inline: auto; align-items: center; }
+  @media (max-width: 850px) {
+    #services .rh-service { display: block; min-height: 460px; }
+    #services .rh-service img { height: 100%; min-height: 0; }
+    #cabinet .rh-cabinet img { min-height: 0; height: auto; aspect-ratio: 3 / 2; }
+    #contact .rh-contact-grid { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  }
+  @media (max-width: 520px) {
+    #services .rh-service { min-height: 480px; }
+  }
+</style>
 </head>
 <body>
 <div id="progress-bar" aria-hidden="true"></div>
@@ -1037,7 +1069,7 @@
   <!-- LE CABINET -->
   <section class="rh-sec rh-cream2" id="cabinet">
     <div class="rh-wrap rh-editorial rh-cabinet">
-      <div><img src="../architectural-planning-meeting.png" alt="اجتماع عمل حول مشروع عقاري" loading="lazy" decoding="async"></div>
+      <div><img src="../kenitratgv.png" alt="محطة القطار فائق السرعة بالقنيطرة" loading="lazy" decoding="async"></div>
       <div>
         <p class="section-eyebrow">المكتب</p>
         <h2 class="section-title">خبرة محلية.<br><em>ومنظور دولي.</em></h2>
