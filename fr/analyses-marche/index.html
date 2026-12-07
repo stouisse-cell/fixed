@@ -37,10 +37,11 @@
   /* Market Insights overview */
   .breadcrumb{margin-top:84px}
   @media(max-width:768px){.breadcrumb{margin-top:72px}}
-  .mi-hero { position: relative; overflow: hidden; background: var(--navy); padding: 10rem 5% 4.5rem; min-height: 52vh; display: flex; align-items: flex-end; }
+  .mi-hero { position: relative; overflow: hidden; background: var(--navy); padding: 10rem 5% 4.5rem; min-height: 62vh; display: flex; align-items: flex-end; }
   .mi-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
-  .mi-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,17,31,.92) 0%, rgba(7,17,31,.72) 50%, rgba(7,17,31,.35) 100%); }
-  [dir="rtl"] .mi-hero::after { background: linear-gradient(270deg, rgba(7,17,31,.92) 0%, rgba(7,17,31,.72) 50%, rgba(7,17,31,.35) 100%); }
+  .mi-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,17,31,.8) 0%, rgba(7,17,31,.55) 40%, rgba(7,17,31,.12) 70%, rgba(7,17,31,0) 100%); }
+  [dir="rtl"] .mi-hero::after { background: linear-gradient(270deg, rgba(7,17,31,.86) 0%, rgba(7,17,31,.66) 45%, rgba(7,17,31,.18) 75%, rgba(7,17,31,0) 100%); }
+  .mi-hero h1, .mi-hero p { text-shadow: 0 2px 4px rgba(7,17,31,.45), 0 2px 22px rgba(7,17,31,.7); }
   .mi-hero-inner { position: relative; z-index: 1; max-width: 1180px; width: 100%; margin: 0 auto; }
   .mi-hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(3rem, 6.4vw, 5.2rem); line-height: 1.04; color: #fff; margin: 0 0 1.1rem; }
   .mi-hero h1 em { color: var(--gold); font-style: normal; }
@@ -80,7 +81,7 @@
   }
   @media (max-width: 760px) {
     .mi-hero { min-height: 0; padding-top: 8.5rem; }
-    .mi-hero::after { background: rgba(7,17,31,.78) !important; }
+    .mi-hero::after { background: linear-gradient(0deg, rgba(7,17,31,.82) 0%, rgba(7,17,31,.5) 55%, rgba(7,17,31,.15) 100%) !important; }
   }
   @media (max-width: 520px) {
     .mi-cards { grid-template-columns: minmax(0, 1fr); }
@@ -130,12 +131,12 @@
 </nav>
 <nav class="breadcrumb"><a href="../index.html">Accueil</a><span>›</span><span class="current">Analyses de Marché</span></nav>
 
-<section class="mi-hero"><img src="../../img/insights/insights-hero.jpg" alt="" fetchpriority="high"><div class="mi-hero-inner"><h1>Analyses de Marché<br><em>Rabat-Salé-Kénitra.</em></h1><p>Analyses indépendantes pour les acheteurs, investisseurs et promoteurs actifs dans le corridor marocain — là où la valeur se concentre, comment les prix se comportent par quartier, et ce que ces chiffres signifient réellement pour votre décision.</p></div></section>
+<section class="mi-hero"><img src="../../img/insights/insights-hero.jpg" alt="" fetchpriority="high"><div class="mi-hero-inner"><h1>Analyses de Marché<br><em>Rabat-Salé-Kénitra.</em></h1><p>Analyses indépendantes des prix et de la valeur immobilière au Maroc.</p></div></section>
 
 <section class="mi-body"><div class="mi-wrap">
   <a class="mi-card is-featured" href="is-cimentiers-prix-immobilier-maroc.html"><div class="mi-card-img"><img src="../../img/insights/cement-plant-card.jpg" alt="Cimenterie et camion malaxeur" fetchpriority="high" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Analyse de marché</p><h2 class="mi-card-title">IS à 40 % pour les cimentiers au Maroc : les acquéreurs immobiliers finiront-ils par payer la facture ?</h2><p class="mi-card-text">Une hausse de l'impôt sur les bénéfices des cimentiers ne touche pas directement le coût du ciment, mais elle pourrait se répercuter, maillon après maillon, jusqu'au prix des logements neufs.</p><p class="mi-card-meta"><span>Décembre 2026 · 4 min de lecture</span><span aria-hidden="true">→</span></p></div></a>
   <h2 class="mi-sec-title">Toutes nos autres analyses</h2>
-  <div class="mi-cards"><a class="mi-card" href="ecarts-marche-immobilier-maroc.html"><div class="mi-card-img"><img src="../../img/insights/three-gaps.jpg" alt="" loading="lazy" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Analyse de marché</p><h3 class="mi-card-title">Visibilité, information et temps : les trois écarts</h3><p class="mi-card-meta"><span>Novembre 2026 · 10 min de lecture</span><span aria-hidden="true">→</span></p></div></a><a class="mi-card" href="analyse-marche-kenitra.html"><div class="mi-card-img"><img src="../../img/insights/market-analysis.jpg" alt="" loading="lazy" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Analyse de Marché</p><h3 class="mi-card-title">Évaluer un bien immobilier au Maroc : quand le prix au mètre carré ne suffit pas</h3><p class="mi-card-meta"><span>Décembre 2026 · 4 min de lecture</span><span aria-hidden="true">→</span></p></div></a><a class="mi-card" href="tendances-marche-kenitra.html"><div class="mi-card-img"><img src="../../img/insights/demand-drivers.jpg" alt="" loading="lazy" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Analyse Macro</p><h3 class="mi-card-title">Tendances du marché immobilier à Kénitra aujourd'hui</h3><p class="mi-card-meta"><span>Mai 2026 · 6 min de lecture</span><span aria-hidden="true">→</span></p></div></a></div>
+  <div class="mi-cards"><a class="mi-card" href="ecarts-marche-immobilier-maroc.html"><div class="mi-card-img"><img src="../../img/insights/three-gaps.jpg" alt="" loading="lazy" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Analyse de marché</p><h3 class="mi-card-title">Visibilité, information et temps : les trois écarts</h3><p class="mi-card-meta"><span>Novembre 2026 · 10 min de lecture</span><span aria-hidden="true">→</span></p></div></a><a class="mi-card" href="analyse-marche-kenitra.html"><div class="mi-card-img"><img src="../../img/insights/market-analysis.jpg" alt="" loading="lazy" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Analyse de Marché</p><h3 class="mi-card-title">Évaluer un bien immobilier au Maroc : quand le prix au mètre carré ne suffit pas</h3><p class="mi-card-meta"><span>Mai 2026 · 4 min de lecture</span><span aria-hidden="true">→</span></p></div></a><a class="mi-card" href="tendances-marche-kenitra.html"><div class="mi-card-img"><img src="../../img/insights/demand-drivers.jpg" alt="" loading="lazy" decoding="async"></div><div class="mi-card-body"><p class="mi-card-type">Analyse Macro</p><h3 class="mi-card-title">Tendances du marché immobilier à Kénitra aujourd'hui</h3><p class="mi-card-meta"><span>Mai 2026 · 6 min de lecture</span><span aria-hidden="true">→</span></p></div></a></div>
 </div></section>
 
 <section style="background:var(--ink);padding:var(--section-pad);text-align:center;">
