@@ -150,13 +150,13 @@
     const t = {
       en: { res: 'Resources', mkt: 'Market Insights', guides: 'Guides', tools: 'Tools', hood: 'Kénitra neighbourhood guide', hoodFile: 'kenitra-neighborhood-guide.html',
         all: 'All market insights', dir: 'market-insights/', privacy: 'Privacy Policy',
-        latest: [['kenitra-property-prices-2027-outlook.html', 'Kénitra 2027 Outlook'], ['cement-tax-property-prices-morocco.html', 'Cement Tax and Property Prices'], ['morocco-property-market-gaps.html', 'The Three Market Gaps']] },
+        latest: [['daam-sakani-subsidy-property-prices.html', 'Daam Sakani and Property Prices'], ['kenitra-property-prices-2027-outlook.html', 'Kénitra 2027 Outlook'], ['cement-tax-property-prices-morocco.html', 'Cement Tax and Property Prices']] },
       fr: { res: 'Ressources', mkt: 'Analyses de marché', guides: 'Guides', tools: 'Outils', hood: 'Guide des quartiers de Kénitra', hoodFile: 'kenitra-guide-quartiers.html',
         all: 'Toutes les analyses', dir: 'analyses-marche/', privacy: 'Politique de confidentialité',
-        latest: [['perspectives-prix-immobilier-kenitra-2027.html', 'Perspectives 2027 à Kénitra'], ['is-cimentiers-prix-immobilier-maroc.html', 'L’IS des cimentiers et l’immobilier'], ['ecarts-marche-immobilier-maroc.html', 'Les trois écarts du marché']] },
+        latest: [['daam-sakani-aide-prix-immobilier.html', 'Daam Sakani et prix immobiliers'], ['perspectives-prix-immobilier-kenitra-2027.html', 'Perspectives 2027 à Kénitra'], ['is-cimentiers-prix-immobilier-maroc.html', 'L’IS des cimentiers et l’immobilier']] },
       ar: { res: 'الموارد', mkt: 'تحليلات السوق', guides: 'الأدلة', tools: 'الأدوات', hood: 'دليل أحياء القنيطرة', hoodFile: 'kenitra-dalil-ahya.html',
         all: 'جميع التحليلات', dir: 'tahlilet-souq/', privacy: 'سياسة الخصوصية',
-        latest: [['afaq-asaar-aqar-kenitra-2027.html', 'آفاق 2027 في القنيطرة'], ['daribat-ismant-asaar-aqar.html', 'ضريبة الإسمنت وأسعار العقار'], ['fajawat-souq-aqari-maghrib.html', 'الفجوات الثلاث في السوق']] }
+        latest: [['daam-sakani-asaar-aqar.html', 'دعم السكن وأسعار العقار'], ['afaq-asaar-aqar-kenitra-2027.html', 'آفاق 2027 في القنيطرة'], ['daribat-ismant-asaar-aqar.html', 'ضريبة الإسمنت وأسعار العقار']] }
     }[language];
     const labels = [...document.querySelectorAll('footer .footer-col-label')];
     const linksFor = (names) => {
