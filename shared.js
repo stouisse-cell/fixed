@@ -87,10 +87,10 @@
       : '';
     const localeRoot = language === 'en' ? prefix : `${prefix}../`;
     const content = language === 'fr'
-      ? { developers: 'Promoteurs', resources: 'Outils et ressources', market: 'Analyses de marché', about: 'À propos', contact: 'Contact', guides: 'Guides', tools: 'Outils', brochure: 'Recevoir la brochure d’accompagnement', consult: 'Consultation gratuite' }
+      ? { developers: 'Commercialisation', resources: 'Outils et ressources', market: 'Analyses de marché', about: 'À propos', contact: 'Contact', guides: 'Guides', tools: 'Outils', brochure: 'Recevoir la brochure d’accompagnement', consult: 'Consultation gratuite' }
       : language === 'ar'
-        ? { developers: 'المنعشون والملاك', resources: 'الأدوات والموارد', market: 'تحليلات السوق', about: 'من نحن', contact: 'اتصل بنا', guides: 'الأدلة', tools: 'الأدوات', brochure: 'احصل على الكتيّب', consult: 'استشارة مجانية' }
-        : { developers: 'Developers & Owners', resources: 'Tools & Resources', market: 'Market Insights', about: 'About', contact: 'Contact', guides: 'Guides', tools: 'Tools', brochure: 'Receive the brochure', consult: 'Free consultation' };
+        ? { developers: 'التسويق والبيع', resources: 'الأدوات والموارد', market: 'تحليلات السوق', about: 'من نحن', contact: 'اتصل بنا', guides: 'الأدلة', tools: 'الأدوات', brochure: 'احصل على الكتيّب', consult: 'استشارة مجانية' }
+        : { developers: 'Marketing & Sales', resources: 'Tools & Resources', market: 'Market Insights', about: 'About', contact: 'Contact', guides: 'Guides', tools: 'Tools', brochure: 'Receive the brochure', consult: 'Free consultation' };
     const home = `${prefix}index.html`;
     const isAcquisitionPage = /(property-buying-morocco|accompagnement-immobilier)[a-z-]*\.html$/.test(currentPath);
     const isHomepage = pathParts.length === localeIndex + 1 || /(^|\/)index\.html$/.test(currentPath) && directoryDepth === 0;
